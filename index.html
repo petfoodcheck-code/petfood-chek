@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetFood Chek</title>
+<link rel="icon" type="image/png" href="icon-192x192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e65100">
+<script src="https://unpkg.com/html5-qrcode"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, system-ui, sans-serif; }
+  body { background: #fff8e1; min-height: 100vh; padding: 16px; display: flex; justify-content: center; }
+  .phone { width: 100%; max-width: 400px; background: #fff; border-radius: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.12); overflow: hidden; }
+  .header { background: linear-gradient(135deg, #e65100, #ff9800); color: #fff; padding: 22px 20px; }
+  .header h1 { font-size: 20px; }
+  .header p { font-size: 12px; opacity: .9; margin-top: 3px; }
+  .tabs { display: flex; background: #fff3e0; }
+  .tab { flex: 1; padding: 12px; text-align: center; font-size: 12px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; transition: .2s; }
+  .tab.active { color: #e65100; border-bottom-color: #e65100; background: #fff; }
+  .content { padding: 16px; display: none; }
+  .content.active { display: block; animation: fade .3s; }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  #reader { border-radius: 14px; overflow: hidden; margin-bottom: 10px; }
+  .manual { background: #fff3e0; border-radius: 12px; padding: 12px; margin-bottom: 12px; }
+  .manual label { font-size: 12px; color: #555; display: block; margin-bottom: 6px; }
+  .manual input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 14px; background: #fff; margin-bottom: 8px; }
+  .animal-buttons { display: flex; gap: 10px; margin-bottom: 12px; }
+  .animal-btn { flex: 1; padding: 14px 10px; border-radius: 12px; border: 2px solid #ffcc80; background: #fff; color: #e65100; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s; margin-top: 0; }
+  .animal-btn:hover { background: #fff3e0; }
+  .animal-btn.active { background: #e65100; color: #fff; border-color: #e65100; box-shadow: 0 4px 12px rgba(230, 81, 0, .3); }
+  button { width: 100%; padding: 12px; border-radius: 10px; border: none; font-size: 14px; font-weight: 600; cursor: pointer; transition: .2s; background: #e65100; color: #fff; margin-top: 8px; }
+  button:hover { background: #bf360c; }
+  button.secondary { background: #ffe0b2; color: #e65100; }
+  .card { background: #fafafa; border-radius: 16px; padding: 18px; margin-top: 14px; display: none; }
+  .card.show { display: block; animation: fade .4s; }
+  .score-circle { width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700; color: #fff; }
+  .verde { background: #43a047; }
+  .giallo { background: #f9a825; }
+  .rosso { background: #e53935; }
+  .product-name { text-align: center; font-weight: 700; font-size: 15px; }
+  .product-brand { text-align: center; font-size: 12px; color: #777; margin-bottom: 14px; }
+  .product-img { display: block; max-width: 120px; max-height: 120px; margin: 0 auto 10px; border-radius: 10px; object-fit: contain; }
+  .source-tag { text-align: center; font-size: 10px; color: #888; margin-top: -10px; margin-bottom: 10px; }
+  .criterion { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid #eee; font-size: 12.5px; gap: 8px; }
+  .criterion:last-child { border: none; }
+  .criterion span:first-child { color: #444; flex: 1; }
+  .badge { padding: 3px 9px; border-radius: 20px; font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+  .badge.ok { background: #c8e6c9; color: #1b5e20; }
+  .badge.mid { background: #fff9c4; color: #f57f17; }
+  .badge.ko { background: #ffcdd2; color: #b71c1c; }
+  .verdict { margin-top: 14px; padding: 12px; border-radius: 10px; font-size: 12.5px; line-height: 1.5; background: #fff; border-left: 4px solid; }
+  .expand-btn { background: #fff3e0; color: #e65100; font-size: 12.5px; padding: 10px; margin-top: 10px; text-align: left; display: flex; justify-content: space-between; align-items: center; border-radius: 8px; border: 1px solid #ffcc80; }
+  .expand-btn:hover { background: #ffe0b2; }
+  .expand-content { display: none; background: #fff; border-radius: 8px; padding: 12px; margin-top: 6px; font-size: 11.5px; color: #444; line-height: 1.6; max-height: 200px; overflow-y: auto; }
+  .expand-content.open { display: block; }
+  .nutri-row { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px dashed #eee; }
+  .nutri-row:last-child { border: none; }
+  .nutri-row span:first-child { color: #666; }
+  .nutri-row span:last-child { font-weight: 600; color: #333; }
+  .cat-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; background: #fafafa; border-radius: 10px; margin-bottom: 8px; font-size: 13px; cursor: pointer; }
+  .cat-score { font-weight: 700; padding: 4px 10px; border-radius: 12px; color: #fff; font-size: 12px; }
+  .empty { text-align: center; color: #999; font-size: 13px; padding: 20px; }
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="header">
+    <h1>🐾 PetFood Chek</h1>
+    <p>Scopri cosa c'è davvero nel cibo del tuo cane/gatto</p>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" onclick="switchTab(0)">📷 Scansiona</div>
+    <div class="tab" onclick="switchTab(1)">📋 Catalogo</div>
+    <div class="tab" onclick="switchTab(2)">🔬 Come funziona</div>
+  </div>
+
+  <div class="content active" id="tab0">
+    <div id="reader"></div>
+    <button id="startBtn" onclick="startScanner()">📷 Avvia fotocamera</button>
+    <button id="stopBtn" class="secondary" onclick="stopScanner()" style="display:none">⏹ Ferma</button>
+    <div class="manual">
+      <label>Scegli il tipo di animale:</label>
+      <div class="animal-buttons">
+        <button class="animal-btn active" data-animal="cane" onclick="selectAnimal('cane', this)">🐶 Cane</button>
+        <button class="animal-btn" data-animal="gatto" onclick="selectAnimal('gatto', this)">🐱 Gatto</button>
+      </div>
+      <label>Oppure inserisci il codice a barre manualmente:</label>
+      <input type="text" id="barcodeInput" placeholder="Es. 8001234567890">
+      <button onclick="lookupBarcode()">🔍 Cerca</button>
+    </div>
+    <div class="card" id="result"></div>
+  </div>
+
+  <div class="content" id="tab1">
+    <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti nel database demo (clicca per analizzare):</p>
+    <div id="catalog"></div>
+  </div>
+
+  <div class="content" id="tab2">
+    <h3 style="font-size:14px;color:#e65100;margin-bottom:8px">Come calcoliamo il punteggio</h3>
+    <ul style="font-size:12px;color:#444;line-height:1.8;padding-left:18px">
+      <li><b>Qualità proteine (35 pt)</b>: fonte animale chiara e specifica = alto; "sottoprodotti animali" generici = basso</li>
+      <li><b>Trasparenza ingredienti (25 pt)</b>: additivi elencati per nome = alto; categorie generiche = basso</li>
+      <li><b>Additivi a rischio (25 pt)</b>: penalità per BHA, BHT, etossichina, propilenglicole, coloranti</li>
+      <li><b>Equilibrio nutrizionale (15 pt)</b>: rapporto proteine/grassi/carboidrati adeguato alla specie</li>
+    </ul>
+    <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Fonti autorevoli</h3>
+    <ul style="font-size:12px;color:#444;line-height:1.8;padding-left:18px">
+      <li><b>FEDIAF</b> (Europa) — linee guida nutrizionali</li>
+      <li><b>AAFCO</b> (USA) — standard ingredienti</li>
+      <li><b>FDA / ASPCA</b> — liste sostanze tossiche per animali</li>
+      <li><b>Reg. CE 767/2009</b> — etichettatura mangimi</li>
+    </ul>
+    <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Il nostro impegno</h3>
+    <p style="font-size:12px;color:#444;line-height:1.7">Non accettiamo soldi dalle aziende che valutiamo. Il punteggio è indipendente.</p>
+    <p style="font-size:11px;color:#777;margin-top:10px">Per prodotti non presenti nel database locale, i dati vengono recuperati dall'API pubblica Open Pet Food Facts.</p>
+  </div>
+</div>
+
+<script>
+const DB = {
+  "8001234567890": {
+    name: "Crocchette Adult Pollo", brand: "MarcaPremium", animal: "cane", score: 88,
+    ingredients: "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
+    nutrition: { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
+    additivi: "Vitamine A, D3, E; minerali elencati per nome.",
+    criteria: [
+      { label: "Qualità proteine", value: "Pollo disidratato specifico", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Additivi elencati per nome", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 28% · Grassi 16%", badge: "ok" }
+    ],
+    verdict: "Ottimo. Proteine di alta qualità, ingredienti trasparenti, nessun additivo sospetto."
+  },
+  "8009876543210": {
+    name: "Crocchette Economiche", brand: "RisparmioPet", animal: "cane", score: 35,
+    ingredients: "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
+    nutrition: { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
+    additivi: "BHA, BHT, coloranti artificiali.",
+    criteria: [
+      { label: "Qualità proteine", value: "Sottoprodotti animali generici", badge: "ko" },
+      { label: "Trasparenza ingredienti", value: "Categorie generiche", badge: "ko" },
+      { label: "Additivi a rischio", value: "BHA + BHT + coloranti", badge: "ko" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 20% · Grassi 8%", badge: "mid" }
+    ],
+    verdict: "Scarso. Sottoprodotti animali non specificati, additivi potenzialmente dannosi. Sconsigliato."
+  },
+  "8012345678901": {
+    name: "Crocchette Gatto Sterilizzato", brand: "FelinoPlus", animal: "gatto", score: 72,
+    ingredients: "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
+    nutrition: { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
+    additivi: "Vitamine e minerali elencati per nome. Taurina presente.",
+    criteria: [
+      { label: "Qualità proteine", value: "Pollo + tacchino specifici", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Buona, 'grasso animale' generico", badge: "mid" },
+      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 34% · Grassi 12%", badge: "ok" }
+    ],
+    verdict: "Buono. Proteine di qualità e taurina presente. Migliorabile la trasparenza del grasso animale."
+  },
+  "8055556667778": {
+    name: "Crocchette Gatto Economiche", brand: "GattoRisparmio", animal: "gatto", score: 28,
+    ingredients: "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
+    nutrition: { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
+    additivi: "BHA, coloranti.",
+    criteria: [
+      { label: "Qualità proteine", value: "Sottoprodotti animali generici", badge: "ko" },
+      { label: "Trasparenza ingredienti", value: "Solo categorie generiche", badge: "ko" },
+      { label: "Additivi a rischio", value: "BHA + coloranti", badge: "ko" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 25% · Grassi 9%", badge: "mid" }
+    ],
+    verdict: "Scarso. Ingredienti non specificati, BHA e coloranti. Sconsigliato."
+  },
+  "8023456789012": {
+    name: "Crocchette Grain-Free Salmone", brand: "NaturalPet", animal: "cane", score: 92,
+    ingredients: "Salmone disidratato (35%), patate dolci, piselli, olio di salmone, polpa di mela, lievito, vitamina E, zinco, ferro.",
+    nutrition: { "Proteine": "30%", "Grassi": "15%", "Fibra": "4%", "Ceneri": "7%" },
+    additivi: "Vitamina E, zinco, ferro. Nessun additivo sintetico.",
+    criteria: [
+      { label: "Qualità proteine", value: "Salmone disidratato 35%", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Completa e specifica", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 30% · Grassi 15%", badge: "ok" }
+    ],
+    verdict: "Eccellente. Proteine di alta qualità, senza cereali, ingredienti trasparenti."
+  },
+  "8001234567891": {
+    name: "Ultima Cat Adulto 1-10 Anni con Manzo", brand: "Ultima", animal: "gatto", score: 60,
+    ingredients: "Frumento integrale (16%), proteina di mais, proteine disidratate di pollame, mais integrale (9%), piselli disidratati (8%), grasso animale (pollame, maiale), farina di mais, frattaglie di manzo (6%), proteine animali idrolizzate, orzo integrale (4%), sostanze minerali.",
+    nutrition: { "Proteine": "34%", "Grassi": "13%", "Fibra": "2%", "Ceneri": "6.5%", "Taurina": "1200 mg/kg" },
+    additivi: "Vitamina A, D3, E, taurina 1200 mg/kg, minerali, cloruro di ammonio, antiossidanti.",
+    criteria: [
+      { label: "Qualità proteine", value: "34% ma base di cereali", badge: "mid" },
+      { label: "Trasparenza ingredienti", value: "'Pollame' e 'antiossidanti' generici", badge: "mid" },
+      { label: "Additivi a rischio", value: "Nessun BHA/BHT/colorante", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 34% · Grassi 13%", badge: "ok" }
+    ],
+    verdict: "Nella media. Buon profilo nutrizionale ma base di cereali economici e fonti generiche. Accettabile, non premium."
+  },
+  "8001234567892": {
+    name: "Gourmet Gold Mousse con Pollo", brand: "Purina", animal: "gatto", score: 45,
+    tipo: "complementare",
+    suggerimenti: [
+      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    ingredients: "Carni e derivati (58% di cui pollo 12%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
+    nutrition: { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
+    additivi: "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
+    criteria: [
+      { label: "Qualità proteine", value: "Carni generiche (pollo solo 12%)", badge: "ko" },
+      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "ko" },
+      { label: "Additivi a rischio", value: "Aromatizzanti, zuccheri", badge: "mid" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 10.5% · Taurina 530 mg/kg", badge: "mid" }
+    ],
+    verdict: "Scarso. Carni generiche (pollo solo 12%), zuccheri e aromatizzanti. Sfizio occasionale, non base quotidiana."
+  },
+  "8001234567893": {
+    name: "Gourmet Gold Mousse con Pesce dell'Oceano", brand: "Purina", animal: "gatto", score: 45,
+    tipo: "complementare",
+    suggerimenti: [
+      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    ingredients: "Carni e derivati, Pesci e sottoprodotti dei pesci (pesce dell'oceano 4%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
+    nutrition: { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
+    additivi: "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
+    criteria: [
+      { label: "Qualità proteine", value: "Carni generiche (pesce solo 4%)", badge: "ko" },
+      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "ko" },
+      { label: "Additivi a rischio", value: "Aromatizzanti, zuccheri", badge: "mid" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 10.5% · Taurina 530 mg/kg", badge: "mid" }
+    ],
+    verdict: "Scarso. Carni generiche, pesce solo 4%. Zuccheri e aromatizzanti. Sfizio occasionale."
+  },
+  "8005852850072": {
+    name: "ADoC Naturally Filetti di Pollo con Manzo in Gelatina", brand: "ADoC", animal: "cane", score: 75,
+    tipo: "complementare",
+    suggerimenti: [
+      { codice: "SUGG-HICHICKEN", nome: "HiChicken Pollo (crocchette complete)" },
+      { codice: "SUGG-BAO", nome: "Bao Esselunga Pollo, Riso e Verdure (crocchette complete)" }
+    ],
+    ingredients: "Pollo 65,3%, Manzo 4,6%, Riso 2,9%.",
+    nutrition: { "Proteine": "11.2%", "Grassi": "1.8%", "Fibra": "0.1%", "Ceneri": "0.6%", "Umidità": "85%" },
+    additivi: "Nessun additivo dichiarato.",
+    criteria: [
+      { label: "Qualità proteine", value: "Pollo 65,3% e manzo 4,6% specifici", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Solo 3 ingredienti specificati", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno dichiarato", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Complementare (proteine 11,2%)", badge: "mid" }
+    ],
+    verdict: "Buono come complemento. Ingredienti specifici, senza additivi. Va abbinato a un alimento completo."
+  },
+  "8001154120806": {
+    name: "HFC Natural Filetto di Pollo", brand: "Almo Nature", animal: "gatto", score: 82,
+    tipo: "complementare",
+    suggerimenti: [
+      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    ingredients: "Filetto di pollo 75%, brodo di pollo 24%, riso 1%.",
+    nutrition: { "Proteine": "16%", "Grassi": "0.5%", "Fibra": "0.1%", "Ceneri": "1%", "Umidità": "77%" },
+    additivi: "Nessun additivo dichiarato (HFC: ingredienti idonei al consumo umano).",
+    criteria: [
+      { label: "Qualità proteine", value: "Filetto di pollo 75% (monoproteico)", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Solo 3 ingredienti specificati", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno dichiarato", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Complementare (proteine 16%)", badge: "mid" }
+    ],
+    verdict: "Ottimo come complemento. Ingredienti HFC di alta qualità, monoproteico, senza additivi. Va abbinato a un alimento completo."
+  },
+  "8001234500066": {
+    name: "Le Chat Excellence Adult Pollo con riso, uova, mela", brand: "LeChat (Monge)", animal: "gatto", score: 78,
+    ingredients: "Pollo disidratato (27%), riso (15%), granturco, grasso animale (olio di pollo purificato 99,5%), pesce disidratato (salmone), lieviti di birra, uova intere essiccate (1,2%), polpa di mele (1%), proteine animali idrolizzate (fegato), MOS 1%, FOS 0,75%, Yucca schidigera.",
+    nutrition: { "Proteine": "33%", "Grassi": "14%", "Fibra": "1.6%", "Ceneri": "7%", "Calcio": "1.4%", "Fosforo": "1%", "Taurina": "1200 mg/kg" },
+    additivi: "Vitamine A, D3, E, minerali, DL-Metionina 1000 mg/kg, taurina 1200 mg/kg. Antiossidanti naturali (tocoferoli).",
+    criteria: [
+      { label: "Qualità proteine", value: "Pollo disidratato 27%, salmone, uova", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Additivi per nome, antiossidanti naturali", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno (solo tocoferoli naturali)", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 33% · Grassi 14% · Taurina 1200 mg/kg", badge: "ok" }
+    ],
+    verdict: "Buono. Prodotto completo di qualità: pollo specifico, taurina adeguata, antiossidanti naturali. Unico neo: granturco al terzo posto. Ottimo rapporto qualità-prezzo."
+  },
+  "8005852121066": {
+    name: "Schesir Cat Monoprotein Adult con Pollo", brand: "Schesir", animal: "gatto", score: 85,
+    ingredients: "Pollo 44% (di cui fresco 10%), riso, piselli disidratati, grasso di pollame purificato, orzo, ceci disidratati, lenticchie disidratate, proteine di pollo idrolizzate, polpa di barbabietola (2%), lievito di birra (1%), semi di lino, mais raffinato, olio di salmone (0,5%), FOS 0,5%, Yucca schidigera.",
+    nutrition: { "Proteine": "35%", "Grassi": "17%", "Fibra": "2%", "Ceneri": "7%", "Calcio": "1.2%", "Fosforo": "1%", "Omega 6": "3.5%", "Omega 3": "0.8%" },
+    additivi: "Vitamine e minerali per nome. Taurina presente. Antiossidanti naturali (tocoferoli).",
+    criteria: [
+      { label: "Qualità proteine", value: "Pollo 44% (fresco 10%), monoproteico", badge: "ok" },
+      { label: "Trasparenza ingredienti", value: "Tutti specificati con percentuali", badge: "ok" },
+      { label: "Additivi a rischio", value: "Nessuno, solo antiossidanti naturali", badge: "ok" },
+      { label: "Equilibrio nutrizionale", value: "Proteine 35% · Grassi 17% · Omega 3/6", badge: "ok" }
+    ],
+    verdict: "Eccellente. Crocchette monoproteiche di alta qualità: pollo come unica fonte animale (44%), ingredienti chiari, ricco di Omega 3 e 6. Ideale per gatti con sensibilità alimentari."
+  },
+  "8001234567894": {
+    name: "Gourmet Mousse con Pollo e Salsa (4x57g)", brand: "Purina", animal: "gatto", score: 50,
+    tipo: "completo",
+    suggerimenti: [
+      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    ingredients: "Carni e derivati (46% di cui pollo 26%), sottoprodotti di origine vegetale, sostanze minerali, zuccheri.",
+    nutrition: { "Proteine": "8.5%", "Grassi": "4.5%", "Fibra": "0.05%", "Ceneri": "2.5%", "Umidità": "81%", "Taurina": "670 mg/kg" },
+    additivi: "Vitamina D3 208 UI/kg, minerali, taurina 670 mg/kg, aromatizzanti.",
+    criteria: [
+      { label: "Qualità proteine", value: "Carni 46% (pollo 26%) – categoria generica", badge: "mid" },
+      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "mid" },
+      { label: "Additivi a rischio", value: "Zuccheri + aromatizzanti", badge: "mid" },
+      { label: "Equilibrio nutrizionale", value: "Completo, proteine basse (8.5%)", badge: "mid" }
+    ],
+    verdict: "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
+  }
+};
+
+const RISKY_ADDITIVES = ["BHA", "BHT", "etossichina", "propilenglicole", "coloranti", "sottoprodotti animali", "sottoprodotti vegetali"];
+
+function containsRisky(text) {
+  if (!text) return [];
+  var lower = text.toLowerCase();
+  return RISKY_ADDITIVES.filter(function(a) { return lower.indexOf(a.toLowerCase()) !== -1; });
+}
+
+var html5Qr = null;
+var scanning = false;
+var selectedAnimal = "cane";
+
+function selectAnimal(animal, btn) {
+  selectedAnimal = animal;
+  document.querySelectorAll(".animal-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+  if (document.getElementById("tab1").classList.contains("active")) renderCatalog();
+}
+
+function switchTab(i) {
+  document.querySelectorAll(".tab").forEach(function(t, idx) { t.classList.toggle("active", idx === i); });
+  document.querySelectorAll(".content").forEach(function(c, idx) { c.classList.toggle("active", idx === i); });
+  if (i !== 0) stopScanner();
+  if (i === 1) renderCatalog();
+}
+
+function startScanner() {
+  if (scanning) return;
+  html5Qr = new Html5Qrcode("reader");
+  html5Qr.start({ facingMode: "environment" }, { fps: 10, qrbox: 250 },
+    function(decodedText) { stopScanner(); document.getElementById("barcodeInput").value = decodedText; lookupBarcode(decodedText); },
+    function() {}
+  ).then(function() {
+    scanning = true;
+    document.getElementById("startBtn").style.display = "none";
+    document.getElementById("stopBtn").style.display = "block";
+  }).catch(function(err) { alert("Impossibile avviare la fotocamera: " + err); });
+}
+
+function stopScanner() {
+  if (html5Qr && scanning) {
+    html5Qr.stop().then(function() {
+      html5Qr.clear();
+      scanning = false;
+      document.getElementById("startBtn").style.display = "block";
+      document.getElementById("stopBtn").style.display = "none";
+    }).catch(function() {});
+  }
+}
+
+function toggleSection(id) {
+  var el = document.getElementById("expand-" + id);
+  var btn = document.getElementById("btn-" + id);
+  if (el) {
+    el.classList.toggle("open");
+    var isOpen = el.classList.contains("open");
+    btn.innerHTML = btn.innerHTML.replace(isOpen ? "▾" : "▸", isOpen ? "▸" : "▾");
+  }
+}
+
+function showProductFromCatalog(code) {
+  document.getElementById("barcodeInput").value = code;
+  switchTab(0);
+  lookupBarcode(code);
+}
+
+function buildSuggerimenti(p) {
+  if (!p.suggerimenti || !p.suggerimenti.length) return "";
+  var isComp = p.tipo === "complementare";
+  var titolo = isComp ? "🍽️ È un alimento complementare" : "💡 Potresti provare anche";
+  var sottotitolo = isComp
+    ? "Da abbinare a crocchette complete. Clicca per vedere la scheda:"
+    : "Alternative migliori nella stessa categoria. Clicca per vedere la scheda:";
+  var colore = isComp ? "#43a047" : "#1976d2";
+  var bg = isComp ? "#e8f5e9" : "#e3f2fd";
+  var items = p.suggerimenti.map(function(s) {
+    if (typeof s === "object" && s.codice && DB[s.codice]) {
+      return '<li><a href="#" onclick="showProductFromCatalog(\'' + s.codice + '\'); return false;" style="color:' + colore + ';text-decoration:underline;cursor:pointer">' + s.nome + '</a></li>';
+    }
+    var nome = (typeof s === "object") ? s.nome : s;
+    return "<li>" + nome + "</li>";
+  }).join("");
+  return '<div style="margin-top:14px;padding:12px;background:' + bg + ';border-radius:10px;border-left:4px solid ' + colore + '">' +
+    '<h4 style="font-size:12.5px;color:' + colore + ';margin-bottom:6px">' + titolo + '</h4>' +
+    '<p style="font-size:11.5px;color:#333;margin-bottom:6px">' + sottotitolo + '</p>' +
+    '<ul style="font-size:11.5px;color:#333;line-height:1.6;padding-left:18px;margin-bottom:6px">' + items + '</ul>' +
+    '<p style="font-size:10px;color:#777;font-style:italic;margin-top:6px;line-height:1.4">Suggerimenti basati su test indipendenti (Altroconsumo). Non sono consigli veterinari.</p>' +
+  '</div>';
+}
+
+function renderProduct(p, sourceLabel) {
+  var card = document.getElementById("result");
+  var animal = selectedAnimal;
+
+  var animalWarning = (p.animal && p.animal !== animal)
+    ? '<div style="background:#fff3e0;padding:8px;border-radius:8px;font-size:11px;color:#e65100;margin-bottom:10px">⚠️ Questo prodotto è per <b>' + p.animal + '</b>, non per ' + animal + '.</div>'
+    : "";
+
+  var cls = p.score >= 70 ? "verde" : p.score >= 40 ? "giallo" : "rosso";
+  var color = cls === "verde" ? "#43a047" : cls === "giallo" ? "#f9a825" : "#e53935";
+  var risky = containsRisky(p.ingredients);
+
+  var nutriRows = p.nutrition ? Object.keys(p.nutrition).map(function(k) {
+    return '<div class="nutri-row"><span>' + k + '</span><span>' + p.nutrition[k] + '</span></div>';
+  }).join("") : "";
+
+  var criteriaHtml = p.criteria.map(function(c) {
+    return '<div class="criterion"><span>' + c.label + '</span><span class="badge ' + c.badge + '">' + c.value + '</span></div>';
+  }).join("");
+
+  var riskyHtml = risky.length
+    ? '<div style="margin-top:10px;padding:10px;background:#ffebee;border-radius:8px;font-size:11.5px;color:#b71c1c"><b>⚠️ Additivi a rischio rilevati:</b> ' + risky.join(", ") + '</div>'
+    : "";
+
+  card.innerHTML =
+    animalWarning +
+    (p.image ? '<img src="' + p.image + '" class="product-img" alt="Prodotto">' : "") +
+    '<div class="score-circle ' + cls + '">' + p.score + '</div>' +
+    '<div class="product-name">' + (p.name || "Prodotto senza nome") + '</div>' +
+    '<div class="product-brand">' + (p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
+    (sourceLabel ? '<div class="source-tag">Fonte: ' + sourceLabel + '</div>' : "") +
+    criteriaHtml +
+    '<div class="verdict" style="border-color:' + color + '">' + p.verdict + '</div>' +
+    '<button class="expand-btn" id="btn-ingredients" onclick="toggleSection(\'ingredients\')">📋 Ingredienti completi <span>▸</span></button>' +
+    '<div class="expand-content" id="expand-ingredients">' + (p.ingredients || "Non disponibili") + '</div>' +
+    (p.nutrition ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
+    (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleSection(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + p.additivi + '</div>' : "") +
+    buildSuggerimenti(p) +
+    riskyHtml;
+
+  card.classList.add("show");
+}
+
+function num(v) {
+  var n = parseFloat(v);
+  return isNaN(n) ? null : n;
+}
+
+function mapApiToProduct(prod, barcode) {
+  var name = prod.product_name || prod.generic_name || "Prodotto senza nome";
+  var brand = prod.brands || "Marca sconosciuta";
+  var ingredients = prod.ingredients_text_it || prod.ingredients_text || prod.ingredients_text_en || "Ingredienti non disponibili";
+  var categories = (prod.categories || "") + " " + (prod.categories_tags ? prod.categories_tags.join(" ") : "");
+  var lowerCat = categories.toLowerCase();
+
+  var animal = selectedAnimal;
+  if (/cat|gatt|chat|gato|katze/.test(lowerCat)) animal = "gatto";
+  else if (/dog|cane|chien|hund|perro/.test(lowerCat)) animal = "cane";
+
+  var n = prod.nutriments || {};
+  var prot = num(n.proteins_100g);
+  var fat = num(n.fat_100g);
+  var fiber = num(n.fiber_100g);
+  var ash = num(n.ash_100g);
+  var moist = num(n.moisture_100g);
+  var taurine = num(n.taurine_100g);
+
+  var nutrition = {};
+  if (prot !== null) nutrition["Proteine"] = prot.toFixed(1) + "%";
+  if (fat !== null) nutrition["Grassi"] = fat.toFixed(1) + "%";
+  if (fiber !== null) nutrition["Fibra"] = fiber.toFixed(1) + "%";
+  if (ash !== null) nutrition["Ceneri"] = ash.toFixed(1) + "%";
+  if (moist !== null) nutrition["Umidità"] = moist.toFixed(1) + "%";
+  if (taurine !== null) {
+    var tMg = taurine < 1 ? (taurine * 10000).toFixed(0) : (taurine * 1000).toFixed(0);
+    nutrition["Taurina"] = tMg + " mg/kg";
+  }
+
+  var ingredientsLower = ingredients.toLowerCase();
+  var additiveTags = (prod.additives_tags || []).join(" ").toLowerCase();
+  var riskyFound = containsRisky(ingredients);
+  if (/e320/.test(additiveTags) && riskyFound.indexOf("BHA") === -1) riskyFound.push("BHA");
+  if (/e321/.test(additiveTags) && riskyFound.indexOf("BHT") === -1) riskyFound.push("BHT");
+  if (/e324/.test(additiveTags) && riskyFound.indexOf("etossichina") === -1) riskyFound.push("etossichina");
+  if (/e1520/.test(additiveTags) && riskyFound.indexOf("propilenglicole") === -1) riskyFound.push("propilenglicole");
+
+  // 1. Qualità proteine (35 pt)
+  var protScore = 16;
+  var protLabel = "Fonte proteica non chiara";
+  var protBadge = "mid";
+  var specificMeat = /(pollo|manzo|salmone|tacchino|pesce|maiale|agnello|anatra|tonno|merluzzo|trota|coniglio|uova|filetto|carne disidratata|pollo disidratato|salmone disidratato|tacchino disidratato)/.test(ingredientsLower);
+  var genericMeat = /(sottoprodotti|carni e derivati|carne e derivati|derivati animali|farine animali)/.test(ingredientsLower);
+  var cerealFirst = /^(cereali|mais|frumento|grano|riso)/.test(ingredientsLower);
+
+  if (genericMeat) {
+    protScore = 10; protLabel = "Sottoprodotti/carni generici"; protBadge = "ko";
+  } else if (specificMeat && !cerealFirst) {
+    protScore = 32; protLabel = "Fonti animali specifiche"; protBadge = "ok";
+  } else if (specificMeat) {
+    protScore = 22; protLabel = "Fonti specifiche ma base cerealicola"; protBadge = "mid";
+  }
+
+  // 2. Trasparenza (25 pt)
+  var transScore = 12;
+  var transLabel = "Categorie generiche";
+  var transBadge = "mid";
+  var hasPerc = /%/.test(ingredients);
+  var genericTerms = /(cereali|oli e grassi|sostanze minerali|sottoprodotti di origine vegetale|derivati)/.test(ingredientsLower);
+  if (hasPerc && !genericTerms) {
+    transScore = 23; transLabel = "Ingredienti con percentuali"; transBadge = "ok";
+  } else if (hasPerc) {
+    transScore = 17; transLabel = "Parziale, alcune categorie generiche"; transBadge = "mid";
+  } else if (genericTerms) {
+    transScore = 8; transLabel = "Categorie generiche"; transBadge = "ko";
+  }
+
+  // 3. Additivi a rischio (25 pt)
+  var addScore = 25;
+  var addLabel = "Nessuno rilevato";
+  var addBadge = "ok";
+  var penalty = riskyFound.length * 7;
+  if (/zuccher|aromatizzant/.test(ingredientsLower)) penalty += 5;
+  addScore = Math.max(0, 25 - penalty);
+  if (addScore < 25) {
+    addLabel = riskyFound.length ? riskyFound.join(", ") : "Zuccheri/aromatizzanti";
+    addBadge = addScore < 13 ? "ko" : "mid";
+  }
+
+  // 4. Equilibrio nutrizionale (15 pt)
+  var nutrScore = 8;
+  var nutrLabel = "Dati nutrizionali incompleti";
+  var nutrBadge = "mid";
+  if (prot !== null && fat !== null) {
+    var dryMatterFactor = moist !== null && moist > 20 ? (100 / (100 - Math.min(moist, 90))) : 1;
+    var pDry = prot * dryMatterFactor;
+    var fDry = fat * dryMatterFactor;
+    nutrLabel = "Proteine " + prot + "% · Grassi " + fat + "%";
+    if (animal === "gatto") {
+      if (pDry >= 30 && fDry >= 9 && fDry <= 22) { nutrScore = 15; nutrBadge = "ok"; }
+      else if (pDry >= 25) { nutrScore = 11; nutrBadge = "mid"; }
+      else { nutrScore = 6; nutrBadge = "ko"; }
+    } else {
+      if (pDry >= 24 && fDry >= 8 && fDry <= 20) { nutrScore = 15; nutrBadge = "ok"; }
+      else if (pDry >= 20) { nutrScore = 11; nutrBadge = "mid"; }
+      else { nutrScore = 6; nutrBadge = "ko"; }
+    }
+  }
+
+  var score = Math.round(protScore + transScore + addScore + nutrScore);
+  score = Math.max(0, Math.min(100, score));
+
+  var verdict;
+  if (score >= 70) verdict = "Buono/ottimo. Ingredienti e profilo nutrizionale positivi secondo i criteri automatici.";
+  else if (score >= 40) verdict = "Nella media. Presenti elementi da migliorare (trasparenza o qualità degli ingredienti).";
+  else verdict = "Scarso. Fonti poco trasparenti o additivi a rischio. Valuta alternative migliori.";
+
+  return {
+    name: name,
+    brand: brand,
+    animal: animal,
+    score: score,
+    image: prod.image_front_url || prod.image_url || "",
+    ingredients: ingredients,
+    nutrition: nutrition,
+    additivi: prod.additives_text || (riskyFound.length ? riskyFound.join(", ") : "Nessun additivo critico rilevato nei dati disponibili"),
+    criteria: [
+      { label: "Qualità proteine", value: protLabel, badge: protBadge },
+      { label: "Trasparenza ingredienti", value: transLabel, badge: transBadge },
+      { label: "Additivi a rischio", value: addLabel, badge: addBadge },
+      { label: "Equilibrio nutrizionale", value: nutrLabel, badge: nutrBadge }
+    ],
+    verdict: verdict
+  };
+}
+
+async function lookupBarcode(code) {
+  var barcode = (code || document.getElementById("barcodeInput").value || "").trim();
+  var card = document.getElementById("result");
+
+  if (!barcode) {
+    card.innerHTML = '<div class="empty">Inserisci un codice a barre.</div>';
+    card.classList.add("show");
+    return;
+  }
+
+  // 1. Se presente nel database locale curato, mostralo subito
+  if (DB[barcode]) {
+    renderProduct(DB[barcode], "Database locale");
+    return;
+  }
+
+  card.innerHTML = '<div class="empty">🔎 Ricerca in Open Pet Food Facts...</div>';
+  card.classList.add("show");
+
+  try {
+    var url = "https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(barcode) + ".json?fields=product_name,generic_name,brands,ingredients_text,ingredients_text_it,ingredients_text_en,nutriments,categories,categories_tags,additives_tags,additives_text,image_front_url,image_url,code";
+
+    var res = await fetch(url);
+    var data = await res.json();
+
+    // L'API può restituire HTTP 200 con status: 0
+    if (!data || data.status === 0 || !data.product) {
+      // Prova padding a 13 cifre se EAN-8
+      if (barcode.length === 8) {
+        var padded = barcode.padStart(13, "0");
+        var res2 = await fetch("https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(padded) + ".json?fields=product_name,generic_name,brands,ingredients_text,ingredients_text_it,ingredients_text_en,nutriments,categories,categories_tags,additives_tags,additives_text,image_front_url,image_url,code");
+        var data2 = await res2.json();
+        if (data2 && data2.status !== 0 && data2.product) {
+          var p2 = mapApiToProduct(data2.product, padded);
+          renderProduct(p2, "Open Pet Food Facts");
+          return;
+        }
+      }
+
+      var listaCodici = Object.keys(DB).map(function(c) { return "• " + c; }).join("<br>");
+      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Codice: <b>' + barcode + '</b><br><br>Prova con uno dei codici demo:<br>' + listaCodici + '</div>';
+      return;
+    }
+
+    var p = mapApiToProduct(data.product, barcode);
+    renderProduct(p, "Open Pet Food Facts");
+  } catch (err) {
+    card.innerHTML = '<div class="empty">⚠️ API Open Pet Food Facts non raggiungibile.<br>Controlla la connessione e riprova.</div>';
+  }
+}
+
+function renderCatalog() {
+  var el = document.getElementById("catalog");
+  var animal = selectedAnimal;
+  el.innerHTML = Object.keys(DB)
+    .filter(function(code) { return DB[code].animal === animal; })
+    .map(function(code) {
+      var p = DB[code];
+      var cls = p.score >= 70 ? "verde" : p.score >= 40 ? "giallo" : "rosso";
+      return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
+        '<div><b>' + p.name + '</b><br><span style="color:#888;font-size:11px">' + p.brand + '</span></div>' +
+        '<span class="cat-score ' + cls + '">' + p.score + '</span>' +
+      '</div>';
+    }).join("");
+}
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js')
+        .then(reg => console.log('SW ok:', reg.scope))
+        .catch(err => console.error('SW err:', err));
+    });
+  }
+</script>
+</body>
+</html>
