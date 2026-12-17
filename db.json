@@ -1,0 +1,235 @@
+{
+  "8001234567890": {
+    "name": "Crocchette Adult Pollo",
+    "brand": "MarcaPremium",
+    "animal": "cane",
+    "score": 88,
+    "ingredients": "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
+    "nutrition": { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
+    "additivi": "Vitamine A, D3, E; minerali elencati per nome.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo disidratato specifico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno rilevato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 28% · Grassi 16%", "badge": "ok" }
+    ],
+    "verdict": "Ottimo. Proteine di alta qualità, ingredienti trasparenti, nessun additivo sospetto."
+  },
+  "8009876543210": {
+    "name": "Crocchette Economiche",
+    "brand": "RisparmioPet",
+    "animal": "cane",
+    "score": 35,
+    "ingredients": "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
+    "nutrition": { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
+    "additivi": "BHA, BHT, coloranti artificiali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Sottoprodotti animali generici", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "BHA + BHT + coloranti", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 20% · Grassi 8%", "badge": "mid" }
+    ],
+    "verdict": "Scarso. Sottoprodotti animali non specificati, additivi potenzialmente dannosi. Sconsigliato."
+  },
+  "8012345678901": {
+    "name": "Crocchette Gatto Sterilizzato",
+    "brand": "FelinoPlus",
+    "animal": "gatto",
+    "score": 72,
+    "ingredients": "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
+    "nutrition": { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
+    "additivi": "Vitamine e minerali elencati per nome. Taurina presente.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo + tacchino specifici", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Buona, 'grasso animale' generico", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno rilevato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 12%", "badge": "ok" }
+    ],
+    "verdict": "Buono. Proteine di qualità e taurina presente. Migliorabile la trasparenza del grasso animale."
+  },
+  "8055556667778": {
+    "name": "Crocchette Gatto Economiche",
+    "brand": "GattoRisparmio",
+    "animal": "gatto",
+    "score": 28,
+    "ingredients": "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
+    "nutrition": { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
+    "additivi": "BHA, coloranti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Sottoprodotti animali generici", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Solo categorie generiche", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "BHA + coloranti", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 25% · Grassi 9%", "badge": "mid" }
+    ],
+    "verdict": "Scarso. Ingredienti non specificati, BHA e coloranti. Sconsigliato."
+  },
+  "8023456789012": {
+    "name": "Crocchette Grain-Free Salmone",
+    "brand": "NaturalPet",
+    "animal": "cane",
+    "score": 92,
+    "ingredients": "Salmone disidratato (35%), patate dolci, piselli, olio di salmone, polpa di mela, lievito, vitamina E, zinco, ferro.",
+    "nutrition": { "Proteine": "30%", "Grassi": "15%", "Fibra": "4%", "Ceneri": "7%" },
+    "additivi": "Vitamina E, zinco, ferro. Nessun additivo sintetico.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone disidratato 35%", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Completa e specifica", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno rilevato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 30% · Grassi 15%", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Proteine di alta qualità, senza cereali, ingredienti trasparenti."
+  },
+  "8001234567891": {
+    "name": "Ultima Cat Adulto 1-10 Anni con Manzo",
+    "brand": "Ultima",
+    "animal": "gatto",
+    "score": 60,
+    "ingredients": "Frumento integrale (16%), proteina di mais, proteine disidratate di pollame, mais integrale (9%), piselli disidratati (8%), grasso animale (pollame, maiale), farina di mais, frattaglie di manzo (6%), proteine animali idrolizzate, orzo integrale (4%), sostanze minerali.",
+    "nutrition": { "Proteine": "34%", "Grassi": "13%", "Fibra": "2%", "Ceneri": "6.5%", "Taurina": "1200 mg/kg" },
+    "additivi": "Vitamina A, D3, E, taurina 1200 mg/kg, minerali, cloruro di ammonio, antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "34% ma base di cereali", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "'Pollame' e 'antiossidanti' generici", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 13%", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Buon profilo nutrizionale ma base di cereali economici e fonti generiche. Accettabile, non premium."
+  },
+  "8001234567892": {
+    "name": "Gourmet Gold Mousse con Pollo",
+    "brand": "Purina",
+    "animal": "gatto",
+    "score": 45,
+    "tipo": "complementare",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Carni e derivati (58% di cui pollo 12%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
+    "nutrition": { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
+    "additivi": "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni generiche (pollo solo 12%)", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Aromatizzanti, zuccheri", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10.5% · Taurina 530 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Scarso. Carni generiche (pollo solo 12%), zuccheri e aromatizzanti. Sfizio occasionale, non base quotidiana."
+  },
+  "8001234567893": {
+    "name": "Gourmet Gold Mousse con Pesce dell'Oceano",
+    "brand": "Purina",
+    "animal": "gatto",
+    "score": 45,
+    "tipo": "complementare",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Carni e derivati, Pesci e sottoprodotti dei pesci (pesce dell'oceano 4%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
+    "nutrition": { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
+    "additivi": "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni generiche (pesce solo 4%)", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Aromatizzanti, zuccheri", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10.5% · Taurina 530 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Scarso. Carni generiche, pesce solo 4%. Zuccheri e aromatizzanti. Sfizio occasionale."
+  },
+  "8005852850072": {
+    "name": "ADoC Naturally Filetti di Pollo con Manzo in Gelatina",
+    "brand": "ADoC",
+    "animal": "cane",
+    "score": 75,
+    "tipo": "complementare",
+    "suggerimenti": [
+      { "codice": "SUGG-HICHICKEN", "nome": "HiChicken Pollo (crocchette complete)" },
+      { "codice": "SUGG-BAO", "nome": "Bao Esselunga Pollo, Riso e Verdure (crocchette complete)" }
+    ],
+    "ingredients": "Pollo 65,3%, Manzo 4,6%, Riso 2,9%.",
+    "nutrition": { "Proteine": "11.2%", "Grassi": "1.8%", "Fibra": "0.1%", "Ceneri": "0.6%", "Umidità": "85%" },
+    "additivi": "Nessun additivo dichiarato.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 65,3% e manzo 4,6% specifici", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Solo 3 ingredienti specificati", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno dichiarato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Complementare (proteine 11,2%)", "badge": "mid" }
+    ],
+    "verdict": "Buono come complemento. Ingredienti specifici, senza additivi. Va abbinato a un alimento completo."
+  },
+  "8001154120806": {
+    "name": "HFC Natural Filetto di Pollo",
+    "brand": "Almo Nature",
+    "animal": "gatto",
+    "score": 82,
+    "tipo": "complementare",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Filetto di pollo 75%, brodo di pollo 24%, riso 1%.",
+    "nutrition": { "Proteine": "16%", "Grassi": "0.5%", "Fibra": "0.1%", "Ceneri": "1%", "Umidità": "77%" },
+    "additivi": "Nessun additivo dichiarato (HFC: ingredienti idonei al consumo umano).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Filetto di pollo 75% (monoproteico)", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Solo 3 ingredienti specificati", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno dichiarato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Complementare (proteine 16%)", "badge": "mid" }
+    ],
+    "verdict": "Ottimo come complemento. Ingredienti HFC di alta qualità, monoproteico, senza additivi. Va abbinato a un alimento completo."
+  },
+  "8001234500066": {
+    "name": "Le Chat Excellence Adult Pollo con riso, uova, mela",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "score": 78,
+    "ingredients": "Pollo disidratato (27%), riso (15%), granturco, grasso animale (olio di pollo purificato 99,5%), pesce disidratato (salmone), lieviti di birra, uova intere essiccate (1,2%), polpa di mele (1%), proteine animali idrolizzate (fegato), MOS 1%, FOS 0,75%, Yucca schidigera.",
+    "nutrition": { "Proteine": "33%", "Grassi": "14%", "Fibra": "1.6%", "Ceneri": "7%", "Calcio": "1.4%", "Fosforo": "1%", "Taurina": "1200 mg/kg" },
+    "additivi": "Vitamine A, D3, E, minerali, DL-Metionina 1000 mg/kg, taurina 1200 mg/kg. Antiossidanti naturali (tocoferoli).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo disidratato 27%, salmone, uova", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Additivi per nome, antiossidanti naturali", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 33% · Grassi 14% · Taurina 1200 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Prodotto completo di qualità: pollo specifico, taurina adeguata, antiossidanti naturali. Unico neo: granturco al terzo posto. Ottimo rapporto qualità-prezzo."
+  },
+  "8005852121066": {
+    "name": "Schesir Cat Monoprotein Adult con Pollo",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "score": 85,
+    "ingredients": "Pollo 44% (di cui fresco 10%), riso, piselli disidratati, grasso di pollame purificato, orzo, ceci disidratati, lenticchie disidratate, proteine di pollo idrolizzate, polpa di barbabietola (2%), lievito di birra (1%), semi di lino, mais raffinato, olio di salmone (0,5%), FOS 0,5%, Yucca schidigera.",
+    "nutrition": { "Proteine": "35%", "Grassi": "17%", "Fibra": "2%", "Ceneri": "7%", "Calcio": "1.2%", "Fosforo": "1%", "Omega 6": "3.5%", "Omega 3": "0.8%" },
+    "additivi": "Vitamine e minerali per nome. Taurina presente. Antiossidanti naturali (tocoferoli).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 44% (fresco 10%), monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Tutti specificati con percentuali", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno, solo antiossidanti naturali", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 17% · Omega 3/6", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Crocchette monoproteiche di alta qualità: pollo come unica fonte animale (44%), ingredienti chiari, ricco di Omega 3 e 6. Ideale per gatti con sensibilità alimentari."
+  },
+  "8001234567894": {
+    "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "score": 50,
+    "tipo": "completo",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Carni e derivati (46% di cui pollo 26%), sottoprodotti di origine vegetale, sostanze minerali, zuccheri.",
+    "nutrition": { "Proteine": "8.5%", "Grassi": "4.5%", "Fibra": "0.05%", "Ceneri": "2.5%", "Umidità": "81%", "Taurina": "670 mg/kg" },
+    "additivi": "Vitamina D3 208 UI/kg, minerali, taurina 670 mg/kg, aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni 46% (pollo 26%) – categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Completo, proteine basse (8.5%)", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
+  }
+}

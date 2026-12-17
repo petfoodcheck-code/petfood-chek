@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PetFood Chek</title>
+<meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="icon-192x192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
@@ -16,8 +17,8 @@
   .header { background: linear-gradient(135deg, #e65100, #ff9800); color: #fff; padding: 22px 20px; }
   .header h1 { font-size: 20px; }
   .header p { font-size: 12px; opacity: .9; margin-top: 3px; }
-  .tabs { display: flex; background: #fff3e0; }
-  .tab { flex: 1; padding: 12px; text-align: center; font-size: 12px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; transition: .2s; }
+  .tabs { display: flex; background: #fff3e0; overflow-x: auto; }
+  .tab { flex: 1; padding: 10px 3px; text-align: center; font-size: 10.5px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; transition: .2s; white-space: nowrap; }
   .tab.active { color: #e65100; border-bottom-color: #e65100; background: #fff; }
   .content { padding: 16px; display: none; }
   .content.active { display: block; animation: fade .3s; }
@@ -62,6 +63,36 @@
   .cat-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; background: #fafafa; border-radius: 10px; margin-bottom: 8px; font-size: 13px; cursor: pointer; }
   .cat-score { font-weight: 700; padding: 4px 10px; border-radius: 12px; color: #fff; font-size: 12px; }
   .empty { text-align: center; color: #999; font-size: 13px; padding: 20px; }
+  .subtabs { display: flex; gap: 8px; margin-bottom: 10px; }
+  .subtab { flex: 1; width: auto; padding: 8px; border-radius: 8px; border: 1px solid #ffcc80; background: #fff3e0; color: #e65100; font-size: 12px; font-weight: 600; cursor: pointer; margin-top: 0; }
+  .subtab.active { background: #e65100; color: #fff; border-color: #e65100; }
+  .saved-item { display: flex; gap: 8px; align-items: center; padding: 10px; background: #fafafa; border-radius: 10px; margin-bottom: 8px; font-size: 12px; }
+  .saved-main { flex: 1; cursor: pointer; min-width: 0; }
+  .saved-main b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .saved-actions { display: flex; flex-direction: column; gap: 4px; }
+  .mini-btn { width: auto; padding: 4px 7px; font-size: 11px; margin: 0; border-radius: 6px; background: #ffe0b2; color: #e65100; }
+  .mini-btn:hover { background: #ffcc80; }
+  .mini-btn.active { background: #e65100; color: #fff; }
+  .card-actions { display: flex; gap: 8px; margin-top: 10px; }
+  .card-actions button { margin-top: 0; flex: 1; padding: 10px 6px; font-size: 12px; }
+  .compare-grid { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; }
+  .compare-col { min-width: 150px; flex: 1; background: #fafafa; border-radius: 12px; padding: 10px; font-size: 11px; }
+  .compare-section { margin-top: 8px; padding-top: 6px; border-top: 1px solid #eee; line-height: 1.4; }
+  .compare-crit { display: flex; flex-direction: column; gap: 2px; margin-bottom: 4px; }
+  .compare-crit .badge { white-space: normal; text-align: left; font-size: 9px; }
+  .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+  .modal-overlay.open { display: flex; }
+  .modal { background: #fff; border-radius: 18px; padding: 18px; width: 100%; max-width: 380px; max-height: 90vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+  .modal h3 { font-size: 16px; color: #e65100; margin-bottom: 4px; }
+  .modal-sub { font-size: 11.5px; color: #666; margin-bottom: 10px; }
+  .modal label { display: block; font-size: 11.5px; color: #555; margin: 8px 0 4px; }
+  .modal input, .modal select, .modal textarea { width: 100%; padding: 9px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 13px; background: #fff; font-family: inherit; }
+  .modal textarea { resize: vertical; }
+  .modal-actions { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+  .modal-actions button { margin-top: 0; padding: 10px; font-size: 13px; }
+  .modal-hint { font-size: 10.5px; color: #777; line-height: 1.4; margin-top: 10px; }
+    .modal-hint a { color: #e65100; }
+  #catalogSearch { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 14px; background: #fff; margin-bottom: 10px; }
 </style>
 </head>
 <body>
@@ -72,9 +103,11 @@
   </div>
 
   <div class="tabs">
-    <div class="tab active" onclick="switchTab(0)">📷 Scansiona</div>
+    <div class="tab active" onclick="switchTab(0)">📷 Scan</div>
     <div class="tab" onclick="switchTab(1)">📋 Catalogo</div>
-    <div class="tab" onclick="switchTab(2)">🔬 Come funziona</div>
+    <div class="tab" onclick="switchTab(2)">⭐ Salvati</div>
+    <div class="tab" onclick="switchTab(3)">⚖️ Confronta</div>
+    <div class="tab" onclick="switchTab(4)">🔬 Info</div>
   </div>
 
   <div class="content active" id="tab0">
@@ -94,18 +127,35 @@
     <div class="card" id="result"></div>
   </div>
 
-  <div class="content" id="tab1">
-    <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti nel database demo (clicca per analizzare):</p>
+    <div class="content" id="tab1">
+    <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti nel database (caricato da db.json):</p>
+    <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
     <div id="catalog"></div>
   </div>
 
   <div class="content" id="tab2">
+    <div class="subtabs">
+      <button class="subtab active" id="subFav" onclick="switchSavedView('fav')">⭐ Preferiti</button>
+      <button class="subtab" id="subHist" onclick="switchSavedView('hist')">🕘 Storico</button>
+    </div>
+    <div id="savedList"></div>
+    <button class="secondary" onclick="clearSavedView()" style="margin-top:10px">🗑 Svuota</button>
+    <p style="font-size:10px;color:#999;margin-top:10px;text-align:center">Preferiti e storico sono salvati solo su questo dispositivo.</p>
+  </div>
+
+  <div class="content" id="tab3">
+    <p style="font-size:12px;color:#666;margin-bottom:10px">Aggiungi 2-3 prodotti con il pulsante "➕ Confronta" dalla scheda prodotto o dai Salvati.</p>
+    <div id="compareArea"></div>
+    <button class="secondary" onclick="clearCompare()" style="margin-top:10px">🗑 Svuota confronto</button>
+  </div>
+
+  <div class="content" id="tab4">
     <h3 style="font-size:14px;color:#e65100;margin-bottom:8px">Come calcoliamo il punteggio</h3>
     <ul style="font-size:12px;color:#444;line-height:1.8;padding-left:18px">
-      <li><b>Qualità proteine (35 pt)</b>: fonte animale chiara e specifica = alto; "sottoprodotti animali" generici = basso</li>
-      <li><b>Trasparenza ingredienti (25 pt)</b>: additivi elencati per nome = alto; categorie generiche = basso</li>
-      <li><b>Additivi a rischio (25 pt)</b>: penalità per BHA, BHT, etossichina, propilenglicole, coloranti</li>
-      <li><b>Equilibrio nutrizionale (15 pt)</b>: rapporto proteine/grassi/carboidrati adeguato alla specie</li>
+      <li><b>Qualità proteine (35 pt)</b>: fonte animale specifica in testa e percentuale dichiarata = alto; carni/sottoprodotti generici o cereali in testa = basso</li>
+      <li><b>Trasparenza ingredienti (25 pt)</b>: percentuali e additivi elencati per nome = alto; categorie generiche o antiossidanti non specificati = basso</li>
+      <li><b>Additivi a rischio (25 pt)</b>: penalità per BHA/E320, BHT/E321, etossichina/E324, propilenglicole/E1520, coloranti, zuccheri, aromatizzanti e carni generiche</li>
+      <li><b>Equilibrio nutrizionale (15 pt)</b>: proteine/grassi calcolati sulla materia secca per gli umidi, soglie diverse cane/gatto, controllo taurina per il gatto</li>
     </ul>
     <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Fonti autorevoli</h3>
     <ul style="font-size:12px;color:#444;line-height:1.8;padding-left:18px">
@@ -116,219 +166,88 @@
     </ul>
     <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Il nostro impegno</h3>
     <p style="font-size:12px;color:#444;line-height:1.7">Non accettiamo soldi dalle aziende che valutiamo. Il punteggio è indipendente.</p>
-    <p style="font-size:11px;color:#777;margin-top:10px">Per prodotti non presenti nel database locale, i dati vengono recuperati dall'API pubblica Open Pet Food Facts.</p>
+        <p style="font-size:11px;color:#777;margin-top:10px">Per prodotti non presenti nel database locale, i dati vengono recuperati dall'API pubblica Open Pet Food Facts e il punteggio è calcolato automaticamente.</p>
+    <div style="margin-top:16px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">❤️ Ti piace PetFood Chek?</h3>
+      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Installa l'app sul tuo telefono e condividila con altri proprietari di cani e gatti.</p>
+      <button onclick="installApp()" style="margin-top:0">📲 Installa l'app</button>
+      <button class="secondary" onclick="shareApp()">📤 Condividi l'app</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="addProductModal" onclick="if(event.target===this) closeAddProductModal()">
+  <div class="modal">
+    <h3>➕ Aiutaci a migliorare l'app</h3>
+    <p class="modal-sub">Prodotto non trovato? Segnalalo: lo aggiungeremo al database locale.</p>
+    <label>Codice a barre</label>
+    <input type="text" id="apCode" readonly>
+    <label>Nome prodotto *</label>
+    <input type="text" id="apName" placeholder="Es. Crocchette Adult Pollo">
+    <label>Marca</label>
+    <input type="text" id="apBrand" placeholder="Es. Monge">
+    <label>Animale</label>
+    <select id="apAnimal">
+      <option value="cane">🐶 Cane</option>
+      <option value="gatto">🐱 Gatto</option>
+    </select>
+    <label>Ingredienti (se li hai sulla confezione)</label>
+    <textarea id="apIngredients" rows="4" placeholder="Incolla qui la lista ingredienti..."></textarea>
+    <label>Note (facoltativo)</label>
+    <input type="text" id="apNotes" placeholder="Es. foto etichetta, link, ...">
+    <div class="modal-actions">
+      <button onclick="sendAddProductEmail()">✉️ Invia segnalazione</button>
+      <button class="secondary" onclick="copyAddProductText()">📋 Copia testo</button>
+      <button class="secondary" onclick="closeAddProductModal()">Annulla</button>
+    </div>
+    <p class="modal-hint">In alternativa puoi aggiungere il prodotto direttamente su <a href="#" id="apOffLink" target="_blank" rel="noopener">Open Pet Food Facts</a>: una volta approvato, l'app lo troverà automaticamente.</p>
   </div>
 </div>
 
 <script>
-const DB = {
-  "8001234567890": {
-    name: "Crocchette Adult Pollo", brand: "MarcaPremium", animal: "cane", score: 88,
-    ingredients: "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
-    nutrition: { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
-    additivi: "Vitamine A, D3, E; minerali elencati per nome.",
-    criteria: [
-      { label: "Qualità proteine", value: "Pollo disidratato specifico", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Additivi elencati per nome", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 28% · Grassi 16%", badge: "ok" }
-    ],
-    verdict: "Ottimo. Proteine di alta qualità, ingredienti trasparenti, nessun additivo sospetto."
-  },
-  "8009876543210": {
-    name: "Crocchette Economiche", brand: "RisparmioPet", animal: "cane", score: 35,
-    ingredients: "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
-    nutrition: { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
-    additivi: "BHA, BHT, coloranti artificiali.",
-    criteria: [
-      { label: "Qualità proteine", value: "Sottoprodotti animali generici", badge: "ko" },
-      { label: "Trasparenza ingredienti", value: "Categorie generiche", badge: "ko" },
-      { label: "Additivi a rischio", value: "BHA + BHT + coloranti", badge: "ko" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 20% · Grassi 8%", badge: "mid" }
-    ],
-    verdict: "Scarso. Sottoprodotti animali non specificati, additivi potenzialmente dannosi. Sconsigliato."
-  },
-  "8012345678901": {
-    name: "Crocchette Gatto Sterilizzato", brand: "FelinoPlus", animal: "gatto", score: 72,
-    ingredients: "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
-    nutrition: { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
-    additivi: "Vitamine e minerali elencati per nome. Taurina presente.",
-    criteria: [
-      { label: "Qualità proteine", value: "Pollo + tacchino specifici", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Buona, 'grasso animale' generico", badge: "mid" },
-      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 34% · Grassi 12%", badge: "ok" }
-    ],
-    verdict: "Buono. Proteine di qualità e taurina presente. Migliorabile la trasparenza del grasso animale."
-  },
-  "8055556667778": {
-    name: "Crocchette Gatto Economiche", brand: "GattoRisparmio", animal: "gatto", score: 28,
-    ingredients: "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
-    nutrition: { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
-    additivi: "BHA, coloranti.",
-    criteria: [
-      { label: "Qualità proteine", value: "Sottoprodotti animali generici", badge: "ko" },
-      { label: "Trasparenza ingredienti", value: "Solo categorie generiche", badge: "ko" },
-      { label: "Additivi a rischio", value: "BHA + coloranti", badge: "ko" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 25% · Grassi 9%", badge: "mid" }
-    ],
-    verdict: "Scarso. Ingredienti non specificati, BHA e coloranti. Sconsigliato."
-  },
-  "8023456789012": {
-    name: "Crocchette Grain-Free Salmone", brand: "NaturalPet", animal: "cane", score: 92,
-    ingredients: "Salmone disidratato (35%), patate dolci, piselli, olio di salmone, polpa di mela, lievito, vitamina E, zinco, ferro.",
-    nutrition: { "Proteine": "30%", "Grassi": "15%", "Fibra": "4%", "Ceneri": "7%" },
-    additivi: "Vitamina E, zinco, ferro. Nessun additivo sintetico.",
-    criteria: [
-      { label: "Qualità proteine", value: "Salmone disidratato 35%", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Completa e specifica", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno rilevato", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 30% · Grassi 15%", badge: "ok" }
-    ],
-    verdict: "Eccellente. Proteine di alta qualità, senza cereali, ingredienti trasparenti."
-  },
-  "8001234567891": {
-    name: "Ultima Cat Adulto 1-10 Anni con Manzo", brand: "Ultima", animal: "gatto", score: 60,
-    ingredients: "Frumento integrale (16%), proteina di mais, proteine disidratate di pollame, mais integrale (9%), piselli disidratati (8%), grasso animale (pollame, maiale), farina di mais, frattaglie di manzo (6%), proteine animali idrolizzate, orzo integrale (4%), sostanze minerali.",
-    nutrition: { "Proteine": "34%", "Grassi": "13%", "Fibra": "2%", "Ceneri": "6.5%", "Taurina": "1200 mg/kg" },
-    additivi: "Vitamina A, D3, E, taurina 1200 mg/kg, minerali, cloruro di ammonio, antiossidanti.",
-    criteria: [
-      { label: "Qualità proteine", value: "34% ma base di cereali", badge: "mid" },
-      { label: "Trasparenza ingredienti", value: "'Pollame' e 'antiossidanti' generici", badge: "mid" },
-      { label: "Additivi a rischio", value: "Nessun BHA/BHT/colorante", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 34% · Grassi 13%", badge: "ok" }
-    ],
-    verdict: "Nella media. Buon profilo nutrizionale ma base di cereali economici e fonti generiche. Accettabile, non premium."
-  },
-  "8001234567892": {
-    name: "Gourmet Gold Mousse con Pollo", brand: "Purina", animal: "gatto", score: 45,
-    tipo: "complementare",
-    suggerimenti: [
-      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    ingredients: "Carni e derivati (58% di cui pollo 12%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
-    nutrition: { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
-    additivi: "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
-    criteria: [
-      { label: "Qualità proteine", value: "Carni generiche (pollo solo 12%)", badge: "ko" },
-      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "ko" },
-      { label: "Additivi a rischio", value: "Aromatizzanti, zuccheri", badge: "mid" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 10.5% · Taurina 530 mg/kg", badge: "mid" }
-    ],
-    verdict: "Scarso. Carni generiche (pollo solo 12%), zuccheri e aromatizzanti. Sfizio occasionale, non base quotidiana."
-  },
-  "8001234567893": {
-    name: "Gourmet Gold Mousse con Pesce dell'Oceano", brand: "Purina", animal: "gatto", score: 45,
-    tipo: "complementare",
-    suggerimenti: [
-      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    ingredients: "Carni e derivati, Pesci e sottoprodotti dei pesci (pesce dell'oceano 4%), sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
-    nutrition: { "Proteine": "10.5%", "Grassi": "6.5%", "Fibra": "0.05%", "Ceneri": "3.0%", "Umidità": "77.5%", "Taurina": "530 mg/kg" },
-    additivi: "Vitamina A, D3, minerali, taurina 530 mg/kg, aromatizzanti.",
-    criteria: [
-      { label: "Qualità proteine", value: "Carni generiche (pesce solo 4%)", badge: "ko" },
-      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "ko" },
-      { label: "Additivi a rischio", value: "Aromatizzanti, zuccheri", badge: "mid" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 10.5% · Taurina 530 mg/kg", badge: "mid" }
-    ],
-    verdict: "Scarso. Carni generiche, pesce solo 4%. Zuccheri e aromatizzanti. Sfizio occasionale."
-  },
-  "8005852850072": {
-    name: "ADoC Naturally Filetti di Pollo con Manzo in Gelatina", brand: "ADoC", animal: "cane", score: 75,
-    tipo: "complementare",
-    suggerimenti: [
-      { codice: "SUGG-HICHICKEN", nome: "HiChicken Pollo (crocchette complete)" },
-      { codice: "SUGG-BAO", nome: "Bao Esselunga Pollo, Riso e Verdure (crocchette complete)" }
-    ],
-    ingredients: "Pollo 65,3%, Manzo 4,6%, Riso 2,9%.",
-    nutrition: { "Proteine": "11.2%", "Grassi": "1.8%", "Fibra": "0.1%", "Ceneri": "0.6%", "Umidità": "85%" },
-    additivi: "Nessun additivo dichiarato.",
-    criteria: [
-      { label: "Qualità proteine", value: "Pollo 65,3% e manzo 4,6% specifici", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Solo 3 ingredienti specificati", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno dichiarato", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Complementare (proteine 11,2%)", badge: "mid" }
-    ],
-    verdict: "Buono come complemento. Ingredienti specifici, senza additivi. Va abbinato a un alimento completo."
-  },
-  "8001154120806": {
-    name: "HFC Natural Filetto di Pollo", brand: "Almo Nature", animal: "gatto", score: 82,
-    tipo: "complementare",
-    suggerimenti: [
-      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    ingredients: "Filetto di pollo 75%, brodo di pollo 24%, riso 1%.",
-    nutrition: { "Proteine": "16%", "Grassi": "0.5%", "Fibra": "0.1%", "Ceneri": "1%", "Umidità": "77%" },
-    additivi: "Nessun additivo dichiarato (HFC: ingredienti idonei al consumo umano).",
-    criteria: [
-      { label: "Qualità proteine", value: "Filetto di pollo 75% (monoproteico)", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Solo 3 ingredienti specificati", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno dichiarato", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Complementare (proteine 16%)", badge: "mid" }
-    ],
-    verdict: "Ottimo come complemento. Ingredienti HFC di alta qualità, monoproteico, senza additivi. Va abbinato a un alimento completo."
-  },
-  "8001234500066": {
-    name: "Le Chat Excellence Adult Pollo con riso, uova, mela", brand: "LeChat (Monge)", animal: "gatto", score: 78,
-    ingredients: "Pollo disidratato (27%), riso (15%), granturco, grasso animale (olio di pollo purificato 99,5%), pesce disidratato (salmone), lieviti di birra, uova intere essiccate (1,2%), polpa di mele (1%), proteine animali idrolizzate (fegato), MOS 1%, FOS 0,75%, Yucca schidigera.",
-    nutrition: { "Proteine": "33%", "Grassi": "14%", "Fibra": "1.6%", "Ceneri": "7%", "Calcio": "1.4%", "Fosforo": "1%", "Taurina": "1200 mg/kg" },
-    additivi: "Vitamine A, D3, E, minerali, DL-Metionina 1000 mg/kg, taurina 1200 mg/kg. Antiossidanti naturali (tocoferoli).",
-    criteria: [
-      { label: "Qualità proteine", value: "Pollo disidratato 27%, salmone, uova", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Additivi per nome, antiossidanti naturali", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno (solo tocoferoli naturali)", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 33% · Grassi 14% · Taurina 1200 mg/kg", badge: "ok" }
-    ],
-    verdict: "Buono. Prodotto completo di qualità: pollo specifico, taurina adeguata, antiossidanti naturali. Unico neo: granturco al terzo posto. Ottimo rapporto qualità-prezzo."
-  },
-  "8005852121066": {
-    name: "Schesir Cat Monoprotein Adult con Pollo", brand: "Schesir", animal: "gatto", score: 85,
-    ingredients: "Pollo 44% (di cui fresco 10%), riso, piselli disidratati, grasso di pollame purificato, orzo, ceci disidratati, lenticchie disidratate, proteine di pollo idrolizzate, polpa di barbabietola (2%), lievito di birra (1%), semi di lino, mais raffinato, olio di salmone (0,5%), FOS 0,5%, Yucca schidigera.",
-    nutrition: { "Proteine": "35%", "Grassi": "17%", "Fibra": "2%", "Ceneri": "7%", "Calcio": "1.2%", "Fosforo": "1%", "Omega 6": "3.5%", "Omega 3": "0.8%" },
-    additivi: "Vitamine e minerali per nome. Taurina presente. Antiossidanti naturali (tocoferoli).",
-    criteria: [
-      { label: "Qualità proteine", value: "Pollo 44% (fresco 10%), monoproteico", badge: "ok" },
-      { label: "Trasparenza ingredienti", value: "Tutti specificati con percentuali", badge: "ok" },
-      { label: "Additivi a rischio", value: "Nessuno, solo antiossidanti naturali", badge: "ok" },
-      { label: "Equilibrio nutrizionale", value: "Proteine 35% · Grassi 17% · Omega 3/6", badge: "ok" }
-    ],
-    verdict: "Eccellente. Crocchette monoproteiche di alta qualità: pollo come unica fonte animale (44%), ingredienti chiari, ricco di Omega 3 e 6. Ideale per gatti con sensibilità alimentari."
-  },
-  "8001234567894": {
-    name: "Gourmet Mousse con Pollo e Salsa (4x57g)", brand: "Purina", animal: "gatto", score: 50,
-    tipo: "completo",
-    suggerimenti: [
-      { codice: "8005852121066", nome: "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { codice: "8001234500066", nome: "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    ingredients: "Carni e derivati (46% di cui pollo 26%), sottoprodotti di origine vegetale, sostanze minerali, zuccheri.",
-    nutrition: { "Proteine": "8.5%", "Grassi": "4.5%", "Fibra": "0.05%", "Ceneri": "2.5%", "Umidità": "81%", "Taurina": "670 mg/kg" },
-    additivi: "Vitamina D3 208 UI/kg, minerali, taurina 670 mg/kg, aromatizzanti.",
-    criteria: [
-      { label: "Qualità proteine", value: "Carni 46% (pollo 26%) – categoria generica", badge: "mid" },
-      { label: "Trasparenza ingredienti", value: "Categorie generiche + zuccheri", badge: "mid" },
-      { label: "Additivi a rischio", value: "Zuccheri + aromatizzanti", badge: "mid" },
-      { label: "Equilibrio nutrizionale", value: "Completo, proteine basse (8.5%)", badge: "mid" }
-    ],
-    verdict: "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
-  }
-};
+let DB = {};
+let dbLoaded = false;
 
-const RISKY_ADDITIVES = ["BHA", "BHT", "etossichina", "propilenglicole", "coloranti", "sottoprodotti animali", "sottoprodotti vegetali"];
-
-function containsRisky(text) {
-  if (!text) return [];
-  var lower = text.toLowerCase();
-  return RISKY_ADDITIVES.filter(function(a) { return lower.indexOf(a.toLowerCase()) !== -1; });
+async function loadDB() {
+  if (dbLoaded) return DB;
+  const res = await fetch("db.json?v=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) throw new Error("db.json HTTP " + res.status);
+  DB = await res.json();
+  dbLoaded = true;
+  return DB;
 }
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function(m) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+  });
+}
+
+function loadLS(key, fallback) {
+  try {
+    var v = JSON.parse(localStorage.getItem(key));
+    return Array.isArray(v) ? v : fallback;
+  } catch (e) { return fallback; }
+}
+function saveLS(key, val) {
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+}
+
+var historyList = loadLS("pfc_history", []);
+var favorites = loadLS("pfc_favorites", []);
+var compareList = loadLS("pfc_compare", []);
+var savedView = "fav";
 
 var html5Qr = null;
 var scanning = false;
 var selectedAnimal = "cane";
+var currentProduct = null;
+var currentCode = null;
+var currentSource = null;
+
+function scoreCls(score) {
+  return score >= 70 ? "verde" : score >= 40 ? "giallo" : "rosso";
+}
 
 function selectAnimal(animal, btn) {
   selectedAnimal = animal;
@@ -342,13 +261,19 @@ function switchTab(i) {
   document.querySelectorAll(".content").forEach(function(c, idx) { c.classList.toggle("active", idx === i); });
   if (i !== 0) stopScanner();
   if (i === 1) renderCatalog();
+  if (i === 2) renderSaved();
+  if (i === 3) renderCompare();
 }
 
 function startScanner() {
   if (scanning) return;
   html5Qr = new Html5Qrcode("reader");
   html5Qr.start({ facingMode: "environment" }, { fps: 10, qrbox: 250 },
-    function(decodedText) { stopScanner(); document.getElementById("barcodeInput").value = decodedText; lookupBarcode(decodedText); },
+    function(decodedText) {
+      stopScanner();
+      document.getElementById("barcodeInput").value = decodedText;
+      lookupBarcode(decodedText);
+    },
     function() {}
   ).then(function() {
     scanning = true;
@@ -374,7 +299,7 @@ function toggleSection(id) {
   if (el) {
     el.classList.toggle("open");
     var isOpen = el.classList.contains("open");
-    btn.innerHTML = btn.innerHTML.replace(isOpen ? "▾" : "▸", isOpen ? "▸" : "▾");
+    if (btn) btn.innerHTML = btn.innerHTML.replace(isOpen ? "▾" : "▸", isOpen ? "▸" : "▾");
   }
 }
 
@@ -382,6 +307,204 @@ function showProductFromCatalog(code) {
   document.getElementById("barcodeInput").value = code;
   switchTab(0);
   lookupBarcode(code);
+}
+
+function recordHistory(code, product, source) {
+  if (!code || !product) return;
+  historyList = historyList.filter(function(r) { return r.code !== code; });
+  historyList.unshift({ code: code, savedAt: Date.now(), source: source || "", product: product });
+  if (historyList.length > 40) historyList = historyList.slice(0, 40);
+  saveLS("pfc_history", historyList);
+  if (document.getElementById("tab2").classList.contains("active") && savedView === "hist") renderSaved();
+}
+
+function isFavorite(code) {
+  return favorites.some(function(r) { return r.code === code; });
+}
+function isInCompare(code) {
+  return compareList.some(function(r) { return r.code === code; });
+}
+
+function toggleFavorite(code, product) {
+  if (!code || !product) return;
+  if (isFavorite(code)) {
+    favorites = favorites.filter(function(r) { return r.code !== code; });
+  } else {
+    favorites.unshift({ code: code, savedAt: Date.now(), product: product });
+    if (favorites.length > 60) favorites = favorites.slice(0, 60);
+  }
+  saveLS("pfc_favorites", favorites);
+  updateProductButtons();
+  if (document.getElementById("tab2").classList.contains("active")) renderSaved();
+}
+function toggleFavoriteCurrent() {
+  if (currentCode && currentProduct) toggleFavorite(currentCode, currentProduct);
+}
+
+function toggleCompare(code, product) {
+  if (!code || !product) return;
+  if (isInCompare(code)) {
+    compareList = compareList.filter(function(r) { return r.code !== code; });
+  } else {
+    if (compareList.length >= 3) {
+      alert("Puoi confrontare al massimo 3 prodotti. Rimuovine uno dal confronto.");
+      return;
+    }
+    compareList.push({ code: code, product: product });
+  }
+  saveLS("pfc_compare", compareList);
+  updateProductButtons();
+  if (document.getElementById("tab3").classList.contains("active")) renderCompare();
+  if (document.getElementById("tab2").classList.contains("active")) renderSaved();
+}
+function toggleCompareCurrent() {
+  if (currentCode && currentProduct) toggleCompare(currentCode, currentProduct);
+}
+
+function updateProductButtons() {
+  var favBtn = document.getElementById("favBtn");
+  var cmpBtn = document.getElementById("cmpBtn");
+  if (favBtn) favBtn.textContent = isFavorite(currentCode) ? "★ Rimuovi dai preferiti" : "☆ Salva nei preferiti";
+  if (cmpBtn) cmpBtn.textContent = isInCompare(currentCode) ? "✅ Nel confronto" : "➕ Confronta";
+}
+
+function getSavedRecord(code) {
+  for (var i = 0; i < favorites.length; i++) if (favorites[i].code === code) return favorites[i];
+  for (var j = 0; j < historyList.length; j++) if (historyList[j].code === code) return historyList[j];
+  return null;
+}
+
+async function openSavedProduct(code) {
+  var rec = getSavedRecord(code);
+  if (!rec) return;
+  switchTab(0);
+  try { await loadDB(); } catch (e) {}
+  renderProduct(rec.product, rec.source || "Salvato", code, false);
+}
+
+function toggleFavoriteByCode(code, ev) {
+  if (ev) ev.stopPropagation();
+  var rec = getSavedRecord(code);
+  if (rec) toggleFavorite(code, rec.product);
+  renderSaved();
+  if (currentCode === code) updateProductButtons();
+}
+
+function toggleCompareByCode(code, ev) {
+  if (ev) ev.stopPropagation();
+  var rec = getSavedRecord(code);
+  if (rec) toggleCompare(code, rec.product);
+  renderSaved();
+}
+
+function removeFromHistory(code, ev) {
+  if (ev) ev.stopPropagation();
+  historyList = historyList.filter(function(r) { return r.code !== code; });
+  saveLS("pfc_history", historyList);
+  renderSaved();
+}
+
+function clearSavedView() {
+  if (savedView === "fav") {
+    if (!confirm("Svuotare tutti i preferiti?")) return;
+    favorites = [];
+    saveLS("pfc_favorites", favorites);
+  } else {
+    if (!confirm("Svuotare tutto lo storico?")) return;
+    historyList = [];
+    saveLS("pfc_history", historyList);
+  }
+  renderSaved();
+  updateProductButtons();
+}
+
+function switchSavedView(view) {
+  savedView = view;
+  document.getElementById("subFav").classList.toggle("active", view === "fav");
+  document.getElementById("subHist").classList.toggle("active", view === "hist");
+  renderSaved();
+}
+
+function renderSaved() {
+  var el = document.getElementById("savedList");
+  var list = savedView === "fav" ? favorites : historyList;
+  if (!list.length) {
+    el.innerHTML = '<div class="empty">' + (savedView === "fav" ? "Nessun preferito salvato.<br>Apri una scheda prodotto e tocca ☆ Salva nei preferiti." : "Nessuna scansione nello storico.<br>Cerca un prodotto per iniziare.") + '</div>';
+    return;
+  }
+  el.innerHTML = list.map(function(rec) {
+    var p = rec.product || {};
+    var cls = scoreCls(p.score);
+    var fav = isFavorite(rec.code);
+    var cmp = isInCompare(rec.code);
+    var dateStr = "";
+    if (rec.savedAt) {
+      try {
+        dateStr = new Date(rec.savedAt).toLocaleDateString("it-IT", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+      } catch (e) {}
+    }
+    return '<div class="saved-item">' +
+      '<div class="saved-main" onclick="openSavedProduct(\'' + esc(rec.code) + '\')">' +
+        '<b>' + esc(p.name || "Prodotto") + '</b>' +
+        '<span style="color:#888">' + esc(p.brand || "") + ' · <span class="cat-score ' + cls + '" style="font-size:10px;padding:2px 6px">' + (p.score != null ? p.score : "?") + '</span>' + (dateStr ? " · " + dateStr : "") + '</span>' +
+      '</div>' +
+      '<div class="saved-actions">' +
+        '<button class="mini-btn' + (fav ? " active" : "") + '" title="Preferito" onclick="event.stopPropagation(); toggleFavoriteByCode(\'' + esc(rec.code) + '\', event)">' + (fav ? "★" : "☆") + '</button>' +
+        '<button class="mini-btn' + (cmp ? " active" : "") + '" title="Confronta" onclick="event.stopPropagation(); toggleCompareByCode(\'' + esc(rec.code) + '\', event)">' + (cmp ? "✓" : "＋") + '</button>' +
+        (savedView === "hist" ? '<button class="mini-btn" title="Elimina" onclick="event.stopPropagation(); removeFromHistory(\'' + esc(rec.code) + '\', event)">🗑</button>' : "") +
+      '</div>' +
+    '</div>';
+  }).join("");
+}
+
+function renderCompare() {
+  var area = document.getElementById("compareArea");
+  if (!compareList.length) {
+    area.innerHTML = '<div class="empty">Nessun prodotto nel confronto.<br>Aggiungi prodotti con "➕ Confronta" dalla scheda prodotto o dai Salvati.</div>';
+    return;
+  }
+  var html = '<div class="compare-grid">';
+  compareList.forEach(function(rec) {
+    var p = rec.product || {};
+    var cls = scoreCls(p.score);
+    var crit = (p.criteria || []).map(function(c) {
+      return '<div class="compare-crit"><span>' + esc(c.label) + '</span><span class="badge ' + c.badge + '">' + esc(c.value) + '</span></div>';
+    }).join("");
+    var nutr = (p.nutrition && Object.keys(p.nutrition).length)
+      ? Object.keys(p.nutrition).map(function(k) {
+          return '<div class="nutri-row"><span>' + esc(k) + '</span><span>' + esc(p.nutrition[k]) + '</span></div>';
+        }).join("")
+      : '<span style="color:#999">—</span>';
+    html += '<div class="compare-col">' +
+      '<div class="score-circle ' + cls + '" style="width:54px;height:54px;font-size:20px;margin:0 auto 6px">' + (p.score != null ? p.score : "?") + '</div>' +
+      '<div class="product-name" style="font-size:11.5px">' + esc(p.name || "Prodotto") + '</div>' +
+      '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + esc(p.brand || "") + '</div>' +
+      '<div style="text-align:center"><button class="mini-btn" onclick="removeCompare(\'' + esc(rec.code) + '\')">✕ Rimuovi</button></div>' +
+      '<div class="compare-section"><b>Criteri</b>' + crit + '</div>' +
+      '<div class="compare-section"><b>Nutrizione</b>' + nutr + '</div>' +
+      '<div class="compare-section"><b>Verdetto</b><br>' + esc(p.verdict || "") + '</div>' +
+    '</div>';
+  });
+  html += '</div>';
+  area.innerHTML = html;
+}
+
+function removeCompare(code) {
+  compareList = compareList.filter(function(r) { return r.code !== code; });
+  saveLS("pfc_compare", compareList);
+  renderCompare();
+  updateProductButtons();
+  if (document.getElementById("tab2").classList.contains("active")) renderSaved();
+}
+
+function clearCompare() {
+  if (!compareList.length) return;
+  if (!confirm("Svuotare il confronto?")) return;
+  compareList = [];
+  saveLS("pfc_compare", compareList);
+  renderCompare();
+  updateProductButtons();
+  if (document.getElementById("tab2").classList.contains("active")) renderSaved();
 }
 
 function buildSuggerimenti(p) {
@@ -395,10 +518,10 @@ function buildSuggerimenti(p) {
   var bg = isComp ? "#e8f5e9" : "#e3f2fd";
   var items = p.suggerimenti.map(function(s) {
     if (typeof s === "object" && s.codice && DB[s.codice]) {
-      return '<li><a href="#" onclick="showProductFromCatalog(\'' + s.codice + '\'); return false;" style="color:' + colore + ';text-decoration:underline;cursor:pointer">' + s.nome + '</a></li>';
+      return '<li><a href="#" onclick="showProductFromCatalog(\'' + esc(s.codice) + '\'); return false;" style="color:' + colore + ';text-decoration:underline;cursor:pointer">' + esc(s.nome) + '</a></li>';
     }
     var nome = (typeof s === "object") ? s.nome : s;
-    return "<li>" + nome + "</li>";
+    return "<li>" + esc(nome) + "</li>";
   }).join("");
   return '<div style="margin-top:14px;padding:12px;background:' + bg + ';border-radius:10px;border-left:4px solid ' + colore + '">' +
     '<h4 style="font-size:12.5px;color:' + colore + ';margin-bottom:6px">' + titolo + '</h4>' +
@@ -408,47 +531,77 @@ function buildSuggerimenti(p) {
   '</div>';
 }
 
-function renderProduct(p, sourceLabel) {
+function analyzeRisky(ingredients, additivesText, additivesTags) {
+  var text = ((ingredients || "") + " " + (additivesText || "") + " " + (additivesTags || "")).toLowerCase();
+  var found = [];
+  if (/\bbha\b|e320/.test(text)) found.push("BHA (E320)");
+  if (/\bbht\b|e321/.test(text)) found.push("BHT (E321)");
+  if (/etossichina|e324/.test(text)) found.push("Etossichina (E324)");
+  if (/propilenglicole|e1520/.test(text)) found.push("Propilenglicole (E1520)");
+  if (/colorant/.test(text)) found.push("Coloranti");
+  if (/zuccher/.test(text)) found.push("Zuccheri");
+  if (/aromatizzant/.test(text)) found.push("Aromatizzanti");
+  return found;
+}
+
+function renderProduct(p, sourceLabel, code, recordFlag) {
   var card = document.getElementById("result");
   var animal = selectedAnimal;
+  var prodCode = code || "";
+
+  currentProduct = p;
+  currentCode = prodCode;
+  currentSource = sourceLabel || "";
+
+  if (recordFlag && prodCode) recordHistory(prodCode, p, sourceLabel);
 
   var animalWarning = (p.animal && p.animal !== animal)
-    ? '<div style="background:#fff3e0;padding:8px;border-radius:8px;font-size:11px;color:#e65100;margin-bottom:10px">⚠️ Questo prodotto è per <b>' + p.animal + '</b>, non per ' + animal + '.</div>'
+    ? '<div style="background:#fff3e0;padding:8px;border-radius:8px;font-size:11px;color:#e65100;margin-bottom:10px">⚠️ Questo prodotto è per <b>' + esc(p.animal) + '</b>, non per ' + animal + '.</div>'
     : "";
 
-  var cls = p.score >= 70 ? "verde" : p.score >= 40 ? "giallo" : "rosso";
+  var cls = scoreCls(p.score);
   var color = cls === "verde" ? "#43a047" : cls === "giallo" ? "#f9a825" : "#e53935";
-  var risky = containsRisky(p.ingredients);
+  var risky = analyzeRisky(p.ingredients, p.additivi, "");
 
-  var nutriRows = p.nutrition ? Object.keys(p.nutrition).map(function(k) {
-    return '<div class="nutri-row"><span>' + k + '</span><span>' + p.nutrition[k] + '</span></div>';
+  var nutriRows = (p.nutrition && Object.keys(p.nutrition).length) ? Object.keys(p.nutrition).map(function(k) {
+    return '<div class="nutri-row"><span>' + esc(k) + '</span><span>' + esc(p.nutrition[k]) + '</span></div>';
   }).join("") : "";
 
-  var criteriaHtml = p.criteria.map(function(c) {
-    return '<div class="criterion"><span>' + c.label + '</span><span class="badge ' + c.badge + '">' + c.value + '</span></div>';
+  var criteriaHtml = (p.criteria || []).map(function(c) {
+    return '<div class="criterion"><span>' + esc(c.label) + '</span><span class="badge ' + c.badge + '">' + esc(c.value) + '</span></div>';
   }).join("");
 
   var riskyHtml = risky.length
-    ? '<div style="margin-top:10px;padding:10px;background:#ffebee;border-radius:8px;font-size:11.5px;color:#b71c1c"><b>⚠️ Additivi a rischio rilevati:</b> ' + risky.join(", ") + '</div>'
+    ? '<div style="margin-top:10px;padding:10px;background:#ffebee;border-radius:8px;font-size:11.5px;color:#b71c1c"><b>⚠️ Additivi/ingredienti da attenzionare:</b> ' + esc(risky.join(", ")) + '</div>'
+    : "";
+
+  var tipoBadge = p.tipo === "complementare"
+    ? '<div style="text-align:center;margin-bottom:8px"><span class="badge mid">Alimento complementare</span></div>'
     : "";
 
   card.innerHTML =
     animalWarning +
-    (p.image ? '<img src="' + p.image + '" class="product-img" alt="Prodotto">' : "") +
-    '<div class="score-circle ' + cls + '">' + p.score + '</div>' +
-    '<div class="product-name">' + (p.name || "Prodotto senza nome") + '</div>' +
-    '<div class="product-brand">' + (p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
-    (sourceLabel ? '<div class="source-tag">Fonte: ' + sourceLabel + '</div>' : "") +
+    (p.image ? '<img src="' + esc(p.image) + '" class="product-img" alt="Prodotto">' : "") +
+    '<div class="score-circle ' + cls + '">' + (p.score != null ? p.score : "?") + '</div>' +
+    '<div class="product-name">' + esc(p.name || "Prodotto senza nome") + '</div>' +
+    '<div class="product-brand">' + esc(p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
+    (sourceLabel ? '<div class="source-tag">Fonte: ' + esc(sourceLabel) + '</div>' : "") +
+    tipoBadge +
     criteriaHtml +
-    '<div class="verdict" style="border-color:' + color + '">' + p.verdict + '</div>' +
+    '<div class="verdict" style="border-color:' + color + '">' + esc(p.verdict) + '</div>' +
+    (prodCode ? '<div class="card-actions">' +
+      '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
+      '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
+    '</div>' : "") +
     '<button class="expand-btn" id="btn-ingredients" onclick="toggleSection(\'ingredients\')">📋 Ingredienti completi <span>▸</span></button>' +
-    '<div class="expand-content" id="expand-ingredients">' + (p.ingredients || "Non disponibili") + '</div>' +
-    (p.nutrition ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
-    (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleSection(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + p.additivi + '</div>' : "") +
+    '<div class="expand-content" id="expand-ingredients">' + esc(p.ingredients || "Non disponibili") + '</div>' +
+    (p.nutrition && Object.keys(p.nutrition).length ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
+    (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleSection(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + esc(p.additivi) + '</div>' : "") +
     buildSuggerimenti(p) +
     riskyHtml;
 
   card.classList.add("show");
+  updateProductButtons();
 }
 
 function num(v) {
@@ -488,13 +641,8 @@ function mapApiToProduct(prod, barcode) {
 
   var ingredientsLower = ingredients.toLowerCase();
   var additiveTags = (prod.additives_tags || []).join(" ").toLowerCase();
-  var riskyFound = containsRisky(ingredients);
-  if (/e320/.test(additiveTags) && riskyFound.indexOf("BHA") === -1) riskyFound.push("BHA");
-  if (/e321/.test(additiveTags) && riskyFound.indexOf("BHT") === -1) riskyFound.push("BHT");
-  if (/e324/.test(additiveTags) && riskyFound.indexOf("etossichina") === -1) riskyFound.push("etossichina");
-  if (/e1520/.test(additiveTags) && riskyFound.indexOf("propilenglicole") === -1) riskyFound.push("propilenglicole");
+  var riskyFound = analyzeRisky(ingredients, prod.additives_text || "", additiveTags);
 
-  // 1. Qualità proteine (35 pt)
   var protScore = 16;
   var protLabel = "Fonte proteica non chiara";
   var protBadge = "mid";
@@ -510,7 +658,6 @@ function mapApiToProduct(prod, barcode) {
     protScore = 22; protLabel = "Fonti specifiche ma base cerealicola"; protBadge = "mid";
   }
 
-  // 2. Trasparenza (25 pt)
   var transScore = 12;
   var transLabel = "Categorie generiche";
   var transBadge = "mid";
@@ -524,19 +671,23 @@ function mapApiToProduct(prod, barcode) {
     transScore = 8; transLabel = "Categorie generiche"; transBadge = "ko";
   }
 
-  // 3. Additivi a rischio (25 pt)
   var addScore = 25;
   var addLabel = "Nessuno rilevato";
   var addBadge = "ok";
-  var penalty = riskyFound.length * 7;
+  var penalty = 0;
+  if (/\bbha\b|e320/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+  if (/\bbht\b|e321/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+  if (/etossichina|e324/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+  if (/propilenglicole|e1520/.test((ingredientsLower + " " + additiveTags))) penalty += 8;
+  if (/colorant/.test(ingredientsLower)) penalty += 6;
   if (/zuccher|aromatizzant/.test(ingredientsLower)) penalty += 5;
+  if (genericMeat) penalty += 4;
   addScore = Math.max(0, 25 - penalty);
   if (addScore < 25) {
-    addLabel = riskyFound.length ? riskyFound.join(", ") : "Zuccheri/aromatizzanti";
+    addLabel = riskyFound.length ? riskyFound.join(", ") : "Sostanze da attenzionare";
     addBadge = addScore < 13 ? "ko" : "mid";
   }
 
-  // 4. Equilibrio nutrizionale (15 pt)
   var nutrScore = 8;
   var nutrLabel = "Dati nutrizionali incompleti";
   var nutrBadge = "mid";
@@ -549,6 +700,10 @@ function mapApiToProduct(prod, barcode) {
       if (pDry >= 30 && fDry >= 9 && fDry <= 22) { nutrScore = 15; nutrBadge = "ok"; }
       else if (pDry >= 25) { nutrScore = 11; nutrBadge = "mid"; }
       else { nutrScore = 6; nutrBadge = "ko"; }
+      if (taurine !== null) {
+        var tMgKg = taurine < 1 ? taurine * 10000 : taurine * 1000;
+        if (tMgKg < 1000 && nutrScore > 9) { nutrScore = 9; nutrLabel += " · taurina bassa"; nutrBadge = "mid"; }
+      }
     } else {
       if (pDry >= 24 && fDry >= 8 && fDry <= 20) { nutrScore = 15; nutrBadge = "ok"; }
       else if (pDry >= 20) { nutrScore = 11; nutrBadge = "mid"; }
@@ -593,9 +748,16 @@ async function lookupBarcode(code) {
     return;
   }
 
-  // 1. Se presente nel database locale curato, mostralo subito
+  try {
+    await loadDB();
+  } catch (e) {
+    card.innerHTML = '<div class="empty">⚠️ Database non caricato. Ricarica la pagina.</div>';
+    card.classList.add("show");
+    return;
+  }
+
   if (DB[barcode]) {
-    renderProduct(DB[barcode], "Database locale");
+    renderProduct(DB[barcode], "Database locale", barcode, true);
     return;
   }
 
@@ -603,51 +765,210 @@ async function lookupBarcode(code) {
   card.classList.add("show");
 
   try {
-    var url = "https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(barcode) + ".json?fields=product_name,generic_name,brands,ingredients_text,ingredients_text_it,ingredients_text_en,nutriments,categories,categories_tags,additives_tags,additives_text,image_front_url,image_url,code";
+    var fields = "product_name,generic_name,brands,ingredients_text,ingredients_text_it,ingredients_text_en,nutriments,categories,categories_tags,additives_tags,additives_text,image_front_url,image_url,code";
+    var url = "https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(barcode) + ".json?fields=" + fields;
 
     var res = await fetch(url);
     var data = await res.json();
 
-    // L'API può restituire HTTP 200 con status: 0
     if (!data || data.status === 0 || !data.product) {
-      // Prova padding a 13 cifre se EAN-8
       if (barcode.length === 8) {
         var padded = barcode.padStart(13, "0");
-        var res2 = await fetch("https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(padded) + ".json?fields=product_name,generic_name,brands,ingredients_text,ingredients_text_it,ingredients_text_en,nutriments,categories,categories_tags,additives_tags,additives_text,image_front_url,image_url,code");
+        var res2 = await fetch("https://world.openpetfoodfacts.org/api/v2/product/" + encodeURIComponent(padded) + ".json?fields=" + fields);
         var data2 = await res2.json();
         if (data2 && data2.status !== 0 && data2.product) {
           var p2 = mapApiToProduct(data2.product, padded);
-          renderProduct(p2, "Open Pet Food Facts");
+          renderProduct(p2, "Open Pet Food Facts", padded, true);
           return;
         }
       }
 
       var listaCodici = Object.keys(DB).map(function(c) { return "• " + c; }).join("<br>");
-      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Codice: <b>' + barcode + '</b><br><br>Prova con uno dei codici demo:<br>' + listaCodici + '</div>';
+      var bcJs = String(barcode).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Codice: <b>' + esc(barcode) + '</b><br><br>' +
+        '<button style="margin-top:0" onclick="openAddProductModal(\'' + bcJs + '\')">➕ Aggiungi prodotto / Aiutaci a migliorare</button>' +
+        '<p style="margin-top:10px;font-size:11px;color:#777">Oppure prova con uno dei codici demo:<br>' + listaCodici + '</p></div>';
       return;
     }
 
     var p = mapApiToProduct(data.product, barcode);
-    renderProduct(p, "Open Pet Food Facts");
+    renderProduct(p, "Open Pet Food Facts", barcode, true);
   } catch (err) {
     card.innerHTML = '<div class="empty">⚠️ API Open Pet Food Facts non raggiungibile.<br>Controlla la connessione e riprova.</div>';
   }
 }
 
-function renderCatalog() {
+function normText(s) {
+  return String(s == null ? "" : s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+async function renderCatalog() {
   var el = document.getElementById("catalog");
+  try { await loadDB(); } catch (e) { el.innerHTML = '<div class="empty">⚠️ db.json non caricato.</div>'; return; }
   var animal = selectedAnimal;
-  el.innerHTML = Object.keys(DB)
-    .filter(function(code) { return DB[code].animal === animal; })
+  var searchEl = document.getElementById("catalogSearch");
+  var q = searchEl ? normText(searchEl.value.trim()) : "";
+  var codes = Object.keys(DB).filter(function(code) {
+    var p = DB[code];
+    if (p.animal !== animal) return false;
+    if (!q) return true;
+    return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
+  });
+  if (!codes.length) {
+    el.innerHTML = '<div class="empty">Nessun prodotto trovato' + (q ? ' per “' + esc(searchEl.value.trim()) + '”' : '') + '.</div>';
+    return;
+  }
+  el.innerHTML = codes
     .map(function(code) {
       var p = DB[code];
-      var cls = p.score >= 70 ? "verde" : p.score >= 40 ? "giallo" : "rosso";
+      var cls = scoreCls(p.score);
       return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
-        '<div><b>' + p.name + '</b><br><span style="color:#888;font-size:11px">' + p.brand + '</span></div>' +
+        '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + esc(p.brand) + '</span></div>' +
         '<span class="cat-score ' + cls + '">' + p.score + '</span>' +
       '</div>';
     }).join("");
 }
+
+var AP_EMAIL = "petfoodcheck@gmail.com";
+var FORMSPREE_ENDPOINT = "https://formspree.io/f/moewlolz";
+
+function openAddProductModal(code) {
+  var barcode = (code || document.getElementById("barcodeInput").value || "").trim();
+  document.getElementById("apCode").value = barcode;
+  document.getElementById("apName").value = "";
+  document.getElementById("apBrand").value = "";
+  document.getElementById("apAnimal").value = selectedAnimal;
+  document.getElementById("apIngredients").value = "";
+  document.getElementById("apNotes").value = "";
+  var offLink = document.getElementById("apOffLink");
+  if (offLink) offLink.href = "https://world.openpetfoodfacts.org/cgi/product.pl?type=add&code=" + encodeURIComponent(barcode);
+  document.getElementById("addProductModal").classList.add("open");
+}
+
+function closeAddProductModal() {
+  var m = document.getElementById("addProductModal");
+  if (m) m.classList.remove("open");
+}
+
+function buildAddProductText() {
+  var code = document.getElementById("apCode").value.trim();
+  var name = document.getElementById("apName").value.trim();
+  var brand = document.getElementById("apBrand").value.trim();
+  var animal = document.getElementById("apAnimal").value;
+  var ingredients = document.getElementById("apIngredients").value.trim();
+  var notes = document.getElementById("apNotes").value.trim();
+  if (!name) { alert("Inserisci almeno il nome del prodotto."); return null; }
+  return "Segnalazione prodotto per PetFood Chek\n\n" +
+    "Codice a barre: " + code + "\n" +
+    "Nome prodotto: " + name + "\n" +
+    "Marca: " + (brand || "-") + "\n" +
+    "Animale: " + animal + "\n" +
+    "Ingredienti: " + (ingredients || "-") + "\n" +
+    "Note: " + (notes || "-") + "\n";
+}
+
+async function sendAddProductEmail() {
+  var text = buildAddProductText();
+  if (!text) return;
+  var code = document.getElementById("apCode").value.trim();
+  var name = document.getElementById("apName").value.trim();
+  var brand = document.getElementById("apBrand").value.trim();
+  var animal = document.getElementById("apAnimal").value;
+  var ingredients = document.getElementById("apIngredients").value.trim();
+  var notes = document.getElementById("apNotes").value.trim();
+
+  var formData = new FormData();
+  formData.append("Codice a barre", code);
+  formData.append("Nome prodotto", name);
+  formData.append("Marca", brand || "-");
+  formData.append("Animale", animal);
+  formData.append("Ingredienti", ingredients || "-");
+  formData.append("Note", notes || "-");
+  formData.append("_subject", "PetFood Chek - segnalazione prodotto " + code);
+
+  try {
+    var response = await fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      body: formData,
+      headers: { "Accept": "application/json" }
+    });
+    if (response.ok) {
+      alert("Segnalazione inviata! Grazie per l'aiuto. 🐾");
+      closeAddProductModal();
+    } else {
+      var data = await response.json();
+      var msg = "Errore nell'invio.";
+      if (data && data.errors && data.errors.length) {
+        msg += " " + data.errors.map(function(e) { return e.message; }).join(", ");
+      }
+      alert(msg);
+    }
+  } catch (err) {
+    alert("Impossibile inviare la segnalazione. Controlla la connessione e riprova.");
+  }
+}
+
+function copyAddProductText() {
+  var text = buildAddProductText();
+  if (!text) return;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function() {
+      alert("Testo copiato negli appunti.");
+      closeAddProductModal();
+    }).catch(function() { fallbackCopyText(text); });
+  } else {
+    fallbackCopyText(text);
+  }
+}
+
+function fallbackCopyText(text) {
+  var ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); alert("Testo copiato negli appunti."); closeAddProductModal(); }
+  catch (e) { alert("Copia non riuscita."); }
+  document.body.removeChild(ta);
+}
+
+var deferredPrompt = null;
+window.addEventListener("beforeinstallprompt", function(e) {
+  e.preventDefault();
+  deferredPrompt = e;
+});
+
+function installApp() {
+  if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) {
+    alert("L'app è già installata su questo dispositivo. 🐾");
+    return;
+  }
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(function() { deferredPrompt = null; });
+  } else {
+    alert("Per installare l'app:\n• Android (Chrome): menu ⋮ → «Installa app» o «Aggiungi alla schermata Home»\n• iPhone (Safari): tocca Condividi ⬆️ → «Aggiungi alla schermata Home»");
+  }
+}
+
+async function shareApp() {
+  var url = "https://petfood-chek.petfoodcheck.workers.dev";
+  var text = "Scopri PetFood Chek: cosa c'è davvero nel cibo del tuo cane/gatto 🐾";
+  if (navigator.share) {
+    try { await navigator.share({ title: "PetFood Chek", text: text, url: url }); }
+    catch (e) {}
+  } else if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(text + " " + url);
+      alert("Link copiato negli appunti! Condividilo con i tuoi amici. 🐾");
+    } catch (e) { fallbackCopyText(text + " " + url); }
+  } else {
+    fallbackCopyText(text + " " + url);
+  }
+}
+
+loadDB().catch(function(e) { console.error("DB non caricato:", e); });
 </script>
 <script>
   if ('serviceWorker' in navigator) {
