@@ -1,9 +1,12 @@
 {
   "8001234567890": {
-    "name": "Crocchette Adult Pollo",
+    "name": "Crocchette Adult Pollo (Test)",
     "brand": "MarcaPremium",
     "animal": "cane",
     "score": 88,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
     "nutrition": { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
     "additivi": "Vitamine A, D3, E; minerali elencati per nome.",
@@ -16,10 +19,13 @@
     "verdict": "Ottimo. Proteine di alta qualità, ingredienti trasparenti, nessun additivo sospetto."
   },
   "8009876543210": {
-    "name": "Crocchette Economiche",
+    "name": "Crocchette Economiche (Test)",
     "brand": "RisparmioPet",
     "animal": "cane",
     "score": 35,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
     "nutrition": { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
     "additivi": "BHA, BHT, coloranti artificiali.",
@@ -32,10 +38,14 @@
     "verdict": "Scarso. Sottoprodotti animali non specificati, additivi potenzialmente dannosi. Sconsigliato."
   },
   "8012345678901": {
-    "name": "Crocchette Gatto Sterilizzato",
+    "name": "Crocchette Gatto Sterilizzato (Test)",
     "brand": "FelinoPlus",
     "animal": "gatto",
     "score": 72,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
+    "image": "images/8012345678901.jpeg",
     "ingredients": "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
     "nutrition": { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
     "additivi": "Vitamine e minerali elencati per nome. Taurina presente.",
@@ -48,10 +58,13 @@
     "verdict": "Buono. Proteine di qualità e taurina presente. Migliorabile la trasparenza del grasso animale."
   },
   "8055556667778": {
-    "name": "Crocchette Gatto Economiche",
+    "name": "Crocchette Gatto Economiche (Test)",
     "brand": "GattoRisparmio",
     "animal": "gatto",
     "score": 28,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
     "nutrition": { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
     "additivi": "BHA, coloranti.",
@@ -68,6 +81,9 @@
     "brand": "NaturalPet",
     "animal": "cane",
     "score": 92,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Salmone disidratato (35%), patate dolci, piselli, olio di salmone, polpa di mela, lievito, vitamina E, zinco, ferro.",
     "nutrition": { "Proteine": "30%", "Grassi": "15%", "Fibra": "4%", "Ceneri": "7%" },
     "additivi": "Vitamina E, zinco, ferro. Nessun additivo sintetico.",
@@ -84,6 +100,9 @@
     "brand": "Ultima",
     "animal": "gatto",
     "score": 60,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Frumento integrale (16%), proteina di mais, proteine disidratate di pollame, mais integrale (9%), piselli disidratati (8%), grasso animale (pollame, maiale), farina di mais, frattaglie di manzo (6%), proteine animali idrolizzate, orzo integrale (4%), sostanze minerali.",
     "nutrition": { "Proteine": "34%", "Grassi": "13%", "Fibra": "2%", "Ceneri": "6.5%", "Taurina": "1200 mg/kg" },
     "additivi": "Vitamina A, D3, E, taurina 1200 mg/kg, minerali, cloruro di ammonio, antiossidanti.",
@@ -101,6 +120,8 @@
     "animal": "gatto",
     "score": 45,
     "tipo": "complementare",
+    "kcal100g": 90,
+    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -122,6 +143,8 @@
     "animal": "gatto",
     "score": 45,
     "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -143,6 +166,8 @@
     "animal": "cane",
     "score": 75,
     "tipo": "complementare",
+    "kcal100g": 70,
+    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "SUGG-HICHICKEN", "nome": "HiChicken Pollo (crocchette complete)" },
       { "codice": "SUGG-BAO", "nome": "Bao Esselunga Pollo, Riso e Verdure (crocchette complete)" }
@@ -164,6 +189,8 @@
     "animal": "gatto",
     "score": 82,
     "tipo": "complementare",
+    "kcal100g": 75,
+    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -184,6 +211,9 @@
     "brand": "LeChat (Monge)",
     "animal": "gatto",
     "score": 78,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Pollo disidratato (27%), riso (15%), granturco, grasso animale (olio di pollo purificato 99,5%), pesce disidratato (salmone), lieviti di birra, uova intere essiccate (1,2%), polpa di mele (1%), proteine animali idrolizzate (fegato), MOS 1%, FOS 0,75%, Yucca schidigera.",
     "nutrition": { "Proteine": "33%", "Grassi": "14%", "Fibra": "1.6%", "Ceneri": "7%", "Calcio": "1.4%", "Fosforo": "1%", "Taurina": "1200 mg/kg" },
     "additivi": "Vitamine A, D3, E, minerali, DL-Metionina 1000 mg/kg, taurina 1200 mg/kg. Antiossidanti naturali (tocoferoli).",
@@ -200,6 +230,9 @@
     "brand": "Schesir",
     "animal": "gatto",
     "score": 85,
+    "tipo": "complementare",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "ingredients": "Pollo 44% (di cui fresco 10%), riso, piselli disidratati, grasso di pollame purificato, orzo, ceci disidratati, lenticchie disidratate, proteine di pollo idrolizzate, polpa di barbabietola (2%), lievito di birra (1%), semi di lino, mais raffinato, olio di salmone (0,5%), FOS 0,5%, Yucca schidigera.",
     "nutrition": { "Proteine": "35%", "Grassi": "17%", "Fibra": "2%", "Ceneri": "7%", "Calcio": "1.2%", "Fosforo": "1%", "Omega 6": "3.5%", "Omega 3": "0.8%" },
     "additivi": "Vitamine e minerali per nome. Taurina presente. Antiossidanti naturali (tocoferoli).",
@@ -217,6 +250,8 @@
     "animal": "gatto",
     "score": 50,
     "tipo": "completo",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -231,5 +266,169 @@
       { "label": "Equilibrio nutrizionale", "value": "Completo, proteine basse (8.5%)", "badge": "mid" }
     ],
     "verdict": "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
-  }
+  },
+  "7613034453846": {
+    "name": "Gourmet Mon Petit Intense (Tacchino, Pollo, Anatra)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "score": 52,
+    "image": "images/7613034453846.jpg",
+    "tipo": "completo",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Con tacchino: Carni e derivati (18% di cui tacchino 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con pollo: Carni e derivati (18% di cui pollo 5%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con anatra: Carni e derivati (15% di cui anatra 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti.",
+    "nutrition": {
+      "Proteine": "12.0%",
+      "Grassi": "2.6%",
+      "Fibra": "0.05%",
+      "Ceneri": "1.7%",
+      "Umidità": "81.5%",
+      "Taurina": "450 mg/kg"
+    },
+    "additivi": "Vitamina A 720 UI/kg, Vitamina D3 110 UI/kg, Ferro 8,3 mg/kg, Iodio 0,20 mg/kg, Rame 0,72 mg/kg, Manganese 1,6 mg/kg, Zinco 14 mg/kg, Taurina 450 mg/kg, Aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni generiche 15-18% (carne 4-5%) + proteine vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali carni ma categorie generiche + zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 2,6% · Taurina 450 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo per gatti adulti, ma usa carni generiche in bassa percentuale (15-18%, di cui carne specifica 4-5%), estratti di proteine vegetali, zuccheri e aromatizzanti. Taurina 450 mg/kg sotto la soglia consigliata di 1000 mg/kg. Accettabile come varietà, non premium."
+   },
+  "INSERISCI_BARCODE": {
+    "name": "Special Dog Excellence All Breeds Adult Monoprotein Manzo",
+    "brand": "Special Dog (Monge)",
+    "animal": "cane",
+    "score": 82,
+    "tipo": "completo",
+    "kcal100g": 384,
+    "image": "images/INSERISCI_BARCODE.jpg",
+    "suggerimenti": [
+      { "codice": "8001234567890", "nome": "Crocchette Adult Pollo (MarcaPremium)" },
+      { "codice": "8023456789012", "nome": "Crocchette Grain-Free Salmone (NaturalPet)" }
+    ],
+    "ingredients": "Manzo disidratato (24%), Granturco, Riso (8%), Grasso animale (sego bovino purificato al 99,5%), Frumento, Proteine animali idrolizzate (fegato), Semi di lino (2%), Pastazzo di agrumi essiccato (1%), Lieviti di birra inattivati, Prodotti del lievito (mannano-oligosaccaridi MOS 1%), Fruttoligosaccaridi (FOS 0,75%), Yucca schidigera, Cloruro di sodio.",
+    "nutrition": {
+      "Proteine": "25%",
+      "Grassi": "12%",
+      "Fibra": "3%",
+      "Ceneri": "8%",
+      "Calcio": "1.60%",
+      "Fosforo": "1.10%",
+      "Energia": "3840 kcal/kg"
+    },
+    "additivi": "Vitamina A 16.000 UI/kg, Vitamina D3 1.120 UI/kg, Vitamina E 48 mg/kg, Selenio 0,06 mg/kg, Manganese 7,3 mg/kg, Zinco 84,3 mg/kg, Rame 2,3 mg/kg, Ferro 24,6 mg/kg, Iodio 0,78 mg/kg, Antiossidanti (estratti di tocoferolo da oli vegetali).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Manzo disidratato 24% (1° ingrediente), ma granturco e frumento presenti", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare e additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 25% · Grassi 12% · 3840 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Prodotto completo superpremium italiano (Monge): manzo disidratato come prima fonte animale (24%), nessun additivo critico e antiossidanti naturali. Presenti granturco e frumento (cereali economici) e proteine nella media (25%). Con 384 kcal/100g l'app calcola anche la razione giornaliera per il tuo cane."
+  },
+  "0064992182205": {
+    "name": "Orijen Dog Original Adult (Pollo, Tacchino, Pesce e Uova)",
+    "brand": "Orijen",
+    "animal": "cane",
+    "score": 95,
+    "tipo": "completo",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
+    "suggerimenti": [
+      { "codice": "8023456789012", "nome": "Crocchette Grain-Free Salmone (NaturalPet)" },
+      { "codice": "8001234567890", "nome": "Crocchette Adult Pollo (MarcaPremium)" }
+    ],
+    "ingredients": "Pollo fresco (25%), tacchino crudo (8%), interiora di pollo fresche (fegato, cuore) (7%), aringa intera cruda (6%), nasello atlantico intero crudo (5%), uova fresche (5%), fegato di tacchino crudo (5%), pollo disidratato (4%), tacchino disidratato (4%), sgombro disidratato (4%), sardina disidratata (4%), aringa disidratata (4%), lenticchie rosse intere, ceci interi, piselli interi, grasso di pollo (3%), lenticchie verdi intere, fagioli Pinto interi, fagioli bianchi interi, fibra di lenticchia, olio di merluzzo d'Alaska (1%), amido di pisello, alga Kelp disidratata, zucca intera fresca, zucca popone intera fresca, zucchina intera fresca, carote intere fresche, mele intere fresche, pere intere fresche, radice di cicoria disidratata, cavolo riccio fresco, spinaci freschi, foglie di barbabietola fresche, cime di rapa fresche, mirtilli rossi interi, mirtilli interi, bacche Saskatoon intere, curcuma, cardo mariano, radice di bardana, lavanda, radice di altea, bacche di rosa.",
+    "nutrition": {
+      "Proteine": "38%",
+      "Grassi": "18%",
+      "Fibra": "5%",
+      "Ceneri": "9%",
+      "Calcio": "1.4%",
+      "Fosforo": "1.1%",
+      "Umidità": "12%",
+      "Omega 6": "3%",
+      "Omega 3": "1%",
+      "DHA / EPA": "0.3% / 0.2%",
+      "Energia": "4160 kcal/kg (stima)"
+    },
+    "additivi": "Estratto di tocoferolo da oli vegetali 121 mg/kg, acido citrico 40 mg/kg, estratto di rosmarino 80 mg/kg, Zinco 105 mg/kg, Rame 11 mg/kg, Vitamina B1 10 mg/kg, Vitamina A 3750 UI/kg, Vitamina D3 500 UI/kg, Vitamina E 80 UI/kg, Enterococcus faecium NCIMB 10415 2,2×10^6 CFU/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "80% ingredienti animali, 38% proteine, pollo fresco 25%", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali e fonti elencate in dettaglio, additivi per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo conservanti naturali: tocoferoli, acido citrico, rosmarino)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 38% · Grassi 18% · Omega 3/6", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Formula ad altissima qualità: 80% ingredienti animali, pollo fresco 25%, 38% di proteine, assenza di cereali e conservanti artificiali, ricco di Omega-3/6 e DHA/EPA. Tra i migliori sul mercato per il cane adulto. Prezzo elevato, ma giustificato dalla qualità delle materie prime."
+  },
+  "3182550784467": {
+    "name": "Royal Canin Outdoor 7+ Gatto",
+    "brand": "Royal Canin",
+    "animal": "gatto",
+    "score": 64,
+    "tipo": "completo",
+    "kcal100g": 423.5,
+    "image": "images/3182550784467.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo" }
+    ],
+    "ingredients": "Farina di mais, proteine di pollame disidratate, mais, grassi animali, proteine animali idrolizzate, orzo, glutine di mais, glutine di frumento, polpa di barbabietola, olio di soia, prodotti del lievito, sostanze minerali, olio di pesce, lieviti (fonte di mannano-oligosaccaridi), olio di borragine, glucosamina da fermentazione, farina di tagete, cartilagine idrolizzata (fonte di condroitina).",
+    "nutrition": {
+      "Proteine": "28%",
+      "Grassi": "20%",
+      "Fibra": "1.5%",
+      "Ceneri": "6%",
+      "Fosforo": "0.8%",
+      "EPA/DHA": "0.4%",
+      "Energia": "4235 kcal/kg"
+    },
+    "additivi": "Vitamina A 35.500 UI/kg, Vitamina D3 950 UI/kg, Vitamina C 243 mg/kg, Ferro 37 mg/kg, Iodio 3,7 mg/kg, Rame 11 mg/kg, Manganese 48 mg/kg, Zinco 145 mg/kg, Selenio 0,06 mg/kg, Antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Proteine di pollame disidratate (2° ingrediente), ma farina di mais in testa e glutini", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie e fonti elencate per nome, additivi con codici", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; 'antiossidanti' non specificati", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 28% · Grassi 20% · Fosforo 0,8% · 4235 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Formula specifica per gatti maturi attivi: buon apporto energetico (4235 kcal/kg), grassi 20%, fosforo moderato (0,8%) per la salute renale e EPA/DHA per la vitalità. Però la base è cerealicola (farina di mais 1°, mais, orzo, glutini) con proteine di pollame disidratate e solo 28% di proteine. Accettabile come prodotto veterinario, non premium."
+  },
+
+  "3182550784481": { "aliasDi": "3182550784467" },
+  "3182550784498": { "aliasDi": "3182550784467" },
+  "3182550784436": { "aliasDi": "3182550784467" },
+  "3182550737555": {
+    "name": "Royal Canin Sterilised 37 Gatto",
+    "brand": "Royal Canin",
+    "animal": "gatto",
+    "score": 66,
+    "tipo": "completo",
+    "kcal100g": 380,
+    "image": "images/3182550737555.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo" }
+    ],
+    "ingredients": "Proteine di pollame disidratate, mais, proteine vegetali isolate (L.I.P.), fibre vegetali, grassi animali, idrolizzato di proteine animali, riso, frumento, polpa di barbabietola, glutine di mais, lieviti e prodotti simili, sali minerali, olio di pesce, frutto-oligosaccaridi, olio di soia.",
+    "nutrition": {
+      "Proteine": "37%",
+      "Grassi": "12%",
+      "Fibra": "6.2%",
+      "Ceneri": "8.2%",
+      "Energia": "3800 kcal/kg (stima)"
+    },
+    "additivi": "Vitamina A 19.000 UI/kg, Vitamina D3 1.000 UI/kg, Ferro 31 mg/kg, Iodio 3,1 mg/kg, Rame 10 mg/kg, Manganese 41 mg/kg, Zinco 122 mg/kg, Selenio 0,05 mg/kg, L-carnitina 100 mg/kg, Clinoptilolite 10 g/kg, Cloruro d'ammonio 5 g/kg, conservanti, antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Proteine di pollame disidratate (1°), 37% proteine, ma mais e proteine vegetali isolate", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Fonti elencate per nome, additivi con codici; 'conservanti/antiossidanti' generici", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; L-carnitina e clinoptilolite utili", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 37% · Grassi 12% · pH urinario 6-6,5", "badge": "ok" }
+    ],
+    "verdict": "Nella media/alta. Formula specifica per gatti sterilizzati con tendenza al sovrappeso: alto contenuto proteico (37%), bassi grassi (12%), L-carnitina e controllo del pH urinario. Buona per mantenere la massa magra; la base però include mais, frumento e proteine vegetali isolate. Da usare con dose calibrata sul peso."
+  },
+
+  "3182550737593": { "aliasDi": "3182550737555" },
+  "3182550737616": { "aliasDi": "3182550737555" }
 }

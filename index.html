@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PetFood Chek</title>
+<title>PetFood Check</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="icon-192x192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -12,47 +12,98 @@
 <script src="https://unpkg.com/html5-qrcode"></script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, system-ui, sans-serif; }
-  body { background: #fff8e1; min-height: 100vh; padding: 16px; display: flex; justify-content: center; }
-  .phone { width: 100%; max-width: 400px; background: #fff; border-radius: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.12); overflow: hidden; }
-  .header { background: linear-gradient(135deg, #e65100, #ff9800); color: #fff; padding: 22px 20px; }
-  .header h1 { font-size: 20px; }
-  .header p { font-size: 12px; opacity: .9; margin-top: 3px; }
+  body { background: #fff8e1; min-height: 100vh; padding: 16px; display: flex; justify-content: center; align-items: flex-start; }
+  .phone { width: 100%; max-width: 420px; background: #fff; border-radius: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.12); overflow: hidden; }
+  .header { background: #fff; color: #bf360c; padding: 18px 20px 12px; text-align: center; border-bottom: 1px solid #ffe0b2; }
+  .header h1 { font-size: 22px; font-weight: 800; letter-spacing: .2px; color: #e65100; }
+  .header p { font-size: 12.5px; color: #8d4e2a; margin-top: 4px; }
+
   .tabs { display: flex; background: #fff3e0; overflow-x: auto; }
-  .tab { flex: 1; padding: 10px 3px; text-align: center; font-size: 10.5px; font-weight: 600; color: #666; cursor: pointer; border-bottom: 3px solid transparent; transition: .2s; white-space: nowrap; }
+  .tab { flex: 1; padding: 10px 3px; text-align: center; font-size: 10.5px; font-weight: 700; color: #8d4e2a; cursor: pointer; border-bottom: 3px solid transparent; transition: .2s; white-space: nowrap; }
   .tab.active { color: #e65100; border-bottom-color: #e65100; background: #fff; }
   .content { padding: 16px; display: none; }
   .content.active { display: block; animation: fade .3s; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-  #reader { border-radius: 14px; overflow: hidden; margin-bottom: 10px; }
-  .manual { background: #fff3e0; border-radius: 12px; padding: 12px; margin-bottom: 12px; }
-  .manual label { font-size: 12px; color: #555; display: block; margin-bottom: 6px; }
+
+  .hero-card { background: #fff3e0; border: 1px solid #ffe0b2; border-radius: 20px; padding: 18px 14px; text-align: center; margin-bottom: 16px; }
+  .hero-emojis { font-size: 46px; line-height: 1.1; letter-spacing: 14px; margin-bottom: 8px; }
+  .hero-card h2 { font-size: 17px; color: #bf360c; margin-bottom: 5px; }
+  .hero-card p { font-size: 12.5px; color: #6d4c41; }
+
+  .section-title { font-size: 15.5px; color: #bf360c; font-weight: 800; margin: 14px 0 10px; }
+  .animal-hint { font-size: 12px; color: #8d4e2a; margin: 8px 0 14px; font-weight: 600; }
+
+    #reader { border-radius: 14px; overflow: hidden; margin-bottom: 10px; width: 100%; height: 260px; max-height: 45vh; background: #111; position: relative; }
+  #reader video { width: 100% !important; height: 100% !important; object-fit: cover !important; display: block; }
+  #reader > div { width: 100% !important; height: 100% !important; }
+  .manual { background: #fff3e0; border-radius: 14px; padding: 14px; margin-bottom: 12px; border: 1px solid #ffe0b2; }
+  .manual label { font-size: 12px; color: #5d4037; display: block; margin-bottom: 6px; font-weight: 600; }
   .manual input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 14px; background: #fff; margin-bottom: 8px; }
-  .animal-buttons { display: flex; gap: 10px; margin-bottom: 12px; }
-  .animal-btn { flex: 1; padding: 14px 10px; border-radius: 12px; border: 2px solid #ffcc80; background: #fff; color: #e65100; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s; margin-top: 0; }
-  .animal-btn:hover { background: #fff3e0; }
-  .animal-btn.active { background: #e65100; color: #fff; border-color: #e65100; box-shadow: 0 4px 12px rgba(230, 81, 0, .3); }
-  button { width: 100%; padding: 12px; border-radius: 10px; border: none; font-size: 14px; font-weight: 600; cursor: pointer; transition: .2s; background: #e65100; color: #fff; margin-top: 8px; }
+
+  .animal-buttons { display: flex; gap: 10px; margin-bottom: 4px; }
+  .animal-btn { flex: 1; padding: 14px 10px; border-radius: 14px; border: 1px solid #ffcc80; background: #fff3e0; color: #e65100; font-size: 14px; font-weight: 700; cursor: pointer; transition: all .2s; margin-top: 0; }
+  .animal-btn:hover { background: #ffe0b2; }
+  .animal-btn.active { background: #e65100; color: #fff; border-color: #e65100; box-shadow: 0 4px 12px rgba(230, 81, 0, .28); }
+
+  button { width: 100%; padding: 12px; border-radius: 10px; border: none; font-size: 14px; font-weight: 700; cursor: pointer; transition: .2s; background: #e65100; color: #fff; margin-top: 8px; }
   button:hover { background: #bf360c; }
   button.secondary { background: #ffe0b2; color: #e65100; }
+  button.secondary:hover { background: #ffcc80; }
+  button.outline { background: #fff; color: #3e2723; border: 1.5px solid #bf360c; }
+  button.outline:hover { background: #fff3e0; }
+
+  .action-btn { padding: 16px 14px; font-size: 15px; font-weight: 800; border-radius: 14px; margin-top: 10px; letter-spacing: .2px; }
+  .action-btn.outline { background: #fff; color: #3e2723; border: 1.5px solid #5d4037; }
+  .action-btn.outline:hover { background: #fff3e0; }
+
+  .animals-box { margin-top: 16px; padding: 14px 16px; background: #fff3e0; border-radius: 16px; border: 1px solid #ffe0b2; }
+  .animals-box h4 { font-size: 14px; color: #bf360c; margin-bottom: 6px; }
+  .animals-box p { font-size: 12px; color: #6d4c41; line-height: 1.5; }
+
+  .pet-item { display: flex; gap: 8px; align-items: center; padding: 10px; background: #fff; border: 1px solid #ffe0b2; border-radius: 10px; margin-top: 8px; font-size: 12px; cursor: pointer; }
+  .pet-item.active { border-color: #e65100; box-shadow: 0 0 0 2px rgba(230,81,0,.12); }
+  .pet-main { flex: 1; min-width: 0; }
+  .pet-main b { display: block; color: #bf360c; }
+  .pet-main span { color: #6d4c41; font-size: 11px; line-height: 1.4; }
+  .pet-detail { background: #fff; border: 1px solid #ffe0b2; border-radius: 10px; padding: 12px; margin: 6px 0 10px; font-size: 12px; color: #4e342e; line-height: 1.5; }
+  .pd-row { display: flex; justify-content: space-between; gap: 8px; margin: 4px 0; }
+  .pd-label { color: #8d4e2a; }
+  .pd-val { font-weight: 700; color: #3e2723; text-align: right; }
+  .pet-detail input[type="number"], .pet-detail input[type="date"] { padding: 6px; font-size: 12px; border: 1px solid #ffcc80; border-radius: 6px; background: #fff; }
+  .pet-detail .w-row { display: flex; gap: 6px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+  .pet-detail .w-row input[type="number"] { width: 82px; }
+  .pet-detail .w-row input[type="date"] { width: 136px; }
+  .pet-detail .w-row button { width: auto; margin-top: 0; padding: 6px 10px; font-size: 12px; }
+  .pet-detail .pd-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .pet-detail .pd-actions button { width: auto; flex: 1 1 auto; margin-top: 0; padding: 8px 10px; font-size: 12px; }
+  .fed-ok { background: #e8f5e9; color: #1b5e20; border: 1px solid #a5d6a7; padding: 8px; border-radius: 8px; font-size: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; }
+  .fed-no { background: #fff3e0; color: #bf360c; border: 1px solid #ffcc80; padding: 8px; border-radius: 8px; font-size: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; }
+
+  .panel-hidden { display: none; }
+  .panel-visible { display: block; margin-top: 12px; animation: fade .3s; }
+
   .card { background: #fafafa; border-radius: 16px; padding: 18px; margin-top: 14px; display: none; }
   .card.show { display: block; animation: fade .4s; }
   .score-circle { width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 700; color: #fff; }
   .verde { background: #43a047; }
   .giallo { background: #f9a825; }
   .rosso { background: #e53935; }
+  .grigio { background: #9e9e9e; }
   .product-name { text-align: center; font-weight: 700; font-size: 15px; }
   .product-brand { text-align: center; font-size: 12px; color: #777; margin-bottom: 14px; }
   .product-img { display: block; max-width: 120px; max-height: 120px; margin: 0 auto 10px; border-radius: 10px; object-fit: contain; }
   .source-tag { text-align: center; font-size: 10px; color: #888; margin-top: -10px; margin-bottom: 10px; }
-  .criterion { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid #eee; font-size: 12.5px; gap: 8px; }
+  .criterion { display: flex; justify-content: space-between; align-items: flex-start; padding: 9px 0; border-bottom: 1px solid #eee; font-size: 12.5px; gap: 8px; flex-wrap: wrap; }
   .criterion:last-child { border: none; }
-  .criterion span:first-child { color: #444; flex: 1; }
-  .badge { padding: 3px 9px; border-radius: 20px; font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+  .criterion span:first-child { color: #444; flex: 1 1 35%; min-width: 110px; }
+  .badge { padding: 4px 9px; border-radius: 12px; font-size: 10.5px; font-weight: 700; white-space: normal; text-align: left; max-width: 65%; line-height: 1.35; word-break: break-word; }
   .badge.ok { background: #c8e6c9; color: #1b5e20; }
   .badge.mid { background: #fff9c4; color: #f57f17; }
   .badge.ko { background: #ffcdd2; color: #b71c1c; }
   .verdict { margin-top: 14px; padding: 12px; border-radius: 10px; font-size: 12.5px; line-height: 1.5; background: #fff; border-left: 4px solid; }
-  .expand-btn { background: #fff3e0; color: #e65100; font-size: 12.5px; padding: 10px; margin-top: 10px; text-align: left; display: flex; justify-content: space-between; align-items: center; border-radius: 8px; border: 1px solid #ffcc80; }
+  .incomplete-box { background: #fff3e0; border: 1px solid #ffcc80; padding: 12px; border-radius: 10px; font-size: 12px; color: #bf360c; margin-bottom: 12px; text-align: center; line-height: 1.5; }
+  .portion-box { margin-top: 10px; padding: 10px; background: #e8f5e9; border-radius: 8px; font-size: 11.5px; color: #1b5e20; border-left: 4px solid #43a047; line-height: 1.5; }
+  .expand-btn { background: #fff3e0; color: #e65100; font-size: 12.5px; padding: 10px; margin-top: 10px; text-align: left; display: flex; justify-content: space-between; align-items: center; border-radius: 8px; border: 1px solid #ffcc80; font-weight: 700; }
   .expand-btn:hover { background: #ffe0b2; }
   .expand-content { display: none; background: #fff; border-radius: 8px; padding: 12px; margin-top: 6px; font-size: 11.5px; color: #444; line-height: 1.6; max-height: 200px; overflow-y: auto; }
   .expand-content.open { display: block; }
@@ -64,7 +115,7 @@
   .cat-score { font-weight: 700; padding: 4px 10px; border-radius: 12px; color: #fff; font-size: 12px; }
   .empty { text-align: center; color: #999; font-size: 13px; padding: 20px; }
   .subtabs { display: flex; gap: 8px; margin-bottom: 10px; }
-  .subtab { flex: 1; width: auto; padding: 8px; border-radius: 8px; border: 1px solid #ffcc80; background: #fff3e0; color: #e65100; font-size: 12px; font-weight: 600; cursor: pointer; margin-top: 0; }
+  .subtab { flex: 1; width: auto; padding: 8px; border-radius: 8px; border: 1px solid #ffcc80; background: #fff3e0; color: #e65100; font-size: 12px; font-weight: 700; cursor: pointer; margin-top: 0; }
   .subtab.active { background: #e65100; color: #fff; border-color: #e65100; }
   .saved-item { display: flex; gap: 8px; align-items: center; padding: 10px; background: #fafafa; border-radius: 10px; margin-bottom: 8px; font-size: 12px; }
   .saved-main { flex: 1; cursor: pointer; min-width: 0; }
@@ -87,19 +138,22 @@
   .modal-sub { font-size: 11.5px; color: #666; margin-bottom: 10px; }
   .modal label { display: block; font-size: 11.5px; color: #555; margin: 8px 0 4px; }
   .modal input, .modal select, .modal textarea { width: 100%; padding: 9px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 13px; background: #fff; font-family: inherit; }
+  .modal input[type="checkbox"] { width: auto; }
   .modal textarea { resize: vertical; }
+  .modal-row { display: flex; gap: 8px; }
+  .modal-row > div { flex: 1; }
   .modal-actions { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
   .modal-actions button { margin-top: 0; padding: 10px; font-size: 13px; }
   .modal-hint { font-size: 10.5px; color: #777; line-height: 1.4; margin-top: 10px; }
-    .modal-hint a { color: #e65100; }
+  .modal-hint a { color: #e65100; }
   #catalogSearch { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 14px; background: #fff; margin-bottom: 10px; }
 </style>
 </head>
 <body>
 <div class="phone">
   <div class="header">
-    <h1>🐾 PetFood Chek</h1>
-    <p>Scopri cosa c'è davvero nel cibo del tuo cane/gatto</p>
+    <h1>🐾 PetFood Check 🐾</h1>
+    <p>La salute passa dalla ciotola!</p>
   </div>
 
   <div class="tabs">
@@ -111,23 +165,43 @@
   </div>
 
   <div class="content active" id="tab0">
-    <div id="reader"></div>
-    <button id="startBtn" onclick="startScanner()">📷 Avvia fotocamera</button>
-    <button id="stopBtn" class="secondary" onclick="stopScanner()" style="display:none">⏹ Ferma</button>
-    <div class="manual">
-      <label>Scegli il tipo di animale:</label>
-      <div class="animal-buttons">
-        <button class="animal-btn active" data-animal="cane" onclick="selectAnimal('cane', this)">🐶 Cane</button>
-        <button class="animal-btn" data-animal="gatto" onclick="selectAnimal('gatto', this)">🐱 Gatto</button>
-      </div>
-      <label>Oppure inserisci il codice a barre manualmente:</label>
-      <input type="text" id="barcodeInput" placeholder="Es. 8001234567890">
-      <button onclick="lookupBarcode()">🔍 Cerca</button>
+    <div class="hero-card">
+      <div class="hero-emojis">🐶 🐱</div>
+      <h2>Mangiare bene è importante!</h2>
+      <p>Scopri cosa contiene il cibo dei tuoi amici.</p>
     </div>
+
+    <h3 class="section-title">A chi dedichiamo l'attenzione?</h3>
+    <div class="animal-buttons">
+      <button class="animal-btn active" data-animal="cane" onclick="selectAnimal('cane', this)">🐶 Cane</button>
+      <button class="animal-btn" data-animal="gatto" onclick="selectAnimal('gatto', this)">🐱 Gatto</button>
+    </div>
+    <p class="animal-hint" id="animalHint">Scegli un animale per iniziare!</p>
+
+    <h3 class="section-title">Cosa vuoi fare?</h3>
+    <button class="action-btn" onclick="openScannerPanel()">📷 SCANSIONA UN PRODOTTO</button>
+    <button class="action-btn outline" onclick="openManualPanel()">🔍 Cerca un alimento</button>
+
+    <div id="manualPanel" class="panel-hidden">
+      <div class="manual" style="margin-top:12px">
+        <label>Inserisci il codice a barre manualmente:</label>
+        <input type="text" id="barcodeInput" placeholder="Es. 8001234567890">
+        <button onclick="lookupBarcode()">🔍 Cerca</button>
+      </div>
+    </div>
+
+    <div class="animals-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <h4>🐾 I miei amici pelosi</h4>
+        <button class="mini-btn" onclick="openPetModal()" style="flex:0 0 auto">➕ Aggiungi</button>
+      </div>
+      <div id="petsList"></div>
+    </div>
+
     <div class="card" id="result"></div>
   </div>
 
-    <div class="content" id="tab1">
+  <div class="content" id="tab1">
     <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti nel database (caricato da db.json):</p>
     <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
     <div id="catalog"></div>
@@ -156,6 +230,7 @@
       <li><b>Trasparenza ingredienti (25 pt)</b>: percentuali e additivi elencati per nome = alto; categorie generiche o antiossidanti non specificati = basso</li>
       <li><b>Additivi a rischio (25 pt)</b>: penalità per BHA/E320, BHT/E321, etossichina/E324, propilenglicole/E1520, coloranti, zuccheri, aromatizzanti e carni generiche</li>
       <li><b>Equilibrio nutrizionale (15 pt)</b>: proteine/grassi calcolati sulla materia secca per gli umidi, soglie diverse cane/gatto, controllo taurina per il gatto</li>
+      <li><b>Dati incompleti</b>: se mancano ingredienti o valori nutrizionali il punteggio resta <b>N/D</b> e ti chiediamo di aiutarci a completarli</li>
     </ul>
     <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Fonti autorevoli</h3>
     <ul style="font-size:12px;color:#444;line-height:1.8;padding-left:18px">
@@ -166,20 +241,115 @@
     </ul>
     <h3 style="font-size:14px;color:#e65100;margin:14px 0 8px">Il nostro impegno</h3>
     <p style="font-size:12px;color:#444;line-height:1.7">Non accettiamo soldi dalle aziende che valutiamo. Il punteggio è indipendente.</p>
-        <p style="font-size:11px;color:#777;margin-top:10px">Per prodotti non presenti nel database locale, i dati vengono recuperati dall'API pubblica Open Pet Food Facts e il punteggio è calcolato automaticamente.</p>
+    <p style="font-size:11px;color:#777;margin-top:10px">Per prodotti non presenti nel database locale, i dati vengono recuperati dall'API pubblica Open Pet Food Facts e il punteggio è calcolato automaticamente quando i dati sono sufficienti.</p>
     <div style="margin-top:16px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
-      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">❤️ Ti piace PetFood Chek?</h3>
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">❤️ Ti piace PetFood Check?</h3>
       <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Installa l'app sul tuo telefono e condividila con altri proprietari di cani e gatti.</p>
-      <button onclick="installApp()" style="margin-top:0">📲 Installa l'app</button>
+            <button onclick="installApp()" style="margin-top:0">📲 Installa l'app</button>
       <button class="secondary" onclick="shareApp()">📤 Condividi l'app</button>
+    </div>
+    <div style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">✉️ Contatti</h3>
+      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Dubbi, suggerimenti o segnalazioni? Scrivici.</p>
+            <button onclick="openContactModal()" style="margin-top:0">✉️ Scrivici</button>
+      <button class="secondary" onclick="copyContactEmail()">📋 Copia indirizzo email</button>
     </div>
   </div>
 </div>
 
+<div class="modal-overlay" id="scannerModal" onclick="if(event.target===this) closeScannerModal()">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px">
+      <h3 style="margin:0">📷 Scansiona un prodotto</h3>
+      <button class="mini-btn" onclick="closeScannerModal()" style="margin:0;padding:6px 10px;font-size:12px">✖ Chiudi</button>
+    </div>
+    <p class="modal-sub">Inquadra il codice a barre sulla confezione.</p>
+    <div id="reader"></div>
+  </div>
+</div>
+<div class="modal-overlay" id="pairModal" onclick="if(event.target===this) closePairModal()">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px">
+      <h3 style="margin:0">🍽️ Abbinamento secco + umido</h3>
+      <button class="mini-btn" onclick="closePairModal()" style="margin:0;padding:6px 10px;font-size:12px">✖ Chiudi</button>
+    </div>
+    <p class="modal-sub">Scegli due prodotti con kcal disponibili: l'app divide la razione giornaliera in base alle calorie.</p>
+    <label>Crocchette / secco</label>
+    <select id="pairDry"></select>
+    <label>Umido</label>
+    <select id="pairWet"></select>
+    <label>Quota calorie dal secco: <span id="pairPctLabel">60</span>%</label>
+    <input type="range" id="pairPct" min="30" max="80" step="5" value="60" oninput="document.getElementById('pairPctLabel').textContent=this.value">
+    <div id="pairResult" style="margin-top:10px"></div>
+    <div class="modal-actions">
+      <button onclick="calcPairing()">🧮 Calcola razione</button>
+    </div>
+    <p class="modal-hint">Stima indicativa. Per gatti maturi o con problemi renali scegli umidi a fosforo moderato e chiedi al veterinario.</p>
+  </div>
+</div>
+<div class="modal-overlay" id="petModal" onclick="if(event.target===this) closePetModal()">
+  <div class="modal">
+    <h3 id="petModalTitle">🐾 Nuovo animale</h3>
+    <p class="modal-sub">Crea una scheda per il tuo amico a quattro zampe: useremo peso e attività per stimare la razione giornaliera.</p>
+    <input type="hidden" id="petId">
+    <label>Nome *</label>
+    <input type="text" id="petName" placeholder="Es. Fido">
+    <label>Specie</label>
+    <select id="petSpecies">
+      <option value="cane">🐶 Cane</option>
+      <option value="gatto">🐱 Gatto</option>
+    </select>
+    <label>Razza (facoltativo)</label>
+    <input type="text" id="petBreed" placeholder="Es. Labrador">
+    <div class="modal-row">
+      <div>
+        <label>Peso attuale (kg) *</label>
+        <input type="number" id="petWeight" step="0.1" min="0.5" placeholder="Es. 12">
+      </div>
+      <div>
+        <label>Nato il (facoltativo)</label>
+        <input type="date" id="petBirth">
+      </div>
+    </div>
+    <label>Attività</label>
+    <select id="petActivity">
+      <option value="bassa">Bassa / sedentario</option>
+      <option value="media" selected>Media</option>
+      <option value="alta">Alta</option>
+    </select>
+    <label style="display:flex;align-items:center;gap:8px;margin-top:10px">
+      <input type="checkbox" id="petNeutered"> Sterilizzato/a
+    </label>
+    <div class="modal-actions">
+      <button onclick="savePet()">💾 Salva</button>
+      <button class="secondary" onclick="closePetModal()">Annulla</button>
+    </div>
+    <p class="modal-hint">La stima energetica è indicativa (formula RER/MER). Non sostituisce il parere del veterinario.</p>
+  </div>
+</div>
+<div class="modal-overlay" id="contactModal" onclick="if(event.target===this) closeContactModal()">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px">
+      <h3 style="margin:0">✉️ Contatti</h3>
+      <button class="mini-btn" onclick="closeContactModal()" style="margin:0;padding:6px 10px;font-size:12px">✖ Chiudi</button>
+    </div>
+    <p class="modal-sub">Scrivici un messaggio: arriva direttamente a PetFood Check.</p>
+    <label>Il tuo nome (facoltativo)</label>
+    <input type="text" id="ctName" placeholder="Es. Mario">
+    <label>La tua email (facoltativo, per risponderti)</label>
+    <input type="email" id="ctEmail" placeholder="Es. mario@email.it">
+    <label>Messaggio *</label>
+    <textarea id="ctMessage" rows="4" placeholder="Scrivi qui il tuo messaggio..."></textarea>
+    <div class="modal-actions">
+      <button onclick="sendContactMessage()">✉️ Invia messaggio</button>
+      <button class="secondary" onclick="closeContactModal()">Annulla</button>
+    </div>
+  </div>
+</div>
 <div class="modal-overlay" id="addProductModal" onclick="if(event.target===this) closeAddProductModal()">
   <div class="modal">
-    <h3>➕ Aiutaci a migliorare l'app</h3>
-    <p class="modal-sub">Prodotto non trovato? Segnalalo: lo aggiungeremo al database locale.</p>
+    <h3 id="apTitle">➕ Aiutaci a migliorare l'app</h3>
+    <p class="modal-sub" id="apSub">Aggiungi o completa i dati del prodotto: li useremo per migliorare il database.</p>
     <label>Codice a barre</label>
     <input type="text" id="apCode" readonly>
     <label>Nome prodotto *</label>
@@ -193,14 +363,28 @@
     </select>
     <label>Ingredienti (se li hai sulla confezione)</label>
     <textarea id="apIngredients" rows="4" placeholder="Incolla qui la lista ingredienti..."></textarea>
+    <div class="modal-row">
+      <div>
+        <label>Proteine (%)</label>
+        <input type="text" id="apProtein" placeholder="Es. 10.5">
+      </div>
+      <div>
+        <label>Grassi (%)</label>
+        <input type="text" id="apFat" placeholder="Es. 6.5">
+      </div>
+    </div>
+    <label>Additivi / altro</label>
+    <input type="text" id="apAdditives" placeholder="Es. zuccheri, vitamina A, aromatizzanti...">
     <label>Note (facoltativo)</label>
     <input type="text" id="apNotes" placeholder="Es. foto etichetta, link, ...">
+    <label>Foto etichetta / prodotto (facoltativo)</label>
+    <input type="file" id="apPhoto" accept="image/*">
     <div class="modal-actions">
       <button onclick="sendAddProductEmail()">✉️ Invia segnalazione</button>
       <button class="secondary" onclick="copyAddProductText()">📋 Copia testo</button>
       <button class="secondary" onclick="closeAddProductModal()">Annulla</button>
     </div>
-    <p class="modal-hint">In alternativa puoi aggiungere il prodotto direttamente su <a href="#" id="apOffLink" target="_blank" rel="noopener">Open Pet Food Facts</a>: una volta approvato, l'app lo troverà automaticamente.</p>
+    <p class="modal-hint">In alternativa puoi <a href="#" id="apOffLink" target="_blank" rel="noopener">modificare direttamente la scheda su Open Pet Food Facts</a>: una volta approvata, l'app la troverà aggiornata.</p>
   </div>
 </div>
 
@@ -236,6 +420,9 @@ function saveLS(key, val) {
 var historyList = loadLS("pfc_history", []);
 var favorites = loadLS("pfc_favorites", []);
 var compareList = loadLS("pfc_compare", []);
+var pets = loadLS("pfc_pets", []);
+var activePetId = null;
+try { activePetId = localStorage.getItem("pfc_active_pet") || null; } catch (e) {}
 var savedView = "fav";
 
 var html5Qr = null;
@@ -244,52 +431,599 @@ var selectedAnimal = "cane";
 var currentProduct = null;
 var currentCode = null;
 var currentSource = null;
+var deferredPrompt = null;
 
 function scoreCls(score) {
+  if (score == null || isNaN(score)) return "grigio";
   return score >= 70 ? "verde" : score >= 40 ? "giallo" : "rosso";
 }
 
+function scoreText(score) {
+  return (score != null && !isNaN(score)) ? String(score) : "N/D";
+}
+
+function todayISO() {
+  var d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+
+function fmtShortDate(iso) {
+  if (!iso) return "";
+  var parts = String(iso).split("-");
+  if (parts.length !== 3) return iso;
+  return parts[2] + "/" + parts[1];
+}
+
+function findPet(id) {
+  for (var i = 0; i < pets.length; i++) if (pets[i].id === id) return pets[i];
+  return null;
+}
+
+function getActivePet() {
+  return findPet(activePetId);
+}
+
+function ensurePetWeights(p) {
+  if (!p) return p;
+  if (!Array.isArray(p.weights)) p.weights = [];
+  if (!p.weights.length && p.weightKg) p.weights.push({ date: todayISO(), kg: Number(p.weightKg) });
+  p.weights.sort(function(a, b) {
+    return a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
+  });
+  if (p.weights.length) p.weightKg = p.weights[p.weights.length - 1].kg;
+  return p;
+}
+
+function savePets() {
+  saveLS("pfc_pets", pets);
+  try {
+    if (activePetId) localStorage.setItem("pfc_active_pet", activePetId);
+    else localStorage.removeItem("pfc_active_pet");
+  } catch (e) {}
+}
+
+function petEmoji(p) {
+  return p.species === "gatto" ? "🐱" : "🐶";
+}
+
+function petAge(birth) {
+  if (!birth) return "";
+  var b = new Date(birth);
+  if (isNaN(b.getTime())) return "";
+  var now = new Date();
+  var months = (now.getFullYear() - b.getFullYear()) * 12 + (now.getMonth() - b.getMonth());
+  if (now.getDate() < b.getDate()) months--;
+  if (months < 0) return "";
+  var y = Math.floor(months / 12);
+  var m = months % 12;
+  if (y === 0) return m + (m === 1 ? " mese" : " mesi");
+  return y + (y === 1 ? " anno" : " anni") + (m ? " e " + m + (m === 1 ? " mese" : " mesi") : "");
+}
+
+function petKcal(pet) {
+  var w = parseFloat(pet.weightKg);
+  if (!w || w <= 0) return null;
+  var rer = 70 * Math.pow(w, 0.75);
+  var f = 1.4;
+  if (pet.species === "gatto") {
+    if (pet.activity === "bassa") f = pet.neutered ? 1.0 : 1.2;
+    else if (pet.activity === "alta") f = pet.neutered ? 1.5 : 1.6;
+    else f = pet.neutered ? 1.2 : 1.4;
+  } else {
+    if (pet.activity === "bassa") f = pet.neutered ? 1.3 : 1.5;
+    else if (pet.activity === "alta") f = pet.neutered ? 2.3 : 2.7;
+    else f = pet.neutered ? 1.7 : 1.9;
+  }
+  return Math.round(rer * f);
+}
+
+function updateAnimalHint() {
+  var hint = document.getElementById("animalHint");
+  if (!hint) return;
+  var p = getActivePet();
+  if (p && p.species === selectedAnimal) {
+    hint.textContent = "Per " + petEmoji(p) + " " + p.name + ": scansiona o cerca un prodotto!";
+  } else {
+    hint.textContent = "Animale selezionato: " + (selectedAnimal === "cane" ? "🐶 Cane" : "🐱 Gatto") + " — ora scegli cosa fare!";
+  }
+}
+
+function weightChartSVG(p) {
+  var w = p.weights || [];
+  if (w.length < 2) return '<p style="font-size:11px;color:#8d4e2a;margin-top:6px">Registra almeno due pesi per vedere l\'andamento.</p>';
+  var W = 280, H = 84, pad = 12;
+  var vals = w.map(function(x) { return Number(x.kg); });
+  var min = Math.min.apply(null, vals);
+  var max = Math.max.apply(null, vals);
+  if (max - min < 0.2) { max += 0.5; min -= 0.5; }
+  var pts = w.map(function(x, i) {
+    var px = pad + (W - 2 * pad) * (i / (w.length - 1));
+    var py = H - pad - (H - 2 * pad) * ((Number(x.kg) - min) / (max - min));
+    return px.toFixed(1) + "," + py.toFixed(1);
+  });
+  var circles = pts.map(function(pt) {
+    var c = pt.split(",");
+    return '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="2.8" fill="#e65100"/>';
+  }).join("");
+  return '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:84px;display:block;margin-top:6px">' +
+    '<polyline fill="none" stroke="#e65100" stroke-width="2" points="' + pts.join(" ") + '"/>' + circles +
+    '</svg>' +
+    '<div style="display:flex;justify-content:space-between;font-size:10px;color:#8d4e2a;margin-top:2px">' +
+      '<span>' + esc(fmtShortDate(w[0].date)) + '</span>' +
+      '<span>' + min.toFixed(1) + ' – ' + max.toFixed(1) + ' kg</span>' +
+      '<span>' + esc(fmtShortDate(w[w.length - 1].date)) + '</span>' +
+    '</div>';
+}
+
+function renderPets() {
+  var el = document.getElementById("petsList");
+  if (!el) return;
+  if (!pets.length) {
+    el.innerHTML = '<p style="font-size:12px;color:#6d4c41;line-height:1.5;margin-top:6px">Aggiungi il tuo cane o gatto: calcoleremo la razione giornaliera stimata e personalizzeremo l\'app.</p>';
+    return;
+  }
+  var today = todayISO();
+  el.innerHTML = pets.map(function(p0) {
+    var p = ensurePetWeights(p0);
+    var active = p.id === activePetId;
+    var age = petAge(p.birthDate);
+    var kcal = petKcal(p);
+    var details = [p.species === "gatto" ? "🐱 Gatto" : "🐶 Cane"];
+    if (p.breed) details.push(p.breed);
+    if (age) details.push(age);
+    if (p.weightKg) details.push(p.weightKg + " kg");
+    if (kcal) details.push(kcal + " kcal/die");
+    if (p.neutered) details.push("sterilizzato");
+
+    var html = '<div class="pet-item' + (active ? ' active' : '') + '" onclick="setActivePet(\'' + esc(p.id) + '\')">' +
+      '<div class="pet-main">' +
+        '<b>' + petEmoji(p) + ' ' + esc(p.name) + (active ? ' <span class="badge ok" style="font-size:9px;padding:2px 6px;display:inline-block;max-width:none">attivo</span>' : '') + '</b>' +
+        '<span>' + esc(details.join(" · ")) + '</span>' +
+      '</div>' +
+      '<div class="saved-actions">' +
+        '<button class="mini-btn" onclick="event.stopPropagation(); openPetModal(\'' + esc(p.id) + '\')">✏️</button>' +
+        '<button class="mini-btn" onclick="event.stopPropagation(); deletePet(\'' + esc(p.id) + '\')">🗑</button>' +
+      '</div>' +
+    '</div>';
+
+    if (active) {
+      var fedToday = p.lastFedDate === today;
+      var rationHtml = "";
+      if (p.lastRationGrams) {
+        rationHtml = '<div class="pd-row"><span class="pd-label">Razione stimata</span><span class="pd-val">' + p.lastRationGrams + ' g/die (' + Math.round(p.lastRationGrams / 2) + ' g × 2 pasti)' + (p.lastRationProduct ? '<br><span style="font-weight:400;color:#8d4e2a">con ' + esc(p.lastRationProduct) + '</span>' : '') + '</span></div>';
+      } else {
+        rationHtml = '<div class="pd-row"><span class="pd-label">Razione stimata</span><span class="pd-val" style="font-weight:400;color:#8d4e2a;text-align:right">Apri un prodotto con kcal per calcolarla</span></div>';
+      }
+      var fedHtml = fedToday
+        ? '<div class="fed-ok"><span>✅ Razione di oggi segnata</span><button class="mini-btn" onclick="event.stopPropagation(); toggleFedToday(\'' + esc(p.id) + '\')">Annulla</button></div>'
+        : '<div class="fed-no"><span>⏰ Razione di oggi non ancora segnata</span><button class="mini-btn" onclick="event.stopPropagation(); toggleFedToday(\'' + esc(p.id) + '\')">Segna ✅</button></div>';
+
+      html += '<div class="pet-detail" onclick="event.stopPropagation()">' +
+        '<div class="pd-row"><span class="pd-label">Peso attuale</span><span class="pd-val">' + (p.weightKg ? p.weightKg + ' kg' : '—') + '</span></div>' +
+        (kcal ? '<div class="pd-row"><span class="pd-label">Fabbisogno stimato</span><span class="pd-val">' + kcal + ' kcal/die</span></div>' : '') +
+        rationHtml +
+        fedHtml +
+        '<div style="margin-top:10px"><b style="color:#bf360c">Andamento peso</b>' + weightChartSVG(p) + '</div>' +
+        '<div class="w-row">' +
+          '<input type="date" id="wDate-' + esc(p.id) + '" value="' + today + '">' +
+          '<input type="number" step="0.1" min="0.5" id="wKg-' + esc(p.id) + '" placeholder="kg">' +
+          '<button onclick="addWeight(\'' + esc(p.id) + '\')">➕ Peso</button>' +
+        '</div>' +
+                '<div class="pd-actions">' +
+          '<button class="secondary" onclick="addReminderToCalendar(\'' + esc(p.id) + '\')">📅 Promemoria calendario</button>' +
+          '<button class="secondary" onclick="openPairModal()">🍽️ Abbina secco + umido</button>' +
+          '<button class="secondary" onclick="openPetModal(\'' + esc(p.id) + '\')">✏️ Modifica</button>' +
+        '</div>' +
+        '<p style="font-size:10px;color:#999;margin-top:8px">Stima indicativa (RER/MER), non sostituisce il veterinario.</p>' +
+      '</div>';
+    }
+    return html;
+  }).join("");
+}
+
+function setActivePet(id) {
+  activePetId = id;
+  savePets();
+  var p = getActivePet();
+  if (p) {
+    selectedAnimal = p.species;
+    document.querySelectorAll(".animal-btn").forEach(function(b) {
+      b.classList.toggle("active", b.getAttribute("data-animal") === p.species);
+    });
+  }
+  updateAnimalHint();
+  renderPets();
+  if (currentProduct && currentCode) {
+    renderProduct(currentProduct, currentSource, currentCode, false);
+  }
+}
+
+function toggleFedToday(id) {
+  var p = findPet(id);
+  if (!p) return;
+  var today = todayISO();
+  if (p.lastFedDate === today) p.lastFedDate = null;
+  else p.lastFedDate = today;
+  savePets();
+  renderPets();
+  if (currentProduct && currentCode) renderProduct(currentProduct, currentSource, currentCode, false);
+}
+
+function addWeight(id) {
+  var p = findPet(id);
+  if (!p) return;
+  var kgEl = document.getElementById("wKg-" + id);
+  var dateEl = document.getElementById("wDate-" + id);
+  var kg = parseFloat(String(kgEl ? kgEl.value : "").replace(",", "."));
+  var date = (dateEl && dateEl.value) ? dateEl.value : todayISO();
+  if (!kg || kg <= 0) { alert("Inserisci un peso valido in kg."); return; }
+  ensurePetWeights(p);
+  var idx = -1;
+  for (var i = 0; i < p.weights.length; i++) if (p.weights[i].date === date) { idx = i; break; }
+  if (idx >= 0) p.weights[idx].kg = kg;
+  else p.weights.push({ date: date, kg: kg });
+  p.weights.sort(function(a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+  p.weightKg = p.weights[p.weights.length - 1].kg;
+  savePets();
+  renderPets();
+  if (currentProduct && currentCode) renderProduct(currentProduct, currentSource, currentCode, false);
+}
+
+function openPetModal(id) {
+  var p = null;
+  if (id) p = findPet(id);
+  document.getElementById("petId").value = p ? p.id : "";
+  document.getElementById("petModalTitle").textContent = p ? "✏️ Modifica animale" : "🐾 Nuovo animale";
+  document.getElementById("petName").value = p ? p.name : "";
+  document.getElementById("petSpecies").value = p ? p.species : selectedAnimal;
+  document.getElementById("petBreed").value = p && p.breed ? p.breed : "";
+  document.getElementById("petWeight").value = p && p.weightKg ? p.weightKg : "";
+  document.getElementById("petBirth").value = p && p.birthDate ? p.birthDate : "";
+  document.getElementById("petActivity").value = p && p.activity ? p.activity : "media";
+  document.getElementById("petNeutered").checked = !!(p && p.neutered);
+  document.getElementById("petModal").classList.add("open");
+}
+
+function closePetModal() {
+  var m = document.getElementById("petModal");
+  if (m) m.classList.remove("open");
+}
+
+function savePet() {
+  var id = document.getElementById("petId").value;
+  var name = document.getElementById("petName").value.trim();
+  var weight = parseFloat(String(document.getElementById("petWeight").value).replace(",", "."));
+  if (!name) { alert("Inserisci il nome del tuo animale."); return; }
+  if (!weight || weight <= 0) { alert("Inserisci un peso valido in kg."); return; }
+
+  var existing = id ? findPet(id) : null;
+
+  var obj = {
+    id: id || (Date.now().toString() + Math.floor(Math.random() * 1000)),
+    name: name,
+    species: document.getElementById("petSpecies").value,
+    breed: document.getElementById("petBreed").value.trim(),
+    weightKg: weight,
+    birthDate: document.getElementById("petBirth").value,
+    activity: document.getElementById("petActivity").value,
+    neutered: document.getElementById("petNeutered").checked,
+    weights: existing && Array.isArray(existing.weights) ? existing.weights.slice() : [],
+    lastFedDate: existing ? (existing.lastFedDate || null) : null,
+    lastRationGrams: existing ? (existing.lastRationGrams || null) : null,
+    lastRationProduct: existing ? (existing.lastRationProduct || null) : null
+  };
+
+  if (!obj.weights.length) {
+    obj.weights.push({ date: todayISO(), kg: weight });
+  } else {
+    var lastW = obj.weights[obj.weights.length - 1];
+    if (Number(lastW.kg) !== weight) {
+      var t = todayISO();
+      var idx = -1;
+      for (var i = 0; i < obj.weights.length; i++) if (obj.weights[i].date === t) { idx = i; break; }
+      if (idx >= 0) obj.weights[idx].kg = weight;
+      else obj.weights.push({ date: t, kg: weight });
+    }
+  }
+  obj.weights.sort(function(a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+  obj.weightKg = obj.weights[obj.weights.length - 1].kg;
+
+  if (id && existing) {
+    for (var j = 0; j < pets.length; j++) if (pets[j].id === id) { pets[j] = obj; break; }
+  } else {
+    pets.push(obj);
+    if (!activePetId) activePetId = obj.id;
+  }
+
+  savePets();
+  closePetModal();
+  renderPets();
+
+  var ap = getActivePet();
+  if (ap) {
+    selectedAnimal = ap.species;
+    document.querySelectorAll(".animal-btn").forEach(function(b) {
+      b.classList.toggle("active", b.getAttribute("data-animal") === ap.species);
+    });
+  }
+  updateAnimalHint();
+
+  if (currentProduct && currentCode) {
+    renderProduct(currentProduct, currentSource, currentCode, false);
+  }
+}
+
+function deletePet(id) {
+  if (!confirm("Eliminare questo animale?")) return;
+  pets = pets.filter(function(p) { return p.id !== id; });
+  if (activePetId === id) activePetId = pets.length ? pets[0].id : null;
+  savePets();
+  renderPets();
+  updateAnimalHint();
+}
+
+function initPets() {
+  for (var i = 0; i < pets.length; i++) ensurePetWeights(pets[i]);
+  if (pets.length && !getActivePet()) activePetId = pets[0].id;
+  savePets();
+  var ap = getActivePet();
+  if (ap) {
+    selectedAnimal = ap.species;
+    document.querySelectorAll(".animal-btn").forEach(function(b) {
+      b.classList.toggle("active", b.getAttribute("data-animal") === ap.species);
+    });
+  }
+  renderPets();
+  updateAnimalHint();
+}
+
+function icsEscape(s) {
+  return String(s == null ? "" : s)
+    .replace(/\\/g, "\\\\")
+    .replace(/;/g, "\\;")
+    .replace(/,/g, "\\,")
+    .replace(/\n/g, "\\n");
+}
+
+function addReminderToCalendar(id) {
+  var p = findPet(id || activePetId);
+  if (!p) { alert("Seleziona prima un animale."); return; }
+  ensurePetWeights(p);
+  var grams = p.lastRationGrams;
+  var perMeal = grams ? Math.round(grams / 2) : null;
+  var desc = "PetFood Check" + (grams ? " – razione stimata " + grams + " g/die" : "");
+  if (p.lastRationProduct) desc += " con " + p.lastRationProduct;
+  var uidBase = p.id + "-" + Date.now();
+  var stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  var today = todayISO().replace(/-/g, "");
+
+  function ev(uid, time, summary) {
+    return [
+      "BEGIN:VEVENT",
+      "UID:" + uid + "@petfoodcheck",
+      "DTSTAMP:" + stamp,
+      "DTSTART:" + today + "T" + time + "00",
+      "RRULE:FREQ=DAILY",
+      "SUMMARY:" + icsEscape(summary),
+      "DESCRIPTION:" + icsEscape(desc),
+      "BEGIN:VALARM",
+      "TRIGGER:PT0M",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:" + icsEscape(summary),
+      "END:VALARM",
+      "END:VEVENT"
+    ].join("\r\n");
+  }
+
+  var lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//PetFood Check//Pet Reminder//IT",
+    "CALSCALE:GREGORIAN",
+    ev(uidBase + "-am", "08", "Colazione " + p.name + (perMeal ? " (" + perMeal + " g)" : "")),
+    ev(uidBase + "-pm", "19", "Cena " + p.name + (perMeal ? " (" + perMeal + " g)" : "")),
+    "END:VCALENDAR"
+  ];
+
+  var blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = "promemoria-" + p.name.replace(/[^a-z0-9]/gi, "_").toLowerCase() + ".ics";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+  alert("Promemoria creato! Apri il file .ics per aggiungerlo al calendario: ti ricorderà colazione e cena ogni giorno. 🐾");
+}
+function isWetProduct(p) {
+  if (!p || !p.nutrition) return false;
+  var u = parseFloat(String(p.nutrition["Umidità"] || p.nutrition["Umidita"] || "").replace(",", "."));
+  return !isNaN(u) && u > 20;
+}
+
+function getPairCandidates(pet) {
+  var items = [];
+  Object.keys(DB).forEach(function(c) {
+    var p = DB[c];
+    if (!p || p.aliasDi) return;
+    if (p.animal !== pet.species) return;
+    if (!p.kcal100g) return;
+    items.push({ code: c, name: p.name || c, kcal: Number(p.kcal100g), wet: isWetProduct(p) });
+  });
+  if (currentProduct && currentProduct.kcal100g && currentProduct.animal === pet.species && currentCode && !DB[currentCode]) {
+    items.push({ code: "__current__", name: currentProduct.name || "Prodotto corrente", kcal: Number(currentProduct.kcal100g), wet: isWetProduct(currentProduct) });
+  }
+  return items;
+}
+
+function fillPairSelect(sel, items, placeholder) {
+  sel.innerHTML = '<option value="">' + placeholder + '</option>' + items.map(function(it) {
+    return '<option value="' + esc(it.code) + '">' + esc(it.name) + ' (' + Math.round(it.kcal) + ' kcal/100g)</option>';
+  }).join("");
+}
+
+function openPairModal(preselectCode) {
+  var pet = getActivePet();
+  if (!pet) { alert("Aggiungi prima un animale in «I miei amici pelosi»."); return; }
+  var items = getPairCandidates(pet);
+  var dry = items.filter(function(x) { return !x.wet; });
+  var wet = items.filter(function(x) { return x.wet; });
+  var drySel = document.getElementById("pairDry");
+  var wetSel = document.getElementById("pairWet");
+  fillPairSelect(drySel, dry, dry.length ? "— scegli il secco —" : "Nessun secco con kcal in db.json");
+  fillPairSelect(wetSel, wet, wet.length ? "— scegli l'umido —" : "Nessun umido con kcal in db.json");
+  document.getElementById("pairResult").innerHTML = "";
+  if (preselectCode) {
+    var pc = String(preselectCode);
+    if (DB[pc] && DB[pc].aliasDi) pc = DB[pc].aliasDi;
+    if (!DB[pc] && currentProduct && currentCode === String(preselectCode)) pc = "__current__";
+    if (items.some(function(x) { return x.code === pc && x.wet; })) wetSel.value = pc;
+    else if (items.some(function(x) { return x.code === pc && !x.wet; })) drySel.value = pc;
+  }
+  document.getElementById("pairModal").classList.add("open");
+}
+
+function closePairModal() {
+  var m = document.getElementById("pairModal");
+  if (m) m.classList.remove("open");
+}
+
+function resolvePairItem(code) {
+  if (code === "__current__") return currentProduct;
+  return DB[code];
+}
+
+function calcPairing() {
+  var pet = getActivePet();
+  if (!pet) { alert("Nessun animale attivo."); return; }
+  var dryCode = document.getElementById("pairDry").value;
+  var wetCode = document.getElementById("pairWet").value;
+  if (!dryCode || !wetCode) { alert("Scegli sia il secco sia l'umido."); return; }
+  var dry = resolvePairItem(dryCode);
+  var wet = resolvePairItem(wetCode);
+  if (!dry || !wet || !dry.kcal100g || !wet.kcal100g) { alert("Mancano le kcal di uno dei due prodotti."); return; }
+  var kcalDay = petKcal(pet);
+  if (!kcalDay) { alert("Peso dell'animale non valido."); return; }
+  var pct = parseInt(document.getElementById("pairPct").value, 10) / 100;
+  var kcalDry = kcalDay * pct;
+  var kcalWet = kcalDay * (1 - pct);
+  var gDry = kcalDry / Number(dry.kcal100g) * 100;
+  var gWet = kcalWet / Number(wet.kcal100g) * 100;
+  var out = '<div class="portion-box">' +
+    '🐾 Per <b>' + esc(pet.name) + '</b>: <b>' + kcalDay + ' kcal/die</b><br>' +
+    '🥣 <b>' + esc(dry.name) + '</b>: <b>' + Math.round(gDry) + ' g/die</b> (' + Math.round(kcalDry) + ' kcal)<br>' +
+    '🥫 <b>' + esc(wet.name) + '</b>: <b>' + Math.round(gWet) + ' g/die</b> (' + Math.round(kcalWet) + ' kcal)<br>' +
+    '<span style="font-size:11px">Se dividi in 2 pasti: ' + Math.round(gDry / 2) + ' g secco + ' + Math.round(gWet / 2) + ' g umido a pasto.</span>' +
+    '</div>';
+  document.getElementById("pairResult").innerHTML = out;
+}
 function selectAnimal(animal, btn) {
   selectedAnimal = animal;
   document.querySelectorAll(".animal-btn").forEach(function(b) { b.classList.remove("active"); });
-  btn.classList.add("active");
+  if (btn) btn.classList.add("active");
+  updateAnimalHint();
   if (document.getElementById("tab1").classList.contains("active")) renderCatalog();
 }
 
 function switchTab(i) {
   document.querySelectorAll(".tab").forEach(function(t, idx) { t.classList.toggle("active", idx === i); });
   document.querySelectorAll(".content").forEach(function(c, idx) { c.classList.toggle("active", idx === i); });
-  if (i !== 0) stopScanner();
+  if (i !== 0) { stopScanner(); closeScannerModal(); }
   if (i === 1) renderCatalog();
   if (i === 2) renderSaved();
   if (i === 3) renderCompare();
 }
 
+function openScannerPanel() {
+  document.getElementById("manualPanel").classList.remove("panel-visible");
+  document.getElementById("manualPanel").classList.add("panel-hidden");
+  document.getElementById("scannerModal").classList.add("open");
+  setTimeout(function() { startScanner(); }, 200);
+}
+
+function closeScannerModal() {
+  stopScanner();
+  var m = document.getElementById("scannerModal");
+  if (m) m.classList.remove("open");
+}
+
+function openManualPanel() {
+  closeScannerModal();
+  var mp = document.getElementById("manualPanel");
+  mp.classList.remove("panel-hidden");
+  mp.classList.add("panel-visible");
+  var inp = document.getElementById("barcodeInput");
+  if (inp) inp.focus();
+}
+
+function isValidEAN(code) {
+  if (!/^\d+$/.test(code)) return false;
+  if (![8, 12, 13].includes(code.length)) return false;
+  var digits = code.split("").map(Number);
+  var check = digits.pop();
+  var sum = 0;
+  for (var i = digits.length - 1, w = 3; i >= 0; i--, w = (w === 3 ? 1 : 3)) {
+    sum += digits[i] * w;
+  }
+  return (10 - (sum % 10)) % 10 === check;
+}
+
 function startScanner() {
   if (scanning) return;
-  html5Qr = new Html5Qrcode("reader");
-  html5Qr.start({ facingMode: "environment" }, { fps: 10, qrbox: 250 },
+  var readerEl = document.getElementById("reader");
+  if (!readerEl) return;
+
+  var qrOptions = {
+    verbose: false,
+    experimentalFeatures: { useBarCodeDetectorIfSupported: true }
+  };
+  if (window.Html5QrcodeSupportedFormats) {
+    var F = Html5QrcodeSupportedFormats;
+    qrOptions.formatsToSupport = [F.EAN_13, F.EAN_8, F.UPC_A, F.UPC_E];
+  }
+
+  html5Qr = new Html5Qrcode("reader", qrOptions);
+  html5Qr.start(
+    { facingMode: "environment" },
+    {
+      fps: 15,
+      qrbox: function(viewfinderWidth, viewfinderHeight) {
+        return {
+          width: Math.floor(viewfinderWidth * 0.9),
+          height: Math.floor(viewfinderHeight * 0.4)
+        };
+      },
+      aspectRatio: 1.777
+    },
     function(decodedText) {
+      var digits = String(decodedText).replace(/\D/g, "");
+      if (!isValidEAN(digits)) return;
       stopScanner();
-      document.getElementById("barcodeInput").value = decodedText;
-      lookupBarcode(decodedText);
+      closeScannerModal();
+      document.getElementById("barcodeInput").value = digits;
+      lookupBarcode(digits);
     },
     function() {}
   ).then(function() {
     scanning = true;
-    document.getElementById("startBtn").style.display = "none";
-    document.getElementById("stopBtn").style.display = "block";
-  }).catch(function(err) { alert("Impossibile avviare la fotocamera: " + err); });
+  }).catch(function(err) {
+    html5Qr = null;
+    scanning = false;
+    alert("Impossibile avviare la fotocamera: " + err);
+  });
 }
 
 function stopScanner() {
-  if (html5Qr && scanning) {
-    html5Qr.stop().then(function() {
-      html5Qr.clear();
-      scanning = false;
-      document.getElementById("startBtn").style.display = "block";
-      document.getElementById("stopBtn").style.display = "none";
+  if (html5Qr) {
+    var qr = html5Qr;
+    html5Qr = null;
+    scanning = false;
+    qr.stop().then(function() {
+      qr.clear();
     }).catch(function() {});
+  } else {
+    scanning = false;
   }
 }
 
@@ -379,7 +1113,7 @@ async function openSavedProduct(code) {
   if (!rec) return;
   switchTab(0);
   try { await loadDB(); } catch (e) {}
-  renderProduct(rec.product, rec.source || "Salvato", code, false);
+  renderProduct(rec.product, rec.source === "Database locale" ? "PetFood Check" : (rec.source || "Salvato"), code, false);
 }
 
 function toggleFavoriteByCode(code, ev) {
@@ -446,7 +1180,7 @@ function renderSaved() {
     return '<div class="saved-item">' +
       '<div class="saved-main" onclick="openSavedProduct(\'' + esc(rec.code) + '\')">' +
         '<b>' + esc(p.name || "Prodotto") + '</b>' +
-        '<span style="color:#888">' + esc(p.brand || "") + ' · <span class="cat-score ' + cls + '" style="font-size:10px;padding:2px 6px">' + (p.score != null ? p.score : "?") + '</span>' + (dateStr ? " · " + dateStr : "") + '</span>' +
+        '<span style="color:#888">' + esc(p.brand || "") + ' · <span class="cat-score ' + cls + '" style="font-size:10px;padding:2px 6px">' + esc(scoreText(p.score)) + '</span>' + (dateStr ? " · " + dateStr : "") + '</span>' +
       '</div>' +
       '<div class="saved-actions">' +
         '<button class="mini-btn' + (fav ? " active" : "") + '" title="Preferito" onclick="event.stopPropagation(); toggleFavoriteByCode(\'' + esc(rec.code) + '\', event)">' + (fav ? "★" : "☆") + '</button>' +
@@ -475,8 +1209,9 @@ function renderCompare() {
           return '<div class="nutri-row"><span>' + esc(k) + '</span><span>' + esc(p.nutrition[k]) + '</span></div>';
         }).join("")
       : '<span style="color:#999">—</span>';
+    var scFont = p.score != null ? "20px" : "14px";
     html += '<div class="compare-col">' +
-      '<div class="score-circle ' + cls + '" style="width:54px;height:54px;font-size:20px;margin:0 auto 6px">' + (p.score != null ? p.score : "?") + '</div>' +
+      '<div class="score-circle ' + cls + '" style="width:54px;height:54px;font-size:' + scFont + ';margin:0 auto 6px">' + esc(scoreText(p.score)) + '</div>' +
       '<div class="product-name" style="font-size:11.5px">' + esc(p.name || "Prodotto") + '</div>' +
       '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + esc(p.brand || "") + '</div>' +
       '<div style="text-align:center"><button class="mini-btn" onclick="removeCompare(\'' + esc(rec.code) + '\')">✕ Rimuovi</button></div>' +
@@ -511,9 +1246,25 @@ function buildSuggerimenti(p) {
   if (!p.suggerimenti || !p.suggerimenti.length) return "";
   var isComp = p.tipo === "complementare";
   var titolo = isComp ? "🍽️ È un alimento complementare" : "💡 Potresti provare anche";
-  var sottotitolo = isComp
-    ? "Da abbinare a crocchette complete. Clicca per vedere la scheda:"
-    : "Alternative migliori nella stessa categoria. Clicca per vedere la scheda:";
+
+  // Controlla se almeno uno dei suggeriti ha punteggio più alto (o se il corrente è N/D)
+  var hasBetter = false;
+  var currentScore = (p.score != null && !isNaN(p.score)) ? Number(p.score) : null;
+  p.suggerimenti.forEach(function(s) {
+    if (typeof s === "object" && s.codice && DB[s.codice] && DB[s.codice].score != null) {
+      if (currentScore === null || Number(DB[s.codice].score) > currentScore) hasBetter = true;
+    }
+  });
+
+  var sottotitolo;
+  if (isComp) {
+    sottotitolo = "Da abbinare a crocchette complete. Clicca per vedere la scheda:";
+  } else if (hasBetter) {
+    sottotitolo = "Alternative con punteggio più alto nella stessa categoria. Clicca per vedere la scheda:";
+  } else {
+    sottotitolo = "Altre alternative nella stessa categoria da confrontare. Clicca per vedere la scheda:";
+  }
+
   var colore = isComp ? "#43a047" : "#1976d2";
   var bg = isComp ? "#e8f5e9" : "#e3f2fd";
   var items = p.suggerimenti.map(function(s) {
@@ -560,8 +1311,8 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     : "";
 
   var cls = scoreCls(p.score);
-  var color = cls === "verde" ? "#43a047" : cls === "giallo" ? "#f9a825" : "#e53935";
-  var risky = analyzeRisky(p.ingredients, p.additivi, "");
+  var color = cls === "verde" ? "#43a047" : cls === "giallo" ? "#f9a825" : cls === "rosso" ? "#e53935" : "#9e9e9e";
+  var risky = p.ingredients && p.ingredients !== "Ingredienti non disponibili" ? analyzeRisky(p.ingredients, p.additivi, "") : [];
 
   var nutriRows = (p.nutrition && Object.keys(p.nutrition).length) ? Object.keys(p.nutrition).map(function(k) {
     return '<div class="nutri-row"><span>' + esc(k) + '</span><span>' + esc(p.nutrition[k]) + '</span></div>';
@@ -579,16 +1330,66 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     ? '<div style="text-align:center;margin-bottom:8px"><span class="badge mid">Alimento complementare</span></div>'
     : "";
 
-  card.innerHTML =
+  var incompleteHtml = "";
+  if (p.incomplete) {
+    var missingTxt = (p.missing && p.missing.length) ? p.missing.join(" e ") : "alcuni dati";
+    incompleteHtml = '<div class="incomplete-box">' +
+      '⚠️ <b>Scheda incompleta su Open Pet Food Facts</b><br>' +
+      'Mancano: <b>' + esc(missingTxt) + '</b>. Il punteggio non è calcolabile in modo affidabile.' +
+      (prodCode ? '<button class="secondary" style="margin-top:8px" onclick="openAddProductModal(\'' + esc(prodCode) + '\', currentProduct)">✏️ Aggiungi quello che manca</button>' : '') +
+    '</div>';
+  }
+
+  var portionHtml = "";
+  var activePet = getActivePet();
+  if (activePet && p.kcal100g && (!p.animal || p.animal === activePet.species)) {
+    if (p.tipo === "complementare") {
+      portionHtml = '<div class="portion-box">🍽️ Alimento complementare: la razione giornaliera va calcolata insieme a un alimento completo.</div>';
+    } else {
+      var kcalDay = petKcal(activePet);
+      if (kcalDay) {
+        var grams = Math.round(kcalDay / p.kcal100g * 100);
+        var fedToday = activePet.lastFedDate === todayISO();
+        var fedLine = fedToday
+          ? '<br>✅ Razione di oggi già segnata'
+          : '<br>⏰ Razione di oggi non ancora segnata';
+        portionHtml = '<div class="portion-box">🐾 Per <b>' + esc(activePet.name) + '</b>: circa <b>' + grams + ' g/giorno</b> (stima su ' + Math.round(p.kcal100g) + ' kcal/100g e ' + kcalDay + ' kcal/die).' + fedLine + '</div>';
+
+        if (activePet.lastRationGrams !== grams || activePet.lastRationProduct !== (p.name || "")) {
+          activePet.lastRationGrams = grams;
+          activePet.lastRationProduct = p.name || "";
+          savePets();
+          renderPets();
+        }
+      }
+    }
+  }
+  var hydrationHtml = "";
+  if (p.animal === "gatto" && p.tipo !== "complementare" && p.kcal100g) {
+    var wet = isWetProduct(p);
+    var hText = wet
+      ? "💧 Questo umido aiuta l'idratazione: puoi abbinarlo a crocchette secche riducendo le dosi in base alle kcal."
+      : "💧 I gatti bevono poco: puoi abbinare un umido completo riducendo le crocchette in base alle kcal.";
+    hydrationHtml = '<div class="portion-box" style="background:#e3f2fd;border-left-color:#1976d2;color:#0d47a1">' + hText +
+      (prodCode ? ' <button class="mini-btn" style="margin-top:6px" onclick="openPairModal(\'' + esc(prodCode) + '\')">🍽️ Calcola abbinamento</button>' : '') +
+      '</div>';
+  }
+
+  var scoreFont = p.score != null ? "32px" : "24px";
+
+    card.innerHTML =
     animalWarning +
+    incompleteHtml +
     (p.image ? '<img src="' + esc(p.image) + '" class="product-img" alt="Prodotto">' : "") +
-    '<div class="score-circle ' + cls + '">' + (p.score != null ? p.score : "?") + '</div>' +
+    '<div class="score-circle ' + cls + '" style="font-size:' + scoreFont + '">' + esc(scoreText(p.score)) + '</div>' +
     '<div class="product-name">' + esc(p.name || "Prodotto senza nome") + '</div>' +
     '<div class="product-brand">' + esc(p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
     (sourceLabel ? '<div class="source-tag">Fonte: ' + esc(sourceLabel) + '</div>' : "") +
     tipoBadge +
-    criteriaHtml +
     '<div class="verdict" style="border-color:' + color + '">' + esc(p.verdict) + '</div>' +
+    criteriaHtml +
+    portionHtml +
+    hydrationHtml +'</div>' +
     (prodCode ? '<div class="card-actions">' +
       '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
@@ -598,7 +1399,8 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     (p.nutrition && Object.keys(p.nutrition).length ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
     (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleSection(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + esc(p.additivi) + '</div>' : "") +
     buildSuggerimenti(p) +
-    riskyHtml;
+    riskyHtml +
+    (prodCode ? '<p style="text-align:center;margin-top:12px"><a href="#" onclick="openAddProductModal(\'' + esc(prodCode) + '\', currentProduct); return false;" style="font-size:11px;color:#8d4e2a;text-decoration:underline">✏️ Dati errati o mancanti? Segnala / completa</a></p>' : "");
 
   card.classList.add("show");
   updateProductButtons();
@@ -612,7 +1414,10 @@ function num(v) {
 function mapApiToProduct(prod, barcode) {
   var name = prod.product_name || prod.generic_name || "Prodotto senza nome";
   var brand = prod.brands || "Marca sconosciuta";
-  var ingredients = prod.ingredients_text_it || prod.ingredients_text || prod.ingredients_text_en || "Ingredienti non disponibili";
+  var rawIngredients = prod.ingredients_text_it || prod.ingredients_text || prod.ingredients_text_en || "";
+  var hasIngredients = rawIngredients && rawIngredients.trim().length > 0;
+  var ingredients = hasIngredients ? rawIngredients : "Ingredienti non disponibili";
+
   var categories = (prod.categories || "") + " " + (prod.categories_tags ? prod.categories_tags.join(" ") : "");
   var lowerCat = categories.toLowerCase();
 
@@ -627,6 +1432,13 @@ function mapApiToProduct(prod, barcode) {
   var ash = num(n.ash_100g);
   var moist = num(n.moisture_100g);
   var taurine = num(n.taurine_100g);
+  var kcal = num(n["energy-kcal_100g"]);
+  if (kcal === null) {
+    var kj = num(n["energy_100g"]);
+    if (kj !== null) kcal = kj / 4.184;
+  }
+
+  var hasNutrition = (prot !== null && fat !== null);
 
   var nutrition = {};
   if (prot !== null) nutrition["Proteine"] = prot.toFixed(1) + "%";
@@ -641,7 +1453,7 @@ function mapApiToProduct(prod, barcode) {
 
   var ingredientsLower = ingredients.toLowerCase();
   var additiveTags = (prod.additives_tags || []).join(" ").toLowerCase();
-  var riskyFound = analyzeRisky(ingredients, prod.additives_text || "", additiveTags);
+  var riskyFound = hasIngredients ? analyzeRisky(ingredients, prod.additives_text || "", additiveTags) : [];
 
   var protScore = 16;
   var protLabel = "Fonte proteica non chiara";
@@ -650,7 +1462,9 @@ function mapApiToProduct(prod, barcode) {
   var genericMeat = /(sottoprodotti|carni e derivati|carne e derivati|derivati animali|farine animali)/.test(ingredientsLower);
   var cerealFirst = /^(cereali|mais|frumento|grano|riso)/.test(ingredientsLower);
 
-  if (genericMeat) {
+  if (!hasIngredients) {
+    protScore = 0; protLabel = "Ingredienti mancanti"; protBadge = "ko";
+  } else if (genericMeat) {
     protScore = 10; protLabel = "Sottoprodotti/carni generici"; protBadge = "ko";
   } else if (specificMeat && !cerealFirst) {
     protScore = 32; protLabel = "Fonti animali specifiche"; protBadge = "ok";
@@ -663,7 +1477,9 @@ function mapApiToProduct(prod, barcode) {
   var transBadge = "mid";
   var hasPerc = /%/.test(ingredients);
   var genericTerms = /(cereali|oli e grassi|sostanze minerali|sottoprodotti di origine vegetale|derivati)/.test(ingredientsLower);
-  if (hasPerc && !genericTerms) {
+  if (!hasIngredients) {
+    transScore = 0; transLabel = "Ingredienti mancanti"; transBadge = "ko";
+  } else if (hasPerc && !genericTerms) {
     transScore = 23; transLabel = "Ingredienti con percentuali"; transBadge = "ok";
   } else if (hasPerc) {
     transScore = 17; transLabel = "Parziale, alcune categorie generiche"; transBadge = "mid";
@@ -674,24 +1490,30 @@ function mapApiToProduct(prod, barcode) {
   var addScore = 25;
   var addLabel = "Nessuno rilevato";
   var addBadge = "ok";
-  var penalty = 0;
-  if (/\bbha\b|e320/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
-  if (/\bbht\b|e321/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
-  if (/etossichina|e324/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
-  if (/propilenglicole|e1520/.test((ingredientsLower + " " + additiveTags))) penalty += 8;
-  if (/colorant/.test(ingredientsLower)) penalty += 6;
-  if (/zuccher|aromatizzant/.test(ingredientsLower)) penalty += 5;
-  if (genericMeat) penalty += 4;
-  addScore = Math.max(0, 25 - penalty);
-  if (addScore < 25) {
-    addLabel = riskyFound.length ? riskyFound.join(", ") : "Sostanze da attenzionare";
-    addBadge = addScore < 13 ? "ko" : "mid";
+  if (!hasIngredients) {
+    addScore = 0; addLabel = "Non verificabile (ingredienti mancanti)"; addBadge = "mid";
+  } else {
+    var penalty = 0;
+    if (/\bbha\b|e320/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+    if (/\bbht\b|e321/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+    if (/etossichina|e324/.test((ingredientsLower + " " + additiveTags))) penalty += 10;
+    if (/propilenglicole|e1520/.test((ingredientsLower + " " + additiveTags))) penalty += 8;
+    if (/colorant/.test(ingredientsLower)) penalty += 6;
+    if (/zuccher|aromatizzant/.test(ingredientsLower)) penalty += 5;
+    if (genericMeat) penalty += 4;
+    addScore = Math.max(0, 25 - penalty);
+    if (addScore < 25) {
+      addLabel = riskyFound.length ? riskyFound.join(", ") : "Sostanze da attenzionare";
+      addBadge = addScore < 13 ? "ko" : "mid";
+    }
   }
 
   var nutrScore = 8;
   var nutrLabel = "Dati nutrizionali incompleti";
   var nutrBadge = "mid";
-  if (prot !== null && fat !== null) {
+  if (!hasNutrition) {
+    nutrScore = 0; nutrLabel = "Valori nutrizionali mancanti"; nutrBadge = "ko";
+  } else {
     var dryMatterFactor = moist !== null && moist > 20 ? (100 / (100 - Math.min(moist, 90))) : 1;
     var pDry = prot * dryMatterFactor;
     var fDry = fat * dryMatterFactor;
@@ -711,23 +1533,46 @@ function mapApiToProduct(prod, barcode) {
     }
   }
 
-  var score = Math.round(protScore + transScore + addScore + nutrScore);
-  score = Math.max(0, Math.min(100, score));
+  var incomplete = !hasIngredients || !hasNutrition;
+  var score = null;
+  var verdict = "";
+  var missing = [];
+  if (!hasIngredients) missing.push("ingredienti");
+  if (!hasNutrition) missing.push("valori nutrizionali (proteine/grassi)");
 
-  var verdict;
-  if (score >= 70) verdict = "Buono/ottimo. Ingredienti e profilo nutrizionale positivi secondo i criteri automatici.";
-  else if (score >= 40) verdict = "Nella media. Presenti elementi da migliorare (trasparenza o qualità degli ingredienti).";
-  else verdict = "Scarso. Fonti poco trasparenti o additivi a rischio. Valuta alternative migliori.";
+  if (incomplete) {
+    verdict = "⚠️ Scheda incompleta su Open Pet Food Facts: mancano " + missing.join(" e ") + ". Il punteggio non può essere calcolato in modo affidabile. Puoi aiutarci ad aggiungerli!";
+  } else {
+    score = Math.round(protScore + transScore + addScore + nutrScore);
+    score = Math.max(0, Math.min(100, score));
+    if (score >= 70) verdict = "Buono/ottimo. Ingredienti e profilo nutrizionale positivi secondo i criteri automatici.";
+    else if (score >= 40) verdict = "Nella media. Presenti elementi da migliorare (trasparenza o qualità degli ingredienti).";
+    else verdict = "Scarso. Fonti poco trasparenti o additivi a rischio. Valuta alternative migliori.";
+  }
+
+  var additiviText;
+  if (prod.additives_text && prod.additives_text.trim()) {
+    additiviText = prod.additives_text.trim();
+  } else if (!hasIngredients) {
+    additiviText = "Dati non disponibili: ingredienti mancanti";
+  } else if (riskyFound.length) {
+    additiviText = riskyFound.join(", ");
+  } else {
+    additiviText = "Nessun additivo critico rilevato nei dati disponibili";
+  }
 
   return {
     name: name,
     brand: brand,
     animal: animal,
     score: score,
+    incomplete: incomplete,
+    missing: missing,
     image: prod.image_front_url || prod.image_url || "",
     ingredients: ingredients,
     nutrition: nutrition,
-    additivi: prod.additives_text || (riskyFound.length ? riskyFound.join(", ") : "Nessun additivo critico rilevato nei dati disponibili"),
+    additivi: additiviText,
+    kcal100g: kcal,
     criteria: [
       { label: "Qualità proteine", value: protLabel, badge: protBadge },
       { label: "Trasparenza ingredienti", value: transLabel, badge: transBadge },
@@ -756,8 +1601,15 @@ async function lookupBarcode(code) {
     return;
   }
 
-  if (DB[barcode]) {
-    renderProduct(DB[barcode], "Database locale", barcode, true);
+    if (DB[barcode]) {
+    var base = DB[barcode];
+    var prod = base;
+    if (base && base.aliasDi && DB[base.aliasDi]) {
+      prod = Object.assign({}, DB[base.aliasDi]);
+      if (base.image) prod.image = base.image;
+      if (base.name) prod.name = base.name;
+    }
+    renderProduct(prod, "PetFood Check", barcode, true);
     return;
   }
 
@@ -785,8 +1637,11 @@ async function lookupBarcode(code) {
 
       var listaCodici = Object.keys(DB).map(function(c) { return "• " + c; }).join("<br>");
       var bcJs = String(barcode).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
-      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Codice: <b>' + esc(barcode) + '</b><br><br>' +
-        '<button style="margin-top:0" onclick="openAddProductModal(\'' + bcJs + '\')">➕ Aggiungi prodotto / Aiutaci a migliorare</button>' +
+      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Controlla il Codice: <b>' + esc(barcode) + '</b><br><br>' +
+        '<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">' +
+          '<button onclick="openScannerPanel()">📷 Riscansiona il codice</button>' +
+          '<button class="secondary" onclick="openAddProductModal(\'' + bcJs + '\')">➕ Aggiungi prodotto / Aiutaci a migliorare</button>' +
+        '</div>' +
         '<p style="margin-top:10px;font-size:11px;color:#777">Oppure prova con uno dei codici demo:<br>' + listaCodici + '</p></div>';
       return;
     }
@@ -824,7 +1679,7 @@ async function renderCatalog() {
       var cls = scoreCls(p.score);
       return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
         '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + esc(p.brand) + '</span></div>' +
-        '<span class="cat-score ' + cls + '">' + p.score + '</span>' +
+        '<span class="cat-score ' + cls + '">' + esc(scoreText(p.score)) + '</span>' +
       '</div>';
     }).join("");
 }
@@ -832,16 +1687,58 @@ async function renderCatalog() {
 var AP_EMAIL = "petfoodcheck@gmail.com";
 var FORMSPREE_ENDPOINT = "https://formspree.io/f/moewlolz";
 
-function openAddProductModal(code) {
+function openAddProductModal(code, product) {
   var barcode = (code || document.getElementById("barcodeInput").value || "").trim();
+  var p = product || (barcode === currentCode ? currentProduct : null);
+
+  var title = document.getElementById("apTitle");
+  var sub = document.getElementById("apSub");
+
   document.getElementById("apCode").value = barcode;
-  document.getElementById("apName").value = "";
-  document.getElementById("apBrand").value = "";
-  document.getElementById("apAnimal").value = selectedAnimal;
-  document.getElementById("apIngredients").value = "";
+  document.getElementById("apName").value = (p && p.name) ? p.name : "";
+  document.getElementById("apBrand").value = (p && p.brand) ? p.brand : "";
+  document.getElementById("apAnimal").value = (p && p.animal) ? p.animal : selectedAnimal;
+
+  var ing = (p && p.ingredients && p.ingredients !== "Ingredienti non disponibili") ? p.ingredients : "";
+  document.getElementById("apIngredients").value = ing;
+
+  var protVal = "";
+  var fatVal = "";
+  if (p && p.nutrition) {
+    if (p.nutrition["Proteine"]) protVal = String(p.nutrition["Proteine"]).replace("%", "").trim();
+    if (p.nutrition["Grassi"]) fatVal = String(p.nutrition["Grassi"]).replace("%", "").trim();
+  }
+  document.getElementById("apProtein").value = protVal;
+  document.getElementById("apFat").value = fatVal;
+
+  var addVal = (p && p.additivi && p.additivi.indexOf("Nessun additivo") === -1 && p.additivi.indexOf("Dati non disponibili") === -1) ? p.additivi : "";
+  document.getElementById("apAdditives").value = addVal;
   document.getElementById("apNotes").value = "";
+
+  var photoEl = document.getElementById("apPhoto");
+  if (photoEl) photoEl.value = "";
+
+  if (p && p.incomplete) {
+    title.textContent = "✏️ Completa i dati mancanti";
+    sub.textContent = "Aiutaci ad aggiungere quello che manca nella scheda: ingredienti, valori nutrizionali o additivi.";
+  } else if (p) {
+    title.textContent = "✏️ Segnala / completa dati";
+    sub.textContent = "Hai notato dati errati o mancanti? Segnalaceli o completali.";
+  } else {
+    title.textContent = "➕ Aiutaci a migliorare l'app";
+    sub.textContent = "Prodotto non trovato? Segnalalo: lo aggiungeremo al database.";
+  }
+
   var offLink = document.getElementById("apOffLink");
-  if (offLink) offLink.href = "https://world.openpetfoodfacts.org/cgi/product.pl?type=add&code=" + encodeURIComponent(barcode);
+  if (offLink) {
+    if (p) {
+      offLink.href = "https://world.openpetfoodfacts.org/cgi/product.pl?type=edit&code=" + encodeURIComponent(barcode);
+      offLink.textContent = "modificare direttamente la scheda su Open Pet Food Facts";
+    } else {
+      offLink.href = "https://world.openpetfoodfacts.org/cgi/product.pl?type=add&code=" + encodeURIComponent(barcode);
+      offLink.textContent = "aggiungere il prodotto direttamente su Open Pet Food Facts";
+    }
+  }
   document.getElementById("addProductModal").classList.add("open");
 }
 
@@ -856,15 +1753,24 @@ function buildAddProductText() {
   var brand = document.getElementById("apBrand").value.trim();
   var animal = document.getElementById("apAnimal").value;
   var ingredients = document.getElementById("apIngredients").value.trim();
+  var protein = document.getElementById("apProtein").value.trim();
+  var fat = document.getElementById("apFat").value.trim();
+  var additives = document.getElementById("apAdditives").value.trim();
   var notes = document.getElementById("apNotes").value.trim();
+  var photoEl = document.getElementById("apPhoto");
+  var photoName = (photoEl && photoEl.files && photoEl.files[0]) ? photoEl.files[0].name : "";
   if (!name) { alert("Inserisci almeno il nome del prodotto."); return null; }
-  return "Segnalazione prodotto per PetFood Chek\n\n" +
+  return "Segnalazione/completamento prodotto per PetFood Check\n\n" +
     "Codice a barre: " + code + "\n" +
     "Nome prodotto: " + name + "\n" +
     "Marca: " + (brand || "-") + "\n" +
     "Animale: " + animal + "\n" +
     "Ingredienti: " + (ingredients || "-") + "\n" +
-    "Note: " + (notes || "-") + "\n";
+    "Proteine: " + (protein ? protein + "%" : "-") + "\n" +
+    "Grassi: " + (fat ? fat + "%" : "-") + "\n" +
+    "Additivi: " + (additives || "-") + "\n" +
+    "Note: " + (notes || "-") + "\n" +
+    "Foto: " + (photoName ? photoName + " (da allegare manualmente)" : "-") + "\n";
 }
 
 async function sendAddProductEmail() {
@@ -875,7 +1781,12 @@ async function sendAddProductEmail() {
   var brand = document.getElementById("apBrand").value.trim();
   var animal = document.getElementById("apAnimal").value;
   var ingredients = document.getElementById("apIngredients").value.trim();
+  var protein = document.getElementById("apProtein").value.trim();
+  var fat = document.getElementById("apFat").value.trim();
+  var additives = document.getElementById("apAdditives").value.trim();
   var notes = document.getElementById("apNotes").value.trim();
+  var photoEl = document.getElementById("apPhoto");
+  var photoFile = (photoEl && photoEl.files && photoEl.files[0]) ? photoEl.files[0] : null;
 
   var formData = new FormData();
   formData.append("Codice a barre", code);
@@ -883,8 +1794,14 @@ async function sendAddProductEmail() {
   formData.append("Marca", brand || "-");
   formData.append("Animale", animal);
   formData.append("Ingredienti", ingredients || "-");
+  formData.append("Proteine", protein ? protein + "%" : "-");
+  formData.append("Grassi", fat ? fat + "%" : "-");
+  formData.append("Additivi", additives || "-");
   formData.append("Note", notes || "-");
-  formData.append("_subject", "PetFood Chek - segnalazione prodotto " + code);
+  formData.append("_subject", "PetFood Check - segnalazione prodotto " + code);
+  if (photoFile) {
+    try { formData.append("Foto", photoFile, photoFile.name); } catch (e) {}
+  }
 
   try {
     var response = await fetch(FORMSPREE_ENDPOINT, {
@@ -933,7 +1850,6 @@ function fallbackCopyText(text) {
   document.body.removeChild(ta);
 }
 
-var deferredPrompt = null;
 window.addEventListener("beforeinstallprompt", function(e) {
   e.preventDefault();
   deferredPrompt = e;
@@ -953,10 +1869,10 @@ function installApp() {
 }
 
 async function shareApp() {
-  var url = "https://petfood-chek.petfoodcheck.workers.dev";
-  var text = "Scopri PetFood Chek: cosa c'è davvero nel cibo del tuo cane/gatto 🐾";
+  var url = "https://petfood-check.petfoodcheck.workers.dev/";
+  var text = "Scopri PetFood Check: cosa c'è davvero nel cibo del tuo cane/gatto 🐾";
   if (navigator.share) {
-    try { await navigator.share({ title: "PetFood Chek", text: text, url: url }); }
+    try { await navigator.share({ title: "PetFood Check", text: text, url: url }); }
     catch (e) {}
   } else if (navigator.clipboard && navigator.clipboard.writeText) {
     try {
@@ -964,10 +1880,79 @@ async function shareApp() {
       alert("Link copiato negli appunti! Condividilo con i tuoi amici. 🐾");
     } catch (e) { fallbackCopyText(text + " " + url); }
   } else {
-    fallbackCopyText(text + " " + url);
+        fallbackCopyText(text + " " + url);
   }
 }
 
+function openContactModal() {
+  document.getElementById("ctName").value = "";
+  document.getElementById("ctEmail").value = "";
+  document.getElementById("ctMessage").value = "";
+  document.getElementById("contactModal").classList.add("open");
+}
+
+function closeContactModal() {
+  var m = document.getElementById("contactModal");
+  if (m) m.classList.remove("open");
+}
+
+async function sendContactMessage() {
+  var name = document.getElementById("ctName").value.trim();
+  var email = document.getElementById("ctEmail").value.trim();
+  var message = document.getElementById("ctMessage").value.trim();
+
+  if (!message) {
+    alert("Scrivi un messaggio prima di inviare.");
+    return;
+  }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert("Inserisci un indirizzo email valido oppure lascialo vuoto.");
+    return;
+  }
+
+  var formData = new FormData();
+  formData.append("name", name || "-");
+  if (email) formData.append("email", email);
+  formData.append("message", message);
+  formData.append("_subject", "PetFood Check - messaggio di contatto");
+
+  try {
+    var response = await fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      body: formData,
+      headers: { "Accept": "application/json" }
+    });
+
+    if (response.ok) {
+      alert("Messaggio inviato! Grazie. 🐾");
+      closeContactModal();
+    } else {
+      var data = await response.json().catch(function(){ return {}; });
+      var msg = "Errore nell'invio.";
+      if (data && data.errors && data.errors.length) {
+        msg += " " + data.errors.map(function(e){ return e.message; }).join(", ");
+      } else if (data && data.detail) {
+        msg += " " + data.detail;
+      }
+      alert(msg);
+    }
+  } catch (e) {
+    alert("Impossibile inviare. Controlla la connessione.");
+  }
+}
+
+function copyContactEmail() {
+  var email = "petfoodcheck@gmail.com";
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(email).then(function() {
+      alert("Indirizzo copiato: " + email);
+    }).catch(function() { fallbackCopyText(email); });
+  } else {
+    fallbackCopyText(email);
+  }
+}
+
+initPets();
 loadDB().catch(function(e) { console.error("DB non caricato:", e); });
 </script>
 <script>
