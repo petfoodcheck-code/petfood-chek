@@ -254,6 +254,27 @@
             <button onclick="openContactModal()" style="margin-top:0">✉️ Scrivici</button>
       <button class="secondary" onclick="copyContactEmail()">📋 Copia indirizzo email</button>
     </div>
+        <div style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">🔒 Area amministratore</h3>
+      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Inserisci il PIN per sbloccare le funzioni di gestione DB locale.</p>
+      <div id="adminPinBox">
+        <input type="password" id="adminPinInput" placeholder="PIN" style="width:100%;padding:9px;border-radius:8px;border:1px solid #ffcc80;font-size:13px;margin-bottom:6px">
+        <button onclick="unlockAdmin()">🔓 Sblocca</button>
+      </div>
+      <div id="adminUnlockedBox" style="display:none">
+        <p style="font-size:12px;color:#1b5e20;margin-bottom:6px">✅ Area sbloccata su questo dispositivo.</p>
+        <button class="secondary" onclick="lockAdmin()">🔒 Blocca</button>
+      </div>
+    </div>
+    <div id="pendingDBBox" style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100;display:none">
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">🗂️ Il mio DB locale</h3>
+      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Prodotti salvati sul telefono e pronti per essere aggiunti a db.json. Esporta il file aggiornato e caricalo su GitHub.</p>
+      <div id="pendingDBList"></div>
+      <button onclick="exportMergedDB()" style="margin-top:8px">💾 Esporta db.json aggiornato</button>
+      <button class="secondary" onclick="clearPendingDB()">🗑 Svuota prodotti in attesa</button>
+    </div>
+  </div>
+</div>
     <div style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
       <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">💾 Backup dei tuoi dati</h3>
       <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Salva preferiti, storico, confronto e animali in un file, per ripristinarli su un altro telefono o dopo un aggiornamento.</p>
@@ -386,7 +407,8 @@
     <input type="text" id="apNotes" placeholder="Es. foto etichetta, link, ...">
     <label>Foto etichetta / prodotto (facoltativo)</label>
     <input type="file" id="apPhoto" accept="image/*">
-    <div class="modal-actions">
+        <div class="modal-actions">
+            <button id="apSavePendingBtn" onclick="saveFormToPendingDB()" style="display:none">💾 Salva nel mio DB</button>
       <button onclick="sendAddProductEmail()">✉️ Invia segnalazione</button>
       <button class="secondary" onclick="copyAddProductText()">📋 Copia testo</button>
       <button class="secondary" onclick="closeAddProductModal()">Annulla</button>
@@ -439,6 +461,8 @@ var currentProduct = null;
 var currentCode = null;
 var currentSource = null;
 var deferredPrompt = null;
+var ADMIN_PIN = "1234"; // 🔐 cambia qui il PIN
+var adminUnlocked = false;
 
 function scoreCls(score) {
   if (score == null || isNaN(score)) return "grigio";
@@ -940,6 +964,7 @@ function switchTab(i) {
   if (i === 1) renderCatalog();
   if (i === 2) renderSaved();
   if (i === 3) renderCompare();
+  if (i === 4) renderPendingDB();
 }
 
 function openScannerPanel() {
@@ -1397,10 +1422,11 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     criteriaHtml +
     portionHtml +
     hydrationHtml +'</div>' +
-    (prodCode ? '<div class="card-actions">' +
+        (prodCode ? '<div class="card-actions">' +
       '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
     '</div>' : "") +
+        (prodCode && adminUnlocked ? '<button class="secondary" onclick="saveCurrentToPendingDB()" style="margin-top:8px">💾 Salva nel mio DB</button>' : "") +
     '<button class="expand-btn" id="btn-ingredients" onclick="toggleSection(\'ingredients\')">📋 Ingredienti completi <span>▸</span></button>' +
     '<div class="expand-content" id="expand-ingredients">' + esc(p.ingredients || "Non disponibili") + '</div>' +
     (p.nutrition && Object.keys(p.nutrition).length ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
@@ -1746,6 +1772,7 @@ function openAddProductModal(code, product) {
       offLink.textContent = "aggiungere il prodotto direttamente su Open Pet Food Facts";
     }
   }
+  updateAdminUI();
   document.getElementById("addProductModal").classList.add("open");
 }
 
@@ -1856,7 +1883,170 @@ function fallbackCopyText(text) {
   catch (e) { alert("Copia non riuscita."); }
   document.body.removeChild(ta);
 }
+function loadPendingDB() {
+  try {
+    var v = JSON.parse(localStorage.getItem("pfc_pending_db"));
+    if (v && typeof v === "object" && !Array.isArray(v)) return v;
+  } catch (e) {}
+  return {};
+}
 
+function savePendingDB(obj) {
+  try { localStorage.setItem("pfc_pending_db", JSON.stringify(obj)); } catch (e) {}
+}
+
+function savePendingEntry(code, entry) {
+  var pend = loadPendingDB();
+  pend[code] = entry;
+  savePendingDB(pend);
+  renderPendingDB();
+}
+
+function deletePendingEntry(code) {
+  var pend = loadPendingDB();
+  delete pend[code];
+  savePendingDB(pend);
+  renderPendingDB();
+}
+
+function clearPendingDB() {
+  if (!Object.keys(loadPendingDB()).length) return;
+  if (!confirm("Svuotare tutti i prodotti in attesa?")) return;
+  savePendingDB({});
+  renderPendingDB();
+}
+
+function buildDBEntryFromProduct(prod, code) {
+  var entry = {
+    name: prod.name || "Prodotto senza nome",
+    brand: prod.brand || "Marca sconosciuta",
+    animal: prod.animal || selectedAnimal,
+    score: prod.score != null ? prod.score : null
+  };
+  if (prod.tipo) entry.tipo = prod.tipo;
+  if (prod.kcal100g != null) entry.kcal100g = prod.kcal100g;
+  if (prod.image) entry.image = prod.image;
+  if (prod.ingredients) entry.ingredients = prod.ingredients;
+  if (prod.nutrition && Object.keys(prod.nutrition).length) entry.nutrition = prod.nutrition;
+  if (prod.additivi) entry.additivi = prod.additivi;
+  if (prod.criteria && prod.criteria.length) entry.criteria = prod.criteria;
+  if (prod.verdict) entry.verdict = prod.verdict;
+  if (prod.suggerimenti && prod.suggerimenti.length) entry.suggerimenti = prod.suggerimenti;
+  if (prod.incomplete) { entry.incomplete = true; if (prod.missing) entry.missing = prod.missing; }
+  return entry;
+}
+
+function saveCurrentToPendingDB() {
+  if (!currentCode || !currentProduct) { alert("Nessun prodotto aperto."); return; }
+  var entry = buildDBEntryFromProduct(currentProduct, currentCode);
+  savePendingEntry(currentCode, entry);
+  alert("Prodotto salvato nel DB locale! Esporta db.json dalla scheda Info quando vuoi.");
+}
+
+function saveFormToPendingDB() {
+  var code = document.getElementById("apCode").value.trim();
+  if (!code) { alert("Codice a barre mancante."); return; }
+  var name = document.getElementById("apName").value.trim();
+  if (!name) { alert("Inserisci almeno il nome del prodotto."); return; }
+  var entry = {
+    name: name,
+    brand: document.getElementById("apBrand").value.trim() || "Marca sconosciuta",
+    animal: document.getElementById("apAnimal").value || selectedAnimal,
+    score: null
+  };
+  var ing = document.getElementById("apIngredients").value.trim();
+  if (ing) entry.ingredients = ing;
+  var add = document.getElementById("apAdditives").value.trim();
+  if (add) entry.additivi = add;
+  var protein = document.getElementById("apProtein").value.trim();
+  var fat = document.getElementById("apFat").value.trim();
+  var nutrition = {};
+  if (protein) nutrition["Proteine"] = protein.replace(",", ".") + "%";
+  if (fat) nutrition["Grassi"] = fat.replace(",", ".") + "%";
+  if (Object.keys(nutrition).length) entry.nutrition = nutrition;
+  entry.verdict = "Scheda inserita manualmente da segnalazione. Verifica ingredienti e valori nutrizionali.";
+  savePendingEntry(code, entry);
+  alert("Prodotto salvato nel DB locale! Ora puoi esportare db.json dalla scheda Info.");
+  closeAddProductModal();
+}
+
+function renderPendingDB() {
+  var el = document.getElementById("pendingDBList");
+  if (!el) return;
+  var pend = loadPendingDB();
+  var keys = Object.keys(pend);
+  if (!keys.length) {
+    el.innerHTML = '<p style="font-size:11.5px;color:#8d4e2a;margin:4px 0 6px">Nessun prodotto in attesa. Apri una scheda prodotto (o il modulo segnalazione) e tocca «💾 Salva nel mio DB».</p>';
+    return;
+  }
+  el.innerHTML = keys.map(function(k) {
+    var p = pend[k];
+    return '<div class="saved-item">' +
+      '<div class="saved-main" style="cursor:default">' +
+        '<b>' + esc(p.name || k) + '</b>' +
+        '<span style="color:#888">' + esc(p.brand || "") + ' · ' + esc(k) + '</span>' +
+      '</div>' +
+      '<div class="saved-actions">' +
+        '<button class="mini-btn" title="Elimina" onclick="deletePendingEntry(\'' + esc(k) + '\')">🗑</button>' +
+      '</div>' +
+    '</div>';
+  }).join("");
+}
+
+function exportMergedDB() {
+  var merged = {};
+  Object.keys(DB).forEach(function(k) { merged[k] = DB[k]; });
+  var pend = loadPendingDB();
+  Object.keys(pend).forEach(function(k) { merged[k] = pend[k]; });
+  var blob = new Blob([JSON.stringify(merged, null, 2)], { type: "application/json" });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = "db.json";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+  alert("db.json esportato! Caricalo su GitHub (Upload files) per aggiornare il database dell'app.");
+}
+function loadAdminState() {
+  try { adminUnlocked = localStorage.getItem("pfc_admin_unlocked") === "1"; } catch (e) { adminUnlocked = false; }
+  updateAdminUI();
+}
+
+function updateAdminUI() {
+  var box = document.getElementById("pendingDBBox");
+  if (box) box.style.display = adminUnlocked ? "block" : "none";
+  var pinBox = document.getElementById("adminPinBox");
+  var unlockedBox = document.getElementById("adminUnlockedBox");
+  if (pinBox) pinBox.style.display = adminUnlocked ? "none" : "block";
+  if (unlockedBox) unlockedBox.style.display = adminUnlocked ? "block" : "none";
+  var apBtn = document.getElementById("apSavePendingBtn");
+  if (apBtn) apBtn.style.display = adminUnlocked ? "block" : "none";
+  if (currentProduct && currentCode) {
+    renderProduct(currentProduct, currentSource, currentCode, false);
+  }
+  renderPendingDB();
+}
+
+function unlockAdmin() {
+  var pin = document.getElementById("adminPinInput").value.trim();
+  if (pin === ADMIN_PIN) {
+    adminUnlocked = true;
+    try { localStorage.setItem("pfc_admin_unlocked", "1"); } catch (e) {}
+    document.getElementById("adminPinInput").value = "";
+    updateAdminUI();
+    alert("Area sbloccata.");
+  } else {
+    alert("PIN errato.");
+  }
+}
+
+function lockAdmin() {
+  adminUnlocked = false;
+  try { localStorage.removeItem("pfc_admin_unlocked"); } catch (e) {}
+  updateAdminUI();
+}
 window.addEventListener("beforeinstallprompt", function(e) {
   e.preventDefault();
   deferredPrompt = e;
@@ -2028,7 +2218,9 @@ function importUserData(ev) {
   };
   reader.readAsText(file);
 }
+loadAdminState();
 initPets();
+renderPendingDB();
 loadDB().catch(function(e) { console.error("DB non caricato:", e); });
 </script>
 <script>
