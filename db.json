@@ -225,25 +225,6 @@
     ],
     "verdict": "Buono. Prodotto completo di qualità: pollo specifico, taurina adeguata, antiossidanti naturali. Unico neo: granturco al terzo posto. Ottimo rapporto qualità-prezzo."
   },
-  "8005852121066": {
-    "name": "Schesir Cat Monoprotein Adult con Pollo",
-    "brand": "Schesir",
-    "animal": "gatto",
-    "score": 85,
-    "tipo": "complementare",
-    "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
-    "ingredients": "Pollo 44% (di cui fresco 10%), riso, piselli disidratati, grasso di pollame purificato, orzo, ceci disidratati, lenticchie disidratate, proteine di pollo idrolizzate, polpa di barbabietola (2%), lievito di birra (1%), semi di lino, mais raffinato, olio di salmone (0,5%), FOS 0,5%, Yucca schidigera.",
-    "nutrition": { "Proteine": "35%", "Grassi": "17%", "Fibra": "2%", "Ceneri": "7%", "Calcio": "1.2%", "Fosforo": "1%", "Omega 6": "3.5%", "Omega 3": "0.8%" },
-    "additivi": "Vitamine e minerali per nome. Taurina presente. Antiossidanti naturali (tocoferoli).",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Pollo 44% (fresco 10%), monoproteico", "badge": "ok" },
-      { "label": "Trasparenza ingredienti", "value": "Tutti specificati con percentuali", "badge": "ok" },
-      { "label": "Additivi a rischio", "value": "Nessuno, solo antiossidanti naturali", "badge": "ok" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 17% · Omega 3/6", "badge": "ok" }
-    ],
-    "verdict": "Eccellente. Crocchette monoproteiche di alta qualità: pollo come unica fonte animale (44%), ingredienti chiari, ricco di Omega 3 e 6. Ideale per gatti con sensibilità alimentari."
-  },
   "8001234567894": {
     "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
     "brand": "Purina",
@@ -399,6 +380,7 @@
   "3182550784481": { "aliasDi": "3182550784467" },
   "3182550784498": { "aliasDi": "3182550784467" },
   "3182550784436": { "aliasDi": "3182550784467" },
+  
   "3182550737555": {
     "name": "Royal Canin Sterilised 37 Gatto",
     "brand": "Royal Canin",
@@ -430,5 +412,87 @@
   },
 
   "3182550737593": { "aliasDi": "3182550737555" },
-  "3182550737616": { "aliasDi": "3182550737555" }
+  "3182550737616": { "aliasDi": "3182550737555" },
+
+  "8005852121066": {
+    "name": "Schesir Animal Monoprotein Adult Pollo",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "score": 85,
+    "tipo": "completo",
+    "image": "images/8005852121066.jpg",
+    "suggerimenti": [
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" },
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" }
+    ],
+    "ingredients": "Pollo 44% (di cui pollo fresco 10%), riso, piselli essiccati, grasso avicolo purificato, orzo, ceci essiccati, lenticchie essiccate, proteine di pollo idrolizzate, polpa di barbabietola essiccata 2%, lievito di birra 1%, semi di lino, olio di mais raffinato, olio di salmone 0,5%, fruttoligosaccaridi (FOS) 0,5%, yucca schidigera 0,05%.",
+    "nutrition": {
+      "Proteine": "35%",
+      "Grassi": "17%",
+      "Fibra": "2%",
+      "Ceneri": "7%",
+      "Calcio": "1.2%",
+      "Fosforo": "1%",
+      "Magnesio": "0.08%",
+      "Sodio": "0.4%",
+      "Potassio": "0.6%",
+      "Omega 6": "3.5%",
+      "Omega 3": "0.8%",
+      "Taurina": "2000 mg/kg"
+    },
+    "additivi": "Vitamina A 31.000 UI/kg, Vitamina D3 1.600 UI/kg, Vitamina E 300 mg/kg, Vitamina B1 7,5 mg/kg, Vitamina B2 4,5 mg/kg, Vitamina B6 4 mg/kg, Vitamina B12 0,03 mg/kg, Acido nicotinico 42,5 mg/kg, Acido folico 1 mg/kg, Calcio D-pantotenato 8 mg/kg, Biotina 0,1 mg/kg, Vitamina C 200 mg/kg, Taurina 2000 mg/kg, DL-Metionina 1000 mg/kg, Ferro 107 mg/kg, Rame 10 mg/kg, Manganese 10 mg/kg, Zinco 102 mg/kg, Iodio 1,8 mg/kg, Selenio 0,3 mg/kg. Antiossidanti naturali: estratti di tocoferoli da oli vegetali 125 mg/kg, estratto di rosmarino 5 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 44% (fresco 10%), monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Tutti specificati con percentuali, additivi per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli e rosmarino naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 17% · Taurina 2000 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Crocchette monoproteiche di alta qualità (Made in Italy): pollo come unica fonte animale (44%, di cui fresco 10%), 35% di proteine, Taurina 2000 mg/kg e DL-Metionina, Omega-3 da olio di salmone, FOS e polpa di barbabietola per la digestione. Senza coloranti né conservanti artificiali aggiunti.
+🏆Queste crocchette sono risultate le migliori del test di Altroconsumo del 2026"
+  },
+  "8005852140067": { "aliasDi": "8005852121066" },
+  
+  "064992184209": {
+    "name": "Orijen Regional Red Gatto",
+    "brand": "Orijen",
+    "animal": "gatto",
+    "score": 95,
+    "tipo": "completo",
+    "image": "images/064992184209.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo" }
+    ],
+    "ingredients": "Carne fresca di manzo angus (8%), carne fresca di cinghiale (4%), carne fresca di bisonte delle pianure (4%), carne fresca o cruda di agnello romney (4%), carne fresca di maiale yorkshire (4%), fegato di manzo fresco (4%), fegato fresco di cinghiale (4%), trippa di manzo fresca (4%), sardina intera fresca (4%), uova intere fresche (4%), agnello (disidratato, 4%), manzo (disidratato, 4%), aringa intera (disidratata, 3,5%), sardina intera (disidratata, 3,5%), montone (disidratato, 3,5%), grasso di manzo (3,5%), rene di manzo fresco (3,5%), cuore di manzo fresco (3,5%), maiale (disidratato, 3,5%), lenticchie rosse intere, lenticchie verdi intere, piselli interi, fibra di lenticchia, ceci interi, piselli gialli interi, fagioli pinto interi, fegato di maiale fresco (1,5%), fegato di agnello fresco (1,5%), merluzzo nordico (disidratato, 1,5%), olio di aringa (1%), trippa di agnello (1%), cartilagine di manzo (disidratata, 1%), erba medica essiccata al sole, fegato di manzo liofilizzato, trippa di manzo liofilizzata, fegato di agnello liofilizzato, trippa di agnello liofilizzata, zucca intera fresca, zucca popone intera fresca, zucchina intera fresca, pastinaca intera fresca, carote fresche, mele Red Delicious intere fresche, pere Bartlett intere fresche, cavolo riccio fresco, spinaci freschi, foglie di barbabietola fresche, cime di rapa fresche, alga bruna kelp, mirtilli rossi interi, mirtilli interi, bacche Saskatoon intere, radice di cicoria, radice di curcuma, cardo mariano, radice di bardana, lavanda, radice di altea, bacche di rosa.",
+    "nutrition": {
+      "Proteine": "40%",
+      "Grassi": "20%",
+      "Fibra": "3%",
+      "Ceneri": "9.5%",
+      "Umidità": "10%",
+      "Calcio": "2.1%",
+      "Fosforo": "1.6%",
+      "Magnesio": "0.1%",
+      "Taurina": "2000 mg/kg",
+      "Omega 6": "2.5%",
+      "Omega 3": "1.1%",
+      "DHA": "0.25%",
+      "EPA": "0.2%"
+    },
+    "additivi": "Chelato di zinco 100 mg/kg, chelato rameico 11 mg/kg, cloruro di colina 1200 mg/kg, Enterococcus faecium NCIMB10415 600×10^6 CFU/kg. Senza conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carne fresca e disidratata di manzo, cinghiale, bisonte, agnello, maiale, pesce e uova", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Tutti gli ingredienti con percentuali dettagliate", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno; solo minerali chelati, colina e probiotici", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 40% · Grassi 20% · Taurina 2000 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Formula ad altissima qualità: carne fresca e disidratata di manzo, cinghiale, bisonte, agnello, maiale, pesce e uova, senza cereali né glutine, ricca di proteine (40%) e taurina (2000 mg/kg), con Omega-3 da olio di aringa e pesce. Adatta a gatti adulti, soprattutto attivi; attenzione al contenuto lipidico (20%) se il gatto è sedentario."
+  },
+
+  "064992282349": { "aliasDi": "064992184209" },
+  "064992282189": { "aliasDi": "064992184209" },
+  "064992282547": { "aliasDi": "064992184209" },
+  "064992184605": { "aliasDi": "064992184209" },
+  "064992184124": { "aliasDi": "064992184209" }
+
 }
