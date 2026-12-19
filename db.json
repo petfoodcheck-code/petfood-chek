@@ -45,7 +45,6 @@
     "tipo": "complementare",
     "kcal100g": 416,
     "image": "images/0064992182205.jpg",
-    "image": "images/8012345678901.jpeg",
     "ingredients": "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
     "nutrition": { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
     "additivi": "Vitamine e minerali elencati per nome. Taurina presente.",
@@ -256,7 +255,6 @@
     "image": "images/7613034453846.jpg",
     "tipo": "completo",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -447,8 +445,7 @@
       { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli e rosmarino naturali)", "badge": "ok" },
       { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 17% · Taurina 2000 mg/kg", "badge": "ok" }
     ],
-    "verdict": "Eccellente. Crocchette monoproteiche di alta qualità (Made in Italy): pollo come unica fonte animale (44%, di cui fresco 10%), 35% di proteine, Taurina 2000 mg/kg e DL-Metionina, Omega-3 da olio di salmone, FOS e polpa di barbabietola per la digestione. Senza coloranti né conservanti artificiali aggiunti.
-🏆Queste crocchette sono risultate le migliori del test di Altroconsumo del 2026"
+        "verdict": "Eccellente. Crocchette monoproteiche di alta qualità (Made in Italy): pollo come unica fonte animale (44%, di cui fresco 10%), 35% di proteine, Taurina 2000 mg/kg e DL-Metionina, Omega-3 da olio di salmone, FOS e polpa di barbabietola per la digestione. Senza coloranti né conservanti artificiali aggiunti. 🏆 Queste crocchette sono risultate le migliori del test di Altroconsumo del 2026"
   },
   "8005852140067": { "aliasDi": "8005852121066" },
   
