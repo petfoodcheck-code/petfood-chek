@@ -1324,17 +1324,26 @@ function buildSuggerimenti(p) {
 
 function analyzeRisky(ingredients, additivesText, additivesTags) {
   var text = ((ingredients || "") + " " + (additivesText || "") + " " + (additivesTags || "")).toLowerCase();
+
+  // Rimuove le frasi negative tipo "senza coloranti", "senza coloranti e conservanti artificiali",
+  // "senza l'aggiunta di coloranti", "no aromatizzanti", "non contiene zuccheri", "privo di BHA"
+  var clean = text
+    .replace(/\bsenza\s+(?:l['’]?\s*)?(?:aggiunta\s+di\s+)?(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b|etossichina|propilenglicole)(?:\s*(?:e|o|,)\s*(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b|etossichina|propilenglicole))*\s*(?:artificial\w*\s*)?(?:aggiunt\w*)?/g, " ")
+    .replace(/\bnon\s+contiene\s+(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b)/g, " ")
+    .replace(/\bno\s+(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b)/g, " ")
+    .replace(/\bprivo\s+di\s+(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b)/g, " ")
+    .replace(/\bpriva\s+di\s+(?:colorant\w*|conservant\w*|aromatizzant\w*|zuccher\w*|\bbha\b|\bbht\b)/g, " ");
+
   var found = [];
-  if (/\bbha\b|e320/.test(text)) found.push("BHA (E320)");
-  if (/\bbht\b|e321/.test(text)) found.push("BHT (E321)");
-  if (/etossichina|e324/.test(text)) found.push("Etossichina (E324)");
-  if (/propilenglicole|e1520/.test(text)) found.push("Propilenglicole (E1520)");
-  if (/colorant/.test(text)) found.push("Coloranti");
-  if (/zuccher/.test(text)) found.push("Zuccheri");
-  if (/aromatizzant/.test(text)) found.push("Aromatizzanti");
+  if (/\bbha\b|e320/.test(clean)) found.push("BHA (E320)");
+  if (/\bbht\b|e321/.test(clean)) found.push("BHT (E321)");
+  if (/etossichina|e324/.test(clean)) found.push("Etossichina (E324)");
+  if (/propilenglicole|e1520/.test(clean)) found.push("Propilenglicole (E1520)");
+  if (/colorant/.test(clean)) found.push("Coloranti");
+  if (/zuccher/.test(clean)) found.push("Zuccheri");
+  if (/aromatizzant/.test(clean)) found.push("Aromatizzanti");
   return found;
 }
-
 function renderProduct(p, sourceLabel, code, recordFlag) {
   var card = document.getElementById("result");
   var animal = selectedAnimal;
