@@ -1010,11 +1010,95 @@ function isValidEAN(code) {
   return (10 - (sum % 10)) % 10 === check;
 }
 
+var bdStream = null;
+var bdTimer = null;
+var bdDetector = null;
+
 function startScanner() {
   if (scanning) return;
   var readerEl = document.getElementById("reader");
   if (!readerEl) return;
 
+  // 1) Prova il BarcodeDetector nativo (Chrome Android = ML di Google)
+  if ("BarcodeDetector" in window && navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+    var formats = [];
+    try {
+      var supported = ["ean_13", "ean_8", "upc_a", "upc_e", "code_128", "code_39"];
+      if (BarcodeDetector.getSupportedFormats) {
+        BarcodeDetector.getSupportedFormats().then(function(list) {
+          formats = supported.filter(function(f) { return list.indexOf(f) !== -1; });
+          startNativeScanner(readerEl, formats);
+        }).catch(function() { startNativeScanner(readerEl, []); });
+        return;
+      }
+    } catch (e) {}
+    startNativeScanner(readerEl, formats);
+    return;
+  }
+
+  // 2) Fallback: html5-qrcode (iOS, Firefox, browser vecchi)
+  startHtml5Scanner(readerEl);
+}
+
+function startNativeScanner(readerEl, formats) {
+  readerEl.innerHTML = '<video id="bdVideo" playsinline muted style="width:100%;height:100%;object-fit:cover;display:block"></video>';
+  var video = document.getElementById("bdVideo");
+
+  navigator.mediaDevices.getUserMedia({
+    video: {
+      facingMode: { ideal: "environment" },
+      width: { ideal: 1920 },
+      height: { ideal: 1080 }
+    },
+    audio: false
+  }).then(function(stream) {
+    bdStream = stream;
+    video.srcObject = stream;
+    video.setAttribute("playsinline", "true");
+    video.play();
+    scanning = true;
+
+    try {
+      bdDetector = new BarcodeDetector(formats.length ? { formats: formats } : undefined);
+    } catch (e) {
+      bdDetector = new BarcodeDetector();
+    }
+
+    var lastCode = null;
+    var lastTime = 0;
+
+    bdTimer = setInterval(function() {
+      if (!scanning || !bdDetector || !video) return;
+      if (video.readyState < 2) return;
+      bdDetector.detect(video).then(function(codes) {
+        if (!codes || !codes.length) return;
+        for (var i = 0; i < codes.length; i++) {
+          var raw = codes[i].rawValue || "";
+          var digits = String(raw).replace(/\D/g, "");
+          if (!isValidEAN(digits)) continue;
+
+          // Doppia lettura di conferma: stesso codice a distanza di ~300ms
+          var now = Date.now();
+          if (lastCode === digits && now - lastTime < 600) {
+            // confermato
+            stopScanner();
+            closeScannerModal();
+            document.getElementById("barcodeInput").value = digits;
+            lookupBarcode(digits);
+            return;
+          }
+          lastCode = digits;
+          lastTime = now;
+        }
+      }).catch(function() {});
+    }, 250);
+  }).catch(function(err) {
+    scanning = false;
+    alert("Impossibile avviare la fotocamera: " + err);
+  });
+}
+
+function startHtml5Scanner(readerEl) {
   var qrOptions = {
     verbose: false,
     experimentalFeatures: { useBarCodeDetectorIfSupported: true }
@@ -1056,25 +1140,31 @@ function startScanner() {
 }
 
 function stopScanner() {
+  // Ferma BarcodeDetector nativo
+  if (bdTimer) { clearInterval(bdTimer); bdTimer = null; }
+  if (bdStream) {
+    try {
+      bdStream.getTracks().forEach(function(t) { t.stop(); });
+    } catch (e) {}
+    bdStream = null;
+  }
+  bdDetector = null;
+  var bdVideo = document.getElementById("bdVideo");
+  if (bdVideo) {
+    try { bdVideo.srcObject = null; } catch (e) {}
+    bdVideo.remove();
+  }
+  var readerEl = document.getElementById("reader");
+  if (readerEl) readerEl.innerHTML = "";
+
+  // Ferma html5-qrcode (fallback)
   if (html5Qr) {
     var qr = html5Qr;
     html5Qr = null;
     scanning = false;
-    qr.stop().then(function() {
-      qr.clear();
-    }).catch(function() {});
+    qr.stop().then(function() { qr.clear(); }).catch(function() {});
   } else {
     scanning = false;
-  }
-}
-
-function toggleSection(id) {
-  var el = document.getElementById("expand-" + id);
-  var btn = document.getElementById("btn-" + id);
-  if (el) {
-    el.classList.toggle("open");
-    var isOpen = el.classList.contains("open");
-    if (btn) btn.innerHTML = btn.innerHTML.replace(isOpen ? "▾" : "▸", isOpen ? "▸" : "▾");
   }
 }
 
