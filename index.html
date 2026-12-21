@@ -892,6 +892,8 @@ function getPairCandidates(pet) {
     items.push({ code: c, name: p.name || c, kcal: Number(p.kcal100g), wet: isWetProduct(p) });
   });
   if (currentProduct && currentProduct.kcal100g && currentProduct.animal === pet.species && currentCode && !DB[currentCode] && getCategory(currentProduct) !== "snack") {
+    items.push({ code: "__current__", name: currentProduct.name || "Prodotto corrente", kcal: Number(currentProduct.kcal100g), wet: isWetProduct(currentProduct) });
+  }
   return items;
 }
 
@@ -1563,13 +1565,12 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     '<div class="product-name">' + esc(p.name || "Prodotto senza nome") + '</div>' +
     '<div class="product-brand">' + esc(p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
     (sourceLabel ? '<div class="source-tag">Fonte: ' + esc(sourceLabel) + '</div>' : "") +
-        tipoBadge +
+    tipoBadge +
     categoriaBadge +
     '<div class="verdict" style="border-color:' + color + '">' + esc(p.verdict) + '</div>' +
     criteriaHtml +
     portionHtml +
     hydrationHtml +
-    snackHtml +
     (prodCode ? '<div class="card-actions">' +
       '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
@@ -1861,7 +1862,7 @@ async function renderCatalog() {
       var p = DB[code];
       var cls = scoreCls(p.score);
       return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
-      '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + categoryEmoji(p) + ' ' + esc(p.brand) + '</span></div>' +
+        '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + categoryEmoji(p) + ' ' + esc(p.brand) + '</span></div>' +
         '<span class="cat-score ' + cls + '">' + esc(scoreText(p.score)) + '</span>' +
       '</div>';
     }).join("");
