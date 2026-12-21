@@ -347,6 +347,162 @@
     ],
     "verdict": "Buono/ottimo. Formula specifica per gattini in crescita: pollo disidratato al 30%, uova e salmone, 35% di proteine, 15% di grassi, rapporto Calcio/Fosforo 1,4 e taurina 1200 mg/kg. Senza coloranti né conservanti artificiali aggiunti. Unico neo: granturco al terzo posto."
   },
+  "8009470008600": {
+    "name": "LeChat Excellence Fresh con Manzo",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 58,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8009470008600.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 60% (manzo 10%), sostanze minerali. Senza aggiunta di coloranti, conservanti e zuccheri.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "7%",
+      "Fibra": "0.3%",
+      "Ceneri": "2%",
+      "Umidità": "81%",
+      "Taurina": "700 mg/kg"
+    },
+    "additivi": "Vitamina A 3.125 UI/kg, Vitamina D3 175 UI/kg, Vitamina E 15 mg/kg, Taurina 700 mg/kg. Senza coloranti, conservanti e zuccheri aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 60% (manzo 10%), categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Carni generiche (manzo 10%) + sostanze minerali", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti, conservanti, zuccheri)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 7% · Umidità 81% · Taurina 700 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido con il 60% di carni e derivati (di cui manzo 10%), senza coloranti, conservanti e zuccheri aggiunti (Made in Italy, No Cruelty Test). Proteine 9% e grassi 7% su umidità 81%: sul secco i grassi risultano alti (~37%) e la taurina (700 mg/kg) è sotto la soglia consigliata di 1000 mg/kg. Da usare con moderazione, soprattutto in gatti con tendenza al sovrappeso."
+  },
+  "8009470008631": {
+    "name": "LeChat Excellence Fresh con Salmone",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 58,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8009470008631.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 40%, pesci e sottoprodotti dei pesci 20% (salmone 10%), sostanze minerali. Senza aggiunta di coloranti, conservanti e zuccheri.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "7%",
+      "Fibra": "0.3%",
+      "Ceneri": "2%",
+      "Umidità": "81%",
+      "Taurina": "700 mg/kg"
+    },
+    "additivi": "Vitamina A 3.125 UI/kg, Vitamina D3 175 UI/kg, Vitamina E 15 mg/kg, Taurina 700 mg/kg. Senza coloranti, conservanti e zuccheri aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 40% + pesci 20% (salmone 10%), categorie generiche", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche (salmone 10%) + sostanze minerali", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti, conservanti, zuccheri)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 7% · Umidità 81% · Taurina 700 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido con 40% carni e derivati e 20% pesci (di cui salmone 10%), senza coloranti, conservanti e zuccheri aggiunti (Made in Italy, No Cruelty Test). Proteine 9% e grassi 7% su umidità 81%: sul secco i grassi risultano alti (~37%) e la taurina (700 mg/kg) è sotto la soglia consigliata di 1000 mg/kg. Da usare con moderazione, soprattutto in gatti con tendenza al sovrappeso."
+  },
+  "8009470008617": {
+    "name": "LeChat Excellence Fresh con Pollo",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 58,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8009470008617.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 60% (pollo 10%), ortaggi 4%, sostanze minerali. Senza aggiunta di coloranti, conservanti e zuccheri.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "7%",
+      "Fibra": "0.3%",
+      "Ceneri": "2%",
+      "Umidità": "81%",
+      "Taurina": "700 mg/kg"
+    },
+    "additivi": "Vitamina A 3.125 UI/kg, Vitamina D3 175 UI/kg, Vitamina E 15 mg/kg, Taurina 700 mg/kg. Senza coloranti, conservanti e zuccheri aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 60% (pollo 10%), categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Carni generiche (pollo 10%) + ortaggi 4% + sostanze minerali", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti, conservanti, zuccheri)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 7% · Umidità 81% · Taurina 700 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido con il 60% di carni e derivati (di cui pollo 10%), ortaggi 4%, senza coloranti, conservanti e zuccheri aggiunti (Made in Italy, No Cruelty Test). Proteine 9% e grassi 7% su umidità 81%: sul secco i grassi risultano alti (~37%) e la taurina (700 mg/kg) è sotto la soglia consigliata di 1000 mg/kg. Da usare con moderazione, soprattutto in gatti con tendenza al sovrappeso."
+  },
+  "8009470061773": {
+    "name": "LeChat Excellence Bocconcini con Coniglio (gatti sterilizzati)",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 55,
+    "tipo": "completo",
+    "kcal100g": 80,
+    "image": "images/8009470061773.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 45% (coniglio 5%), sottoprodotti di origine vegetale, sostanze minerali. Senza coloranti, conservanti artificiali e zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "10%",
+      "Grassi": "4.5%",
+      "Fibra": "1.2%",
+      "Ceneri": "2.3%",
+      "Umidità": "80%",
+      "Taurina": "500 mg/kg"
+    },
+    "additivi": "Vitamina A 2.500 UI/kg, Vitamina D3 140 UI/kg, Vitamina E 5 mg/kg, Taurina 500 mg/kg. Senza coloranti, conservanti artificiali e zuccheri aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 45% (coniglio solo 5%), categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + sottoprodotti vegetali; coniglio 5%", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti, conservanti, zuccheri)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10% · Grassi 4,5% · Umidità 80% · Taurina 500 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido per gatti sterilizzati (>12 mesi): carni e derivati 45% (di cui coniglio solo 5%), sottoprodotti vegetali, bassi grassi (4,5%) adatti al controllo peso e nessun colorante, conservante artificiale o zucchero aggiunto (Made in Italy). Limiti: carni generiche con percentuale specifica minima (5%) e taurina a 500 mg/kg, sotto la soglia consigliata di 1000 mg/kg. Accettabile come pasto quotidiano alternato, non premium."
+  },
+  "8009470061797": {
+    "name": "LeChat Excellence Bocconcini con Tonno (gattini fino a 12 mesi)",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 55,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8009470061797.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 40%, pesci e sottoprodotti dei pesci (tonno 5%), sostanze minerali. Senza coloranti, conservanti artificiali e zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "6%",
+      "Fibra": "0.3%",
+      "Ceneri": "2.3%",
+      "Umidità": "79%",
+      "Taurina": "500 mg/kg"
+    },
+    "additivi": "Vitamina A 2.500 UI/kg, Vitamina D3 140 UI/kg, Vitamina E 5 mg/kg, Taurina 500 mg/kg. Senza coloranti, conservanti artificiali e zuccheri aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 40% + pesci 5% (tonno 5%), categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; tonno solo 5%", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti, conservanti, zuccheri)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 6% · Umidità 79% · Taurina 500 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido per gattini fino a 12 mesi: carni e derivati 40% e pesci 5% (tonno 5%), senza coloranti, conservanti artificiali e zuccheri aggiunti (Made in Italy). Proteine 10,5% e grassi 6% su umidità 79%; taurina 500 mg/kg sotto la soglia consigliata di 1000 mg/kg, importante per la crescita. Accettabile come pasto umido, ma da abbinare a crocchette complete per gattini."
+  },
+
 "8001234567894": {
     "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
     "brand": "Purina",
