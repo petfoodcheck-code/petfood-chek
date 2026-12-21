@@ -75,49 +75,14 @@
     ],
     "verdict": "Scarso. Ingredienti non specificati, BHA e coloranti. Sconsigliato."
   },
-    "8023456789012": {
-    "name": "Salmone con Trota, Patate Dolci e Asparagi – Grain Free Adulto",
-    "brand": "Da verificare",
-    "animal": "cane",
-    "score": 84,
-    "tipo": "completo",
-    "kcal100g": 359,
-    "image": "images/INSERISCI_BARCODE.jpg",
-    "suggerimenti": [
-      { "codice": "8023456789012", "nome": "Crocchette Grain-Free Salmone (NaturalPet)" },
-      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" }
-    ],
-    "ingredients": "Salmone e trota 50% (comprendente salmone e trota cucinati al momento 36%, salmone disidratato 12% e brodo di salmone 2%), patate dolci (24%), piselli (9%), patate, polpa di barbabietola, semi di lino, aggiunta di Omega 3, minerali, Asparagi (0,3%), Fruttooligosaccaridi (FOS, 96 mg/kg), Mannanoligosaccaridi (MOS, 24 mg/kg).",
-    "nutrition": {
-      "Proteine": "26%",
-      "Grassi": "11%",
-      "Fibra": "3%",
-      "Ceneri": "7.5%",
-      "Umidità": "8%",
-      "Carboidrati (NFE)": "44.5%",
-      "Energia": "3590 kcal/kg",
-      "Omega 6": "1.8%",
-      "Omega 3": "3%",
-      "Calcio": "1.4%",
-      "Fosforo": "0.9%"
-    },
-    "additivi": "Aggiunta di Omega 3, minerali. Antiossidante naturale: estratto di rosmarino. Senza coloranti e conservanti artificiali aggiunti.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Salmone e trota 50% (36% cotto + 12% disidratato), prima fonte animale", "badge": "ok" },
-      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per salmone/trota, patate dolci, piselli, asparagi", "badge": "ok" },
-      { "label": "Additivi a rischio", "value": "Nessuno (solo estratto di rosmarino naturale)", "badge": "ok" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 26% · Grassi 11% · Omega 3 3%", "badge": "ok" }
-    ],
-    "verdict": "Buono/ottimo. Ricetta grain free con il 50% di salmone e trota (di cui 36% cucinati al momento), patate dolci come fonte di carboidrati, asparagi, FOS e MOS per la digestione, Omega 3 al 3% e nessun colorante o conservante artificiale. Proteine al 26% nella media, adatta a cani adulti di taglia media."
-  },
-  "8001234567891": {
+    "8001234567891": {
     "name": "Ultima Cat Adulto 1-10 Anni con Manzo",
     "brand": "Ultima",
     "animal": "gatto",
     "score": 60,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/8001234567891.jpg",
     "ingredients": "Frumento integrale (16%), proteina di mais, proteine disidratate di pollame, mais integrale (9%), piselli disidratati (8%), grasso animale (pollame, maiale), farina di mais, frattaglie di manzo (6%), proteine animali idrolizzate, orzo integrale (4%), sostanze minerali.",
     "nutrition": { "Proteine": "34%", "Grassi": "13%", "Fibra": "2%", "Ceneri": "6.5%", "Taurina": "1200 mg/kg" },
     "additivi": "Vitamina A, D3, E, taurina 1200 mg/kg, minerali, cloruro di ammonio, antiossidanti.",
@@ -136,7 +101,7 @@
     "score": 45,
     "tipo": "complementare",
     "kcal100g": 90,
-    "image": "images/0064992182205.jpg",
+    "image": "images/8001234567892.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -159,7 +124,7 @@
     "score": 45,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/8001234567893.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
@@ -182,7 +147,7 @@
     "score": 75,
     "tipo": "complementare",
     "kcal100g": 70,
-    "image": "images/0064992182205.jpg",
+    "image": "images/8005852850072.jpg",
     "suggerimenti": [
       { "codice": "SUGG-HICHICKEN", "nome": "HiChicken Pollo (crocchette complete)" },
       { "codice": "SUGG-BAO", "nome": "Bao Esselunga Pollo, Riso e Verdure (crocchette complete)" }
@@ -205,7 +170,7 @@
     "score": 82,
     "tipo": "complementare",
     "kcal100g": 75,
-    "image": "images/0064992182205.jpg",
+    "image": "images/8001154120806.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
