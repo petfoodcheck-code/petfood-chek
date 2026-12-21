@@ -185,7 +185,7 @@
     <div id="manualPanel" class="panel-hidden">
       <div class="manual" style="margin-top:12px">
         <label>Inserisci il codice a barre manualmente:</label>
-        <input type="text" id="barcodeInput" placeholder="Es. 8001234567890">
+        <input type="text" id="barcodeInput" placeholder="Es. 8001234567890" onkeydown="if(event.key==='Enter'){event.preventDefault();lookupBarcode();}">
         <button onclick="lookupBarcode()">🔍 Cerca</button>
       </div>
     </div>
@@ -998,6 +998,19 @@ function openManualPanel() {
   if (inp) inp.focus();
 }
 
+function editScannedCode(code) {
+  openManualPanel();
+  var inp = document.getElementById("barcodeInput");
+  if (inp) {
+    inp.value = code || "";
+    inp.focus();
+    inp.select();
+    try {
+      inp.scrollIntoView({ behavior: "smooth", block: "center" });
+    } catch (e) {}
+  }
+}
+
 function isValidEAN(code) {
   if (!/^\d+$/.test(code)) return false;
   if (![8, 12, 13].includes(code.length)) return false;
@@ -1778,8 +1791,10 @@ async function lookupBarcode(code) {
 
       var listaCodici = Object.keys(DB).map(function(c) { return "• " + c; }).join("<br>");
       var bcJs = String(barcode).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
-      card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Controlla il Codice: <b>' + esc(barcode) + '</b><br><br>' +
+
+            card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Controlla il Codice: <b>' + esc(barcode) + '</b><br><br>' +
         '<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">' +
+          '<button onclick="editScannedCode(\'' + bcJs + '\')">✏️ Correggi il codice</button>' +
           '<button onclick="openScannerPanel()">📷 Riscansiona il codice</button>' +
           '<button class="secondary" onclick="openAddProductModal(\'' + bcJs + '\')">➕ Aggiungi prodotto / Aiutaci a migliorare</button>' +
         '</div>' +
