@@ -1831,7 +1831,8 @@ async function lookupBarcode(code) {
       var listaCodici = Object.keys(DB).map(function(c) { return "• " + c; }).join("<br>");
       var bcJs = String(barcode).replace(/\\/g, "\\\\").replace(/'/g, "\\'");
 
-            card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Controlla il Codice: <b>' + esc(barcode) + '</b><br><br>' +
+                  card.innerHTML = '<div class="empty">❌ Prodotto non trovato su Open Pet Food Facts.<br>Controlla il Codice: <b>' + esc(barcode) + '</b><br><br>' +
+        '<p style="font-size:11px;color:#8d4e2a;line-height:1.4;margin:0 0 4px">ℹ️ I multipack hanno spesso un codice a barre a sé: scansiona o inserisci il codice della <b>monoporzione</b>.</p>' +
         '<div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">' +
           '<button onclick="editScannedCode(\'' + bcJs + '\')">✏️ Correggi il codice</button>' +
           '<button onclick="openScannerPanel()">📷 Riscansiona il codice</button>' +
