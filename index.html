@@ -1024,19 +1024,32 @@ function startScanner() {
     qrOptions.formatsToSupport = [F.EAN_13, F.EAN_8, F.UPC_A, F.UPC_E];
   }
 
+  // 1. Forziamo alta risoluzione (Full HD / HD) e autofocus continuo
+  var cameraConfig = {
+    facingMode: "environment"
+  };
+
+  var scanConfig = {
+    fps: 20, // Aumentato da 15 a 20 per catturare più frame nitidi
+    qrbox: function(viewfinderWidth, viewfinderHeight) {
+      // Garantisce dimensioni minime valide anche se il modale si sta ancora aprendo
+      var width = Math.max(250, Math.floor(viewfinderWidth * 0.85));
+      var height = Math.max(100, Math.floor(viewfinderHeight * 0.35));
+      return { width: width, height: height };
+    },
+    aspectRatio: 1.777,
+    videoConstraints: {
+      facingMode: "environment",
+      width: { min: 1280, ideal: 1920 },
+      height: { min: 720, ideal: 1080 },
+      advanced: [{ focusMode: "continuous" }]
+    }
+  };
+
   html5Qr = new Html5Qrcode("reader", qrOptions);
   html5Qr.start(
-    { facingMode: "environment" },
-    {
-      fps: 15,
-      qrbox: function(viewfinderWidth, viewfinderHeight) {
-        return {
-          width: Math.floor(viewfinderWidth * 0.9),
-          height: Math.floor(viewfinderHeight * 0.4)
-        };
-      },
-      aspectRatio: 1.777
-    },
+    cameraConfig,
+    scanConfig,
     function(decodedText) {
       var digits = String(decodedText).replace(/\D/g, "");
       if (!isValidEAN(digits)) return;
@@ -1048,24 +1061,27 @@ function startScanner() {
     function() {}
   ).then(function() {
     scanning = true;
+
+    // 2. Applichiamo un leggero zoom (es. 1.5x o 2x) se supportato dal dispositivo:
+    // aiuta tantissimo a leggere codici piccoli senza dover avvicinare troppo il telefono
+    try {
+      var capabilities = html5Qr.getRunningTrackCapabilities();
+      if (capabilities && capabilities.zoom) {
+        var targetZoom = Math.min(2.0, capabilities.zoom.max);
+        if (targetZoom > capabilities.zoom.min) {
+          html5Qr.applyVideoConstraints({
+            advanced: [{ zoom: targetZoom }]
+          });
+        }
+      }
+    } catch (e) {
+      // Ignora se il browser/dispositivo non supporta lo zoom via software
+    }
   }).catch(function(err) {
     html5Qr = null;
     scanning = false;
     alert("Impossibile avviare la fotocamera: " + err);
   });
-}
-
-function stopScanner() {
-  if (html5Qr) {
-    var qr = html5Qr;
-    html5Qr = null;
-    scanning = false;
-    qr.stop().then(function() {
-      qr.clear();
-    }).catch(function() {});
-  } else {
-    scanning = false;
-  }
 }
 
 function toggleSection(id) {
