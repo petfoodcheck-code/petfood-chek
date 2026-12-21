@@ -6,7 +6,7 @@
     "score": 88,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/Logo.jpg",
     "ingredients": "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
     "nutrition": { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
     "additivi": "Vitamine A, D3, E; minerali elencati per nome.",
@@ -25,7 +25,7 @@
     "score": 35,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/Logo.jpg",
     "ingredients": "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
     "nutrition": { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
     "additivi": "BHA, BHT, coloranti artificiali.",
@@ -44,7 +44,7 @@
     "score": 72,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/Logo.jpg",
     "ingredients": "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
     "nutrition": { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
     "additivi": "Vitamine e minerali elencati per nome. Taurina presente.",
@@ -63,7 +63,7 @@
     "score": 28,
     "tipo": "complementare",
     "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
+    "image": "images/Logo.jpg",
     "ingredients": "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
     "nutrition": { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
     "additivi": "BHA, coloranti.",
@@ -254,7 +254,99 @@
     "verdict": "Buono: prodotto completo di qualità, pollo disidratato come prima fonte (27%), 33% di proteine, taurina adeguata (1200 mg/kg), antiossidanti naturali e 4066 kcal/kg. Unico neo: granturco al terzo posto.🏆 Miglior crocchetta per qualità-prezzo nel test Altroconsumo 2026."
   },
   "8001234500066": { "aliasDi": "8009470060158" },
-  
+  "8009470060165": {
+    "name": "LeChat Excellence Hairball Pollo con riso, uova e mela",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "score": 77,
+    "tipo": "completo",
+    "kcal100g": 401,
+    "image": "images/8009470060165.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" }
+    ],
+    "ingredients": "Pollo disidratato (26%), riso (15%), granturco, grasso animale (olio di pollo purificato al 99,5%), proteine animali idrolizzate (fegato), lieviti di birra inattivati, uova intere essiccate (1,2%), polpa di mele essiccata (1%), fibra di piselli (1%), pesce disidratato (salmone), olio di salmone (purificato al 99,5%), prodotti del lievito (mannano-oligosaccaridi MOS 1%), fruttoligosaccaridi (FOS 0,75%), yucca schidigera.",
+    "nutrition": {
+      "Proteine": "30%",
+      "Grassi": "14%",
+      "Fibra": "2.5%",
+      "Ceneri": "7.5%",
+      "Calcio": "1.2%",
+      "Fosforo": "1.1%",
+      "Taurina": "1200 mg/kg",
+      "Energia": "4010 kcal/kg"
+    },
+    "additivi": "Vitamina A 26.000 UI/kg, Vitamina D3 1.820 UI/kg, Vitamina E 420 mg/kg, Selenio 0,07 mg/kg, Manganese 8,5 mg/kg, Zinco 98 mg/kg, Rame 2,6 mg/kg, Ferro 28,8 mg/kg, Iodio 0,9 mg/kg, DL-Metionina 1000 mg/kg, Taurina 1200 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo disidratato 26%, salmone, uova", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Additivi per nome, percentuali chiare; granturco al 3° posto", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 30% · Grassi 14% · Fibra 2,5% · Taurina 1200 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula specifica per l'espulsione dei boli di pelo (polpa di mele e fibra di piselli), con pollo disidratato al 26%, uova, salmone, 30% di proteine, taurina adeguata (1200 mg/kg) e antiossidanti naturali. Senza coloranti né conservanti artificiali aggiunti. Unico neo: granturco al terzo posto e proteine leggermente più basse rispetto alla Excellence Adult (33%)."
+  },
+  "8009470060141": {
+    "name": "LeChat Excellence Indoor Pollo con riso, uova e mela",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "score": 77,
+    "tipo": "completo",
+    "kcal100g": 406.6,
+    "image": "images/8009470060141.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" }
+    ],
+    "ingredients": "Pollo disidratato (27%), riso (15%), granturco, grasso animale (olio di pollo purificato al 99,5%), pesce disidratato (salmone), proteine animali idrolizzate (fegato), lieviti di birra inattivati, uova intere essiccate (1,2%), polpa di mele essiccata (1%), prodotti del lievito (mannano-oligosaccaridi MOS 1%), fruttoligosaccaridi (FOS 0,75%), yucca schidigera.",
+    "nutrition": {
+      "Proteine": "31%",
+      "Grassi": "14%",
+      "Fibra": "1.6%",
+      "Ceneri": "7%",
+      "Calcio": "1.3%",
+      "Fosforo": "1%",
+      "Taurina": "1200 mg/kg",
+      "Energia": "4066 kcal/kg"
+    },
+    "additivi": "Vitamina A 26.000 UI/kg, Vitamina D3 1.820 UI/kg, Vitamina E 420 mg/kg, Selenio 0,07 mg/kg, Manganese 8,5 mg/kg, Zinco 98 mg/kg, Rame 2,6 mg/kg, Ferro 28,8 mg/kg, Iodio 0,9 mg/kg, DL-Metionina 1000 mg/kg, Taurina 1200 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo disidratato 27%, salmone, uova", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Additivi per nome, percentuali chiare; granturco al 3° posto", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 31% · Grassi 14% · Taurina 1200 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula specifica per gatti adulti che vivono in appartamento: pollo disidratato al 27%, uova, salmone, 31% di proteine, taurina adeguata (1200 mg/kg), fibra di mela e antiossidanti naturali. Senza coloranti né conservanti artificiali aggiunti. Unico neo: granturco al terzo posto."
+  },
+  "8009470059879": {
+    "name": "LeChat Excellence Kitten Pollo con riso, uova e mela",
+    "brand": "LeChat (Monge)",
+    "animal": "gatto",
+    "score": 81,
+    "tipo": "completo",
+    "kcal100g": 410.7,
+    "image": "images/8009470059879.jpg",
+    "ingredients": "Pollo disidratato (30%), riso (15%), granturco, grasso animale (olio di pollo purificato al 99,5%), pesce disidratato (salmone), lieviti di birra inattivati, uova intere essiccate (1,2%), polpa di mele essiccata (1%), proteine animali idrolizzate (fegato), prodotti del lievito (mannano-oligosaccaridi MOS 1%), fruttoligosaccaridi (FOS 0,75%), yucca schidigera.",
+    "nutrition": {
+      "Proteine": "35%",
+      "Grassi": "15%",
+      "Fibra": "1.7%",
+      "Ceneri": "7%",
+      "Calcio": "1.4%",
+      "Fosforo": "1%",
+      "Rapporto Ca/P": "1.4",
+      "Taurina": "1200 mg/kg",
+      "Energia": "4107 kcal/kg"
+    },
+    "additivi": "Vitamina A 28.000 UI/kg, Vitamina D3 1.950 UI/kg, Vitamina E 420 mg/kg, Selenio 0,07 mg/kg, Manganese 8,5 mg/kg, Zinco 98 mg/kg, Rame 2,6 mg/kg, Ferro 28,8 mg/kg, Iodio 0,9 mg/kg, DL-Metionina 1000 mg/kg, Taurina 1200 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo disidratato 30%, salmone, uova", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Additivi per nome, percentuali chiare; granturco al 3° posto", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 15% · Ca/P 1,4 · Taurina 1200 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Formula specifica per gattini in crescita: pollo disidratato al 30%, uova e salmone, 35% di proteine, 15% di grassi, rapporto Calcio/Fosforo 1,4 e taurina 1200 mg/kg. Senza coloranti né conservanti artificiali aggiunti. Unico neo: granturco al terzo posto."
+  },
 "8001234567894": {
     "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
     "brand": "Purina",
@@ -310,7 +402,7 @@
     ],
     "verdict": "Nella media. Alimento completo per gatti adulti, ma usa carni generiche in bassa percentuale (15-18%, di cui carne specifica 4-5%), estratti di proteine vegetali, zuccheri e aromatizzanti. Taurina 450 mg/kg sotto la soglia consigliata di 1000 mg/kg. Accettabile come varietà, non premium."
    },
-  "INSERISCI_BARCODE": {
+  "8009470059855": {
     "name": "Special Dog Excellence All Breeds Adult Monoprotein Manzo",
     "brand": "Special Dog (Monge)",
     "animal": "cane",
@@ -410,11 +502,9 @@
     ],
     "verdict": "Nella media. Formula specifica per gatti maturi attivi: buon apporto energetico (4235 kcal/kg), grassi 20%, fosforo moderato (0,8%) per la salute renale e EPA/DHA per la vitalità. Però la base è cerealicola (farina di mais 1°, mais, orzo, glutini) con proteine di pollame disidratate e solo 28% di proteine. Accettabile come prodotto veterinario, non premium."
   },
-
   "3182550784481": { "aliasDi": "3182550784467" },
   "3182550784498": { "aliasDi": "3182550784467" },
   "3182550784436": { "aliasDi": "3182550784467" },
-  
   "3182550737555": {
     "name": "Royal Canin Sterilised 37 Gatto",
     "brand": "Royal Canin",
@@ -445,10 +535,8 @@
     ],
     "verdict": "Nella media/alta. Formula specifica per gatti sterilizzati con tendenza al sovrappeso: alto contenuto proteico (37%), bassi grassi (12%), L-carnitina e controllo del pH urinario. Buona per mantenere la massa magra; la base però include mais, frumento e proteine vegetali isolate. Da usare con dose calibrata sul peso."
   },
-
   "3182550737593": { "aliasDi": "3182550737555" },
   "3182550737616": { "aliasDi": "3182550737555" },
-
   "8005852121066": {
     "name": "Schesir Animal Monoprotein Adult Pollo",
     "brand": "Schesir",
@@ -456,6 +544,7 @@
     "categoria": "crocchette",
     "score": 85,
     "tipo": "completo",
+    "kcal100g": 390,
     "image": "images/8005852121066.jpg",
     "suggerimenti": [
       { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" },
@@ -486,7 +575,6 @@
         "verdict": "Eccellente. Crocchette monoproteiche di alta qualità (Made in Italy): pollo come unica fonte animale (44%, di cui fresco 10%), 35% di proteine, Taurina 2000 mg/kg e DL-Metionina, Omega-3 da olio di salmone, FOS e polpa di barbabietola per la digestione. Senza coloranti né conservanti artificiali aggiunti. 🏆 Queste crocchette sono risultate le migliori del test di Altroconsumo del 2026"
   },
   "8005852140067": { "aliasDi": "8005852121066" },
-  
   "064992184209": {
     "name": "Orijen Regional Red Gatto",
     "brand": "Orijen",
@@ -494,6 +582,7 @@
     "categoria": "crocchette",
     "score": 95,
     "tipo": "completo",
+    "kcal100g": 416,
     "image": "images/064992184209.jpg",
     "suggerimenti": [
       { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
@@ -524,11 +613,33 @@
     ],
     "verdict": "Eccellente. Formula ad altissima qualità: carne fresca e disidratata di manzo, cinghiale, bisonte, agnello, maiale, pesce e uova, senza cereali né glutine, ricca di proteine (40%) e taurina (2000 mg/kg), con Omega-3 da olio di aringa e pesce. Adatta a gatti adulti, soprattutto attivi; attenzione al contenuto lipidico (20%) se il gatto è sedentario."
   },
-
   "064992282349": { "aliasDi": "064992184209" },
   "064992282189": { "aliasDi": "064992184209" },
   "064992282547": { "aliasDi": "064992184209" },
   "064992184605": { "aliasDi": "064992184209" },
-  "064992184124": { "aliasDi": "064992184209" }
-
+  "064992184124": { "aliasDi": "064992184209" },
+  "8003170076273": {
+    "name": "Conad Alimento Completo per Gatti Adulti Vitello 100 g",
+    "brand": "Conad (C.D. Foods)",
+    "animal": "gatto",
+    "score": 58,
+    "tipo": "completo",
+    "image": "images/8003170076273.jpg",
+    "ingredients": "Carni e derivati (vitello 4%), pesci e sottoprodotti dei pesci, sostanze minerali, zuccheri. Senza cereali aggiunti, senza coloranti aggiunti, senza conservanti artificiali.",
+    "nutrition": {
+      "Proteine": "11%",
+      "Grassi": "4%",
+      "Fibra": "0.4%",
+      "Ceneri": "2%",
+      "Umidità": "82%"
+    },
+    "additivi": "Vitamina D3 100 U.I./kg, Rame 0,5 mg/kg, Zinco 14 mg/kg, Manganese 1,0 mg/kg, Iodio 0,5 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (vitello 4%) + pesci", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali parziali, categorie generiche + zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Umidità 82% · Proteine 11% · Grassi 4% (secco: ~61% proteine, ~22% grassi)", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo per gatti adulti senza cereali né coloranti aggiunti, ma usa carni generiche (vitello 4%), pesci e zuccheri; umido con 82% di umidità. Accettabile come pasto occasionale, non premium."
+  }
 }
