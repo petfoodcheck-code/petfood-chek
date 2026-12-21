@@ -1555,7 +1555,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
       '</div>';
   }
 
-  var scoreFont = p.score != null ? "32px" : "24px";
+    var scoreFont = p.score != null ? "32px" : "24px";
 
   card.innerHTML =
     animalWarning +
@@ -1571,6 +1571,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     criteriaHtml +
     portionHtml +
     hydrationHtml +
+    snackHtml +
     (prodCode ? '<div class="card-actions">' +
       '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
