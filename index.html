@@ -888,11 +888,10 @@ function getPairCandidates(pet) {
     if (!p || p.aliasDi) return;
     if (p.animal !== pet.species) return;
     if (!p.kcal100g) return;
+    if (getCategory(p) === "snack") return;
     items.push({ code: c, name: p.name || c, kcal: Number(p.kcal100g), wet: isWetProduct(p) });
   });
-  if (currentProduct && currentProduct.kcal100g && currentProduct.animal === pet.species && currentCode && !DB[currentCode]) {
-    items.push({ code: "__current__", name: currentProduct.name || "Prodotto corrente", kcal: Number(currentProduct.kcal100g), wet: isWetProduct(currentProduct) });
-  }
+  if (currentProduct && currentProduct.kcal100g && currentProduct.animal === pet.species && currentCode && !DB[currentCode] && getCategory(currentProduct) !== "snack") {
   return items;
 }
 
@@ -1357,7 +1356,7 @@ function renderCompare() {
     html += '<div class="compare-col">' +
       '<div class="score-circle ' + cls + '" style="width:54px;height:54px;font-size:' + scFont + ';margin:0 auto 6px">' + esc(scoreText(p.score)) + '</div>' +
       '<div class="product-name" style="font-size:11.5px">' + esc(p.name || "Prodotto") + '</div>' +
-      '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + esc(p.brand || "") + '</div>' +
+      '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + categoryEmoji(p) + ' ' + esc(p.brand || "") + '</div>' +
       '<div style="text-align:center"><button class="mini-btn" onclick="removeCompare(\'' + esc(rec.code) + '\')">✕ Rimuovi</button></div>' +
       '<div class="compare-section"><b>Criteri</b>' + crit + '</div>' +
       '<div class="compare-section"><b>Nutrizione</b>' + nutr + '</div>' +
@@ -1447,6 +1446,28 @@ function analyzeRisky(ingredients, additivesText, additivesTags) {
   if (/aromatizzant/.test(clean)) found.push("Aromatizzanti");
   return found;
 }
+function getCategory(p) {
+  if (!p) return "crocchette";
+  var c = String(p.categoria || "").toLowerCase().trim();
+  if (c === "crocchette" || c === "umido" || c === "snack") return c;
+  var name = String(p.name || "").toLowerCase();
+  if (/snack|biscott|premio|masticab|stick|osso/.test(name)) return "snack";
+  if (p.nutrition) {
+    var u = parseFloat(String(p.nutrition["Umidità"] || p.nutrition["Umidita"] || "").replace(",", "."));
+    if (!isNaN(u) && u > 20) return "umido";
+  }
+  return "crocchette";
+}
+
+function categoryEmoji(p) {
+  var c = getCategory(p);
+  return c === "umido" ? "🥫" : c === "snack" ? "🍖" : "🥣";
+}
+
+function categoryLabel(p) {
+  var c = getCategory(p);
+  return c === "umido" ? "Umido" : c === "snack" ? "Snack / premio" : "Crocchette";
+}
 function renderProduct(p, sourceLabel, code, recordFlag) {
   var card = document.getElementById("result");
   var animal = selectedAnimal;
@@ -1457,6 +1478,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
   currentSource = sourceLabel || "";
 
   if (recordFlag && prodCode) recordHistory(prodCode, p, sourceLabel);
+  var cat = getCategory(p);
 
   var animalWarning = (p.animal && p.animal !== animal)
     ? '<div style="background:#fff3e0;padding:8px;border-radius:8px;font-size:11px;color:#e65100;margin-bottom:10px">⚠️ Questo prodotto è per <b>' + esc(p.animal) + '</b>, non per ' + animal + '.</div>'
@@ -1481,7 +1503,10 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
   var tipoBadge = p.tipo === "complementare"
     ? '<div style="text-align:center;margin-bottom:8px"><span class="badge mid">Alimento complementare</span></div>'
     : "";
-
+  var categoriaBadge = '<div style="text-align:center;margin-bottom:8px"><span class="badge ' + (cat === "snack" ? "mid" : "ok") + '">' + categoryEmoji(p) + ' ' + categoryLabel(p) + '</span></div>';
+  var snackHtml = cat === "snack"
+    ? '<div class="portion-box" style="background:#fff3e0;border-left-color:#e65100;color:#bf360c">🍖 <b>Snack / premio</b>: non è un pasto completo né un complementare da abbinare; va dato con moderazione (in genere non oltre il 10% delle calorie giornaliere).</div>'
+    : "";
   var incompleteHtml = "";
   if (p.incomplete) {
     var missingTxt = (p.missing && p.missing.length) ? p.missing.join(" e ") : "alcuni dati";
@@ -1494,7 +1519,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
 
   var portionHtml = "";
   var activePet = getActivePet();
-  if (activePet && p.kcal100g && (!p.animal || p.animal === activePet.species)) {
+    if (activePet && p.kcal100g && cat !== "snack" && (!p.animal || p.animal === activePet.species)) {
     if (p.tipo === "complementare") {
       portionHtml = '<div class="portion-box">🍽️ Alimento complementare: la razione giornaliera va calcolata insieme a un alimento completo.</div>';
     } else {
@@ -1518,7 +1543,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
   }
 
   var hydrationHtml = "";
-  if (p.animal === "gatto" && p.tipo !== "complementare" && p.kcal100g) {
+    if (p.animal === "gatto" && p.tipo !== "complementare" && p.kcal100g && cat !== "snack") {
     var wet = isWetProduct(p);
     var hText = wet
       ? "💧 Questo umido aiuta l'idratazione: puoi abbinarlo a crocchette secche riducendo le dosi in base alle kcal."
@@ -1538,11 +1563,13 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     '<div class="product-name">' + esc(p.name || "Prodotto senza nome") + '</div>' +
     '<div class="product-brand">' + esc(p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
     (sourceLabel ? '<div class="source-tag">Fonte: ' + esc(sourceLabel) + '</div>' : "") +
-    tipoBadge +
+        tipoBadge +
+    categoriaBadge +
     '<div class="verdict" style="border-color:' + color + '">' + esc(p.verdict) + '</div>' +
     criteriaHtml +
     portionHtml +
     hydrationHtml +
+    snackHtml +
     (prodCode ? '<div class="card-actions">' +
       '<button id="favBtn" onclick="toggleFavoriteCurrent()">☆ Salva nei preferiti</button>' +
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
@@ -1834,7 +1861,7 @@ async function renderCatalog() {
       var p = DB[code];
       var cls = scoreCls(p.score);
       return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
-        '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + esc(p.brand) + '</span></div>' +
+      '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + categoryEmoji(p) + ' ' + esc(p.brand) + '</span></div>' +
         '<span class="cat-score ' + cls + '">' + esc(scoreText(p.score)) + '</span>' +
       '</div>';
     }).join("");
