@@ -1470,6 +1470,16 @@ function categoryLabel(p) {
   var c = getCategory(p);
   return c === "umido" ? "Umido" : c === "snack" ? "Snack / premio" : "Crocchette";
 }
+function toggleBlock(id) {
+  var el = document.getElementById("expand-" + id);
+  var btn = document.getElementById("btn-" + id);
+  if (!el) return;
+  var open = el.classList.toggle("open");
+  if (btn) {
+    var sp = btn.querySelector("span");
+    if (sp) sp.textContent = open ? "▾" : "▸";
+  }
+}
 function renderProduct(p, sourceLabel, code, recordFlag) {
   var card = document.getElementById("result");
   var animal = selectedAnimal;
@@ -1577,10 +1587,10 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
       '<button id="cmpBtn" onclick="toggleCompareCurrent()">➕ Confronta</button>' +
     '</div>' : "") +
     (prodCode && adminUnlocked ? '<button class="secondary" onclick="saveCurrentToPendingDB()" style="margin-top:8px">💾 Salva nel mio DB</button>' : "") +
-    '<button class="expand-btn" id="btn-ingredients" onclick="toggleSection(\'ingredients\')">📋 Ingredienti completi <span>▸</span></button>' +
+        '<button class="expand-btn" id="btn-ingredients" onclick="toggleBlock(\'ingredients\')">📋 Ingredienti completi <span>▸</span></button>' +
     '<div class="expand-content" id="expand-ingredients">' + esc(p.ingredients || "Non disponibili") + '</div>' +
-    (p.nutrition && Object.keys(p.nutrition).length ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleSection(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
-    (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleSection(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + esc(p.additivi) + '</div>' : "") +
+    (p.nutrition && Object.keys(p.nutrition).length ? '<button class="expand-btn" id="btn-nutrition" onclick="toggleBlock(\'nutrition\')">📊 Valori nutrizionali <span>▸</span></button><div class="expand-content" id="expand-nutrition">' + nutriRows + '</div>' : "") +
+    (p.additivi ? '<button class="expand-btn" id="btn-additivi" onclick="toggleBlock(\'additivi\')">⚠️ Additivi <span>▸</span></button><div class="expand-content" id="expand-additivi">' + esc(p.additivi) + '</div>' : "") +
     buildSuggerimenti(p) +
     riskyHtml +
     (prodCode ? '<p style="text-align:center;margin-top:12px"><a href="#" onclick="openAddProductModal(\'' + esc(prodCode) + '\', currentProduct); return false;" style="font-size:11px;color:#8d4e2a;text-decoration:underline">✏️ Dati errati o mancanti? Segnala / completa</a></p>' : "");
