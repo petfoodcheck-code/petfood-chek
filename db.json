@@ -99,6 +99,63 @@
     "verdict": "Nella media. Buon profilo nutrizionale ma base di cereali economici e fonti generiche. Accettabile, non premium."
   },
 
+"8001234567894": {
+    "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 50,
+    "tipo": "completo",
+    "kcal100g": 416,
+    "image": "images/0064992182205.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Carni e derivati (46% di cui pollo 26%), sottoprodotti di origine vegetale, sostanze minerali, zuccheri.",
+    "nutrition": { "Proteine": "8.5%", "Grassi": "4.5%", "Fibra": "0.05%", "Ceneri": "2.5%", "Umidità": "81%", "Taurina": "670 mg/kg" },
+    "additivi": "Vitamina D3 208 UI/kg, minerali, taurina 670 mg/kg, aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni 46% (pollo 26%) – categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Completo, proteine basse (8.5%)", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
+  },
+
+  "7613034453846": {
+    "name": "Gourmet Mon Petit Intense (Tacchino, Pollo, Anatra)",
+    "brand": "Purina",
+    "animal": "gatto",
+   "categoria": "umido",
+    "score": 52,
+    "image": "images/7613034453846.jpg",
+    "tipo": "completo",
+    "kcal100g": 416,
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
+      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
+    ],
+    "ingredients": "Con tacchino: Carni e derivati (18% di cui tacchino 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con pollo: Carni e derivati (18% di cui pollo 5%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con anatra: Carni e derivati (15% di cui anatra 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti.",
+    "nutrition": {
+      "Proteine": "12.0%",
+      "Grassi": "2.6%",
+      "Fibra": "0.05%",
+      "Ceneri": "1.7%",
+      "Umidità": "81.5%",
+      "Taurina": "450 mg/kg"
+    },
+    "additivi": "Vitamina A 720 UI/kg, Vitamina D3 110 UI/kg, Ferro 8,3 mg/kg, Iodio 0,20 mg/kg, Rame 0,72 mg/kg, Manganese 1,6 mg/kg, Zinco 14 mg/kg, Taurina 450 mg/kg, Aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni generiche 15-18% (carne 4-5%) + proteine vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali carni ma categorie generiche + zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 2,6% · Taurina 450 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo per gatti adulti, ma usa carni generiche in bassa percentuale (15-18%, di cui carne specifica 4-5%), estratti di proteine vegetali, zuccheri e aromatizzanti. Taurina 450 mg/kg sotto la soglia consigliata di 1000 mg/kg. Accettabile come varietà, non premium."
+   },
+
   "8001234567892": {
     "name": "Gourmet Gold Mousse con Pollo",
     "brand": "Purina",
@@ -594,63 +651,6 @@
   "8009470011563": { "aliasDi": "8009470011570" },
   "8009470011587": { "aliasDi": "8009470011570" },
 
-  "8001234567894": {
-    "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
-    "brand": "Purina",
-    "animal": "gatto",
-    "categoria": "umido",
-    "score": 50,
-    "tipo": "completo",
-    "kcal100g": 416,
-    "image": "images/0064992182205.jpg",
-    "suggerimenti": [
-      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    "ingredients": "Carni e derivati (46% di cui pollo 26%), sottoprodotti di origine vegetale, sostanze minerali, zuccheri.",
-    "nutrition": { "Proteine": "8.5%", "Grassi": "4.5%", "Fibra": "0.05%", "Ceneri": "2.5%", "Umidità": "81%", "Taurina": "670 mg/kg" },
-    "additivi": "Vitamina D3 208 UI/kg, minerali, taurina 670 mg/kg, aromatizzanti.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Carni 46% (pollo 26%) – categoria generica", "badge": "mid" },
-      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri", "badge": "mid" },
-      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
-      { "label": "Equilibrio nutrizionale", "value": "Completo, proteine basse (8.5%)", "badge": "mid" }
-    ],
-    "verdict": "Nella media. Più pollo dei Gourmet classici (26%) e dichiarato completo, ma restano categorie generiche, zuccheri e aromatizzanti. Accettabile, non eccellente."
-  },
-
-  "7613034453846": {
-    "name": "Gourmet Mon Petit Intense (Tacchino, Pollo, Anatra)",
-    "brand": "Purina",
-    "animal": "gatto",
-   "categoria": "umido",
-    "score": 52,
-    "image": "images/7613034453846.jpg",
-    "tipo": "completo",
-    "kcal100g": 416,
-    "suggerimenti": [
-      { "codice": "8005852121066", "nome": "Schesir Cat Monoprotein Adult con Pollo (crocchette monoproteiche)" },
-      { "codice": "8001234500066", "nome": "LeChat Excellence Adult Pollo (crocchette complete)" }
-    ],
-    "ingredients": "Con tacchino: Carni e derivati (18% di cui tacchino 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con pollo: Carni e derivati (18% di cui pollo 5%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti. Con anatra: Carni e derivati (15% di cui anatra 4%), Estratti di proteine vegetali, Pesci e sottoprodotti dei pesci, Sostanze minerali, Zuccheri, Lieviti.",
-    "nutrition": {
-      "Proteine": "12.0%",
-      "Grassi": "2.6%",
-      "Fibra": "0.05%",
-      "Ceneri": "1.7%",
-      "Umidità": "81.5%",
-      "Taurina": "450 mg/kg"
-    },
-    "additivi": "Vitamina A 720 UI/kg, Vitamina D3 110 UI/kg, Ferro 8,3 mg/kg, Iodio 0,20 mg/kg, Rame 0,72 mg/kg, Manganese 1,6 mg/kg, Zinco 14 mg/kg, Taurina 450 mg/kg, Aromatizzanti.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Carni generiche 15-18% (carne 4-5%) + proteine vegetali", "badge": "ko" },
-      { "label": "Trasparenza ingredienti", "value": "Percentuali carni ma categorie generiche + zuccheri", "badge": "mid" },
-      { "label": "Additivi a rischio", "value": "Zuccheri + aromatizzanti", "badge": "mid" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 2,6% · Taurina 450 mg/kg", "badge": "mid" }
-    ],
-    "verdict": "Nella media. Alimento completo per gatti adulti, ma usa carni generiche in bassa percentuale (15-18%, di cui carne specifica 4-5%), estratti di proteine vegetali, zuccheri e aromatizzanti. Taurina 450 mg/kg sotto la soglia consigliata di 1000 mg/kg. Accettabile come varietà, non premium."
-   },
-
   "8009470059855": {
     "name": "Special Dog Excellence All Breeds Adult Monoprotein Manzo",
     "brand": "Special Dog (Monge)",
@@ -720,6 +720,38 @@
     ],
     "verdict": "Eccellente. Formula ad altissima qualità: 80% ingredienti animali, pollo fresco 25%, 38% di proteine, assenza di cereali e conservanti artificiali, ricco di Omega-3/6 e DHA/EPA. Tra i migliori sul mercato per il cane adulto. Prezzo elevato, ma giustificato dalla qualità delle materie prime."
   },
+
+  "3182550708203": {
+    "name": "Royal Canin Medium Adult 7+",
+    "brand": "Royal Canin",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 68,
+    "tipo": "completo",
+    "kcal100g": 390,
+    "image": "images/3182550708203.jpg",
+    "suggerimenti": [
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" },
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" }
+    ],
+    "ingredients": "Proteine di pollame disidratate, farina di frumento, farina di mais, mais, riso, grassi animali, frumento, glutine di frumento, polpa di barbabietola, proteine animali idrolizzate, glutine di mais, sostanze minerali, olio di soia, prodotti del lievito, olio di pesce, tegumenti e semi di psyllium, fruttoligosaccaridi, olio di alghe Schizochytrium sp., lieviti (fonte di mannanoligosaccaridi).",
+    "nutrition": {
+      "Proteine": "25%",
+      "Grassi": "14%",
+      "Fibra": "1.6%",
+      "Ceneri": "5.6%"
+    },
+    "additivi": "Vitamina A 21.900 UI/kg, Vitamina D3 1.000 UI/kg, Vitamina C 200 mg/kg, Vitamina E 500 mg/kg, Ferro 37 mg/kg, Iodio 3,7 mg/kg, Rame 12 mg/kg, Manganese 49 mg/kg, Zinco 132 mg/kg, Selenio 0,09 mg/kg. Conservanti, antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Proteine di pollame disidratate in testa, 25% proteine, ma farina di frumento, mais e glutini", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Fonti elencate per nome, additivi con codici; 'conservanti/antiossidanti' generici", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante dichiarato; conservanti e antiossidanti non specificati", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 25% · Grassi 14% · Fibra 1,6% · Ceneri 5,6%", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Formula specifica per cani di taglia media (11-25 kg) di oltre 7 anni: proteine di pollame disidratate come prima fonte, 25% di proteine e 14% di grassi, complesso di vitamine (C ed E) e prebiotici per le difese naturali, psyllium e fibre per la digestione. Base cerealicola importante (farina di frumento, farina di mais, mais, riso, glutini) e conservanti/antiossidanti non specificati. Accettabile come prodotto veterinario per la fase matura, non premium."
+  },
+
+  "3182550402286": { "aliasDi": "3182550708203" },
 
   "3182550784467": {
     "name": "Royal Canin Outdoor 7+ Gatto",
