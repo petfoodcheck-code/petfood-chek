@@ -1906,25 +1906,40 @@ async function renderCatalog() {
   var animal = selectedAnimal;
   var searchEl = document.getElementById("catalogSearch");
   var q = searchEl ? normText(searchEl.value.trim()) : "";
+
   var codes = Object.keys(DB).filter(function(code) {
     var p = DB[code];
     if (p.animal !== animal) return false;
     if (!q) return true;
     return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
   });
+
+  codes.sort(function(a, b) {
+    var pa = DB[a], pb = DB[b];
+    var na = normText(pa.name || "");
+    var nb = normText(pb.name || "");
+    if (na < nb) return -1;
+    if (na > nb) return 1;
+    var ba = normText(pa.brand || "");
+    var bb = normText(pb.brand || "");
+    if (ba < bb) return -1;
+    if (ba > bb) return 1;
+    return 0;
+  });
+
   if (!codes.length) {
     el.innerHTML = '<div class="empty">Nessun prodotto trovato' + (q ? ' per “' + esc(searchEl.value.trim()) + '”' : '') + '.</div>';
     return;
   }
-  el.innerHTML = codes
-    .map(function(code) {
-      var p = DB[code];
-      var cls = scoreCls(p.score);
-      return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
-        '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + categoryEmoji(p) + ' ' + esc(p.brand) + '</span></div>' +
-        '<span class="cat-score ' + cls + '">' + esc(scoreText(p.score)) + '</span>' +
-      '</div>';
-    }).join("");
+
+  el.innerHTML = codes.map(function(code) {
+    var p = DB[code];
+    var cls = scoreCls(p.score);
+    return '<div class="cat-item" onclick="showProductFromCatalog(\'' + code + '\')">' +
+      '<div><b>' + esc(p.name) + '</b><br><span style="color:#888;font-size:11px">' + categoryEmoji(p) + ' ' + esc(p.brand) + '</span></div>' +
+      '<span class="cat-score ' + cls + '">' + esc(scoreText(p.score)) + '</span>' +
+    '</div>';
+  }).join("");
 }
 
 var AP_EMAIL = "petfoodcheck@gmail.com";
