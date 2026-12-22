@@ -467,6 +467,113 @@
     ],
     "verdict": "Nella media. Alimento completo umido per gattini fino a 12 mesi: carni e derivati 40% e pesci 5% (tonno 5%), senza coloranti, conservanti artificiali e zuccheri aggiunti (Made in Italy). Proteine 10,5% e grassi 6% su umidità 79%; taurina 500 mg/kg sotto la soglia consigliata di 1000 mg/kg, importante per la crescita. Accettabile come pasto umido, ma da abbinare a crocchette complete per gattini."
   },
+  "8009470011228": {
+    "name": "Monge Natural Superpremium All Breeds Adult Light – Salmone con Riso",
+    "brand": "Monge",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 80,
+    "tipo": "completo",
+    "kcal100g": 395,
+    "image": "images/8009470011228.jpg",
+    "suggerimenti": [
+      { "codice": "8023456789012", "nome": "Crocchette Grain-Free Salmone (NaturalPet)" },
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" }
+    ],
+    "ingredients": "Pesce (salmone disidratato 26%, fresco 10%), riso (15%), granturco, polpa di barbabietola essiccata, lieviti di birra inattivati, proteina di pesce idrolizzata, olio di pesce (olio di salmone), glutine di granturco, sostanze minerali, prodotti del lievito (mannano-oligosaccaridi MOS 1%), xilo-oligosaccaridi (XOS 0,3%), yucca schidigera (0,3%), farina di alghe (spirulina - Arthrospira platensis 0,3%), prodotti ottenuti dalla trasformazione di vegetali (radice di Echinacea purpurea 0,2%, Origanum vulgare 0,1%), aglio essiccato (0,2%), glucosamina, solfato di condroitina. Può contenere tracce di altre fonti proteiche.",
+    "nutrition": {
+      "Proteine": "24%",
+      "Grassi": "12%",
+      "Fibra": "2.5%",
+      "Ceneri": "6%",
+      "Calcio": "1.4%",
+      "Fosforo": "0.9%",
+      "Omega 3": "0.7%",
+      "Omega 6": "3.5%",
+      "Energia": "3950 kcal/kg"
+    },
+    "additivi": "Vitamina A 30.770 UI/kg, Vitamina D3 1.610 UI/kg, Vitamina E 72 mg/kg, Selenio 0,2 mg/kg, Manganese 30 mg/kg, Zinco 140 mg/kg, Rame 12 mg/kg, Ferro 100 mg/kg, Iodio 1,6 mg/kg, L-Carnitina 150 mg/kg, DL-Metionina 1500 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Estratto di castagna 20 mg/kg, estratto di carciofo 300 mg/kg. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone disidratato 26% + fresco 10% come prima fonte, monoproteico; presenti riso, granturco e glutine di granturco", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 24% · Grassi 12% · 3950 kcal/kg (formula Light)", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula Light per cani adulti di tutte le taglie: salmone come unica fonte proteica animale (disidratato 26% + fresco 10%), ridotto contenuto di grassi (12%), L-carnitina per il mantenimento della massa muscolare, prebiotici XOS e MOS, omega-3 da olio di salmone. Senza coloranti né conservanti artificiali aggiunti. Presenti riso (15%), granturco e glutine di granturco; proteine al 24% nella media. Adatto a cani con tendenza al sovrappeso o attività moderata."
+  },
+
+  "8009470011235": { "aliasDi": "8009470011228" },
+  "8009470011242": {
+    "name": "Monge Natural Superpremium All Breeds Adult Active – Pollo",
+    "brand": "Monge",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 82,
+    "tipo": "completo",
+    "kcal100g": 437,
+    "image": "images/8009470011242.jpg",
+    "suggerimenti": [
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" },
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" }
+    ],
+    "ingredients": "Pollo (disidratato 30%, carne fresca 10%), riso, grasso animale (olio di pollo purificato al 99,5%), granturco, polpa di barbabietola essiccata, proteine animali idrolizzate (fegato), lieviti di birra inattivati, sostanze minerali, prodotti del lievito (mannano-oligosaccaridi MOS 1%), xilo-oligosaccaridi (XOS 0,3%), yucca schidigera (0,3%), farina di alghe (spirulina - Arthrospira platensis 0,3%), prodotti ottenuti dalla trasformazione di vegetali (radice di Echinacea purpurea 0,2%, Origanum vulgare 0,1%), aglio essiccato (0,2%), glucosamina (0,057%), solfato di condroitina (0,04%).",
+    "nutrition": {
+      "Proteine": "30%",
+      "Grassi": "21%",
+      "Fibra": "2%",
+      "Ceneri": "7%",
+      "Calcio": "1.6%",
+      "Fosforo": "1.1%",
+      "Omega 3": "0.9%",
+      "Omega 6": "5.6%",
+      "Energia": "4370 kcal/kg"
+    },
+    "additivi": "Vitamina A 30.770 UI/kg, Vitamina D3 1.610 UI/kg, Vitamina E 72 mg/kg, Selenio 0,2 mg/kg, Manganese 30 mg/kg, Zinco 140 mg/kg, Rame 12 mg/kg, Ferro 100 mg/kg, Iodio 1,6 mg/kg, L-Carnitina 110 mg/kg, DL-Metionina 1500 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Estratto di castagna 20 mg/kg, estratto di carciofo 300 mg/kg. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo primo ingrediente (disidratato 30% + fresco 10%), fonti animali specifiche; presenti riso e granturco", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 30% · Grassi 21% · Omega 3/6 · 4370 kcal/kg (formula Active)", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Formula specifica per cani adulti attivi: pollo come primo ingrediente (disidratato 30% + carne fresca 10%), 30% di proteine, 21% di grassi, Omega-3/6, glucosamina e condroitina per articolazioni e ossa, prebiotici MOS e XOS, estratti vegetali (echinacea, origano, aglio, carciofo, castagna). Senza coloranti né conservanti artificiali aggiunti. Presenti riso e granturco; adatta a cani sportivi o molto attivi per l’elevato apporto energetico (4370 kcal/kg)."
+  },
+  "8009470011570": {
+    "name": "Monge Natural Superpremium Mini Adult Salmone con Riso",
+    "brand": "Monge",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 82,
+    "tipo": "completo",
+    "kcal100g": 402,
+    "image": "images/8009470011570.jpg",
+    "suggerimenti": [
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" },
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" }
+    ],
+    "ingredients": "Pesce (salmone disidratato 34%, fresco 10%), riso (15%), polpa di barbabietola essiccata, lieviti di birra inattivati, proteine di pesce idrolizzate, olio di pesce (olio di salmone), sostanze minerali, prodotti del lievito (mannano-oligosaccaridi MOS 1%), xilo-oligosaccaridi (XOS 0,3%), yucca schidigera (0,3%), farina di alghe (spirulina - Arthrospira platensis 0,3%), prodotti ottenuti dalla trasformazione di vegetali (radice di Echinacea purpurea 0,2%, Origanum vulgare 0,1%), aglio essiccato (0,2%), glucosamina, solfato di condroitina. Può contenere tracce di altre fonti proteiche.",
+    "nutrition": {
+      "Proteine": "25%",
+      "Grassi": "14%",
+      "Fibra": "2.5%",
+      "Ceneri": "6.5%",
+      "Calcio": "1.2%",
+      "Fosforo": "0.9%",
+      "Omega 3": "0.6%",
+      "Omega 6": "2.8%",
+      "Energia": "4020 kcal/kg"
+    },
+    "additivi": "Vitamina A 30.770 UI/kg, Vitamina D3 1.610 UI/kg, Vitamina E 72 mg/kg, Selenio 0,2 mg/kg, Manganese 32 mg/kg, Zinco 150 mg/kg, Rame 12 mg/kg, Ferro 107 mg/kg, Iodio 1,7 mg/kg, L-Carnitina 100 mg/kg, DL-Metionina 1900 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali. Estratto di castagna 20 mg/kg, estratto di carciofo 300 mg/kg. Senza coloranti e conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone primo ingrediente (disidratato 34% + fresco 10%), monoproteico, senza cereali se non riso 15%", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 25% · Grassi 14% · Omega 3/6 · 4020 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Formula specifica per cani adulti di taglia mini: salmone come unica fonte proteica animale (disidratato 34% + fresco 10%), riso al 15%, 25% di proteine, 14% di grassi, Omega-3/6, glucosamina e condroitina, prebiotici MOS e XOS, spirulina, estratti di echinacea, origano, aglio e carciofo. Crocchetta di piccole dimensioni per denti e mandibole mini. Senza coloranti né conservanti artificiali aggiunti."
+  },
+
+  "8009470011563": { "aliasDi": "8009470011570" },
+  "8009470011587": { "aliasDi": "8009470011570" },
 
 "8001234567894": {
     "name": "Gourmet Mousse con Pollo e Salsa (4x57g)",
