@@ -817,11 +817,43 @@
       { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; L-carnitina e clinoptilolite utili", "badge": "ok" },
       { "label": "Equilibrio nutrizionale", "value": "Proteine 37% · Grassi 12% · pH urinario 6-6,5", "badge": "ok" }
     ],
-    "verdict": "Nella media/alta. Formula specifica per gatti sterilizzati con tendenza al sovrappeso: alto contenuto proteico (37%), bassi grassi (12%), L-carnitina e controllo del pH urinario. Buona per mantenere la massa magra; la base però include mais, frumento e proteine vegetali isolate. Da usare con dose calibrata sul peso."
+    "verdict": "Nella media/alta. Formula specifica per gatti sterilizzati con tendenza al sovrappeso: alto contenuto proteico (37%), bassi grassi (12%), L-carnitina e controllo del pH urinario. Buona per mantenere la massa magra; la base però include mais, frumento e proteine vegetali isolate. Da usare con dose calibrata sul peso. Adatto all’abbinamento con le Fettine in Gelatina Sterilised (secco + umido) riducendo le dosi in base alle calorie."
   },
   "3182550737593": { "aliasDi": "3182550737555" },
   "3182550737616": { "aliasDi": "3182550737555" },
-  
+    "9003579311776": {
+    "name": "Royal Canin Sterilised Fettine in Gelatina (gatto sterilizzato)",
+    "brand": "Royal Canin",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 58,
+    "tipo": "completo",
+    "kcal100g": 65,
+    "image": "images/9003579311776.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto (crocchette)" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati, cereali, sottoprodotti di origine vegetale, estratti di proteine vegetali, sali minerali, zuccheri.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "2.6%",
+      "Fibra": "1.6%",
+      "Ceneri": "1.4%",
+      "Umidità": "81%"
+    },
+    "additivi": "Vitamina D3 100 UI/kg, Ferro 2,9 mg/kg, Iodio 0,28 mg/kg, Rame 2,2 mg/kg, Manganese 0,8 mg/kg, Zinco 8 mg/kg. Clinoptilolite di origine sedimentaria 0,2 g/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati + estratti di proteine vegetali, categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; nessuna percentuale", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Zuccheri", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 2,6% · Umidità 81% (basso contenuto energetico)", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Alimento completo umido per gatti adulti sterilizzati (>12 mesi): basso contenuto di grassi (2,6%) per il mantenimento del peso, minerali bilanciati e clinoptilolite per il sistema urinario. Limiti: carni e derivati generici, estratti di proteine vegetali, zuccheri e assenza di percentuali specifiche. Adatto all’abbinamento con le crocchette Sterilised 37 (secco + umido) riducendo le dosi in base alle calorie."
+  },
+
+  "9003579311844": { "aliasDi": "9003579311776" },
+
   "8005852121066": {
     "name": "Schesir Animal Monoprotein Adult Pollo",
     "brand": "Schesir",
