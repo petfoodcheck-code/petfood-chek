@@ -905,28 +905,94 @@
   "064992184605": { "aliasDi": "064992184209" },
   "064992184124": { "aliasDi": "064992184209" },
   
-  "8003170076273": {
-    "name": "Conad Alimento Completo per Gatti Adulti Vitello 100 g",
-    "brand": "Conad (C.D. Foods)",
+    "8003170076273": {
+    "name": "Petfriends Patè con Vitello 100 g (Conad)",
+    "brand": "Conad",
     "animal": "gatto",
-    "score": 58,
+    "categoria": "umido",
+    "score": 52,
     "tipo": "completo",
+    "kcal100g": 82,
     "image": "images/8003170076273.jpg",
-    "ingredients": "Carni e derivati (vitello 4%), pesci e sottoprodotti dei pesci, sostanze minerali, zuccheri. Senza cereali aggiunti, senza coloranti aggiunti, senza conservanti artificiali.",
-    "nutrition": {
-      "Proteine": "11%",
-      "Grassi": "4%",
-      "Fibra": "0.4%",
-      "Ceneri": "2%",
-      "Umidità": "82%"
-    },
-    "additivi": "Vitamina D3 100 U.I./kg, Rame 0,5 mg/kg, Zinco 14 mg/kg, Manganese 1,0 mg/kg, Iodio 0,5 mg/kg.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Carni e derivati generici (vitello 4%) + pesci", "badge": "ko" },
-      { "label": "Trasparenza ingredienti", "value": "Percentuali parziali, categorie generiche + zuccheri", "badge": "mid" },
-      { "label": "Additivi a rischio", "value": "Zuccheri", "badge": "mid" },
-      { "label": "Equilibrio nutrizionale", "value": "Umidità 82% · Proteine 11% · Grassi 4% (secco: ~61% proteine, ~22% grassi)", "badge": "mid" }
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
     ],
-    "verdict": "Nella media. Alimento completo per gatti adulti senza cereali né coloranti aggiunti, ma usa carni generiche (vitello 4%), pesci e zuccheri; umido con 82% di umidità. Accettabile come pasto occasionale, non premium."
+    "ingredients": "Carni e derivati (vitello 4%), sottoprodotti di origine vegetale, sostanze minerali. Senza coloranti aggiunti e senza conservanti artificiali.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "5%",
+      "Fibra": "0.3%",
+      "Ceneri": "1.5%",
+      "Umidità": "81%"
+    },
+    "additivi": "Vitamina E 30 mg/kg, Manganese 3 mg/kg, Zinco 20 mg/kg. Senza coloranti aggiunti e conservanti artificiali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (vitello 4%) + sottoprodotti vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche, vitello 4%", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti e conservanti artificiali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 5% · Umidità 81%", "badge": "mid" }
+    ],
+    "verdict": "Nella media/bassa. Alimento completo umido per gatti adulti: carni e derivati generici con vitello solo al 4%, sottoprodotti vegetali, nessun colorante aggiunto né conservante artificiale. Proteine 10,5% e grassi 5% su umidità 81%: sul secco i grassi risultano contenuti (~26%) ma la fonte proteica è poco specifica. Accettabile come pasto economico occasionale, non premium."
+  },
+  "8003170076266": {
+    "name": "Petfriends Patè con Pollo 100 g (Conad)",
+    "brand": "Conad",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 50,
+    "tipo": "completo",
+    "kcal100g": 82,
+    "image": "images/8003170076266.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati (pollo 4%), sottoprodotti di origine vegetale, sostanze minerali. Senza coloranti aggiunti e senza conservanti artificiali.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "5%",
+      "Fibra": "0.2%",
+      "Ceneri": "1.5%",
+      "Umidità": "81%"
+    },
+    "additivi": "Vitamina E 30 mg/kg, Manganese 3 mg/kg, Zinco 20 mg/kg. Senza coloranti aggiunti e conservanti artificiali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (pollo solo 4%) + sottoprodotti vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche, pollo 4%", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti e conservanti artificiali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 5% · Umidità 81%", "badge": "mid" }
+    ],
+    "verdict": "Nella media/bassa. Alimento completo umido per gatti adulti: carni e derivati generici con pollo solo al 4%, sottoprodotti vegetali, nessun colorante aggiunto né conservante artificiale. Proteine 10,5% e grassi 5% su umidità 81%: sul secco i grassi risultano contenuti (~26%) ma la fonte proteica è poco specifica. Accettabile come pasto economico occasionale, non premium."
+  },
+  "8003170076280": {
+    "name": "Petfriends Patè con Manzo 100 g (Conad)",
+    "brand": "Conad",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 52,
+    "tipo": "completo",
+    "kcal100g": 82,
+    "image": "images/8003170076280.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati (manzo 11%), sottoprodotti di origine vegetale, sostanze minerali. Senza coloranti aggiunti e senza conservanti artificiali.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "5%",
+      "Fibra": "0.3%",
+      "Ceneri": "1.5%",
+      "Umidità": "81%"
+    },
+    "additivi": "Vitamina E 30 mg/kg, Manganese 3 mg/kg, Zinco 20 mg/kg. Senza coloranti aggiunti e conservanti artificiali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (manzo 11%) + sottoprodotti vegetali", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche, manzo 11%", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (senza coloranti e conservanti artificiali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 5% · Umidità 81%", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento completo umido per gatti adulti: carni e derivati generici con manzo all’11%, sottoprodotti vegetali, nessun colorante aggiunto né conservante artificiale. Proteine 10,5% e grassi 5% su umidità 81%: sul secco i grassi risultano contenuti (~26%) ma la fonte proteica è poco specifica. Accettabile come pasto economico quotidiano, non premium."
   }
 }
