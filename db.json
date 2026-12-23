@@ -821,6 +821,7 @@
   },
   "3182550737593": { "aliasDi": "3182550737555" },
   "3182550737616": { "aliasDi": "3182550737555" },
+
     "9003579311776": {
     "name": "Royal Canin Sterilised Fettine in Gelatina (gatto sterilizzato)",
     "brand": "Royal Canin",
@@ -936,7 +937,44 @@
   "064992282547": { "aliasDi": "064992184209" },
   "064992184605": { "aliasDi": "064992184209" },
   "064992184124": { "aliasDi": "064992184209" },
-  
+
+    "064992560119": {
+    "name": "Acana Classics Prairie Poultry (Pollo, Tacchino, Pesce e Uova)",
+    "brand": "Acana",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 92,
+    "tipo": "completo",
+    "kcal100g": 380,
+    "image": "images/064992560119.jpg",
+    "suggerimenti": [
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" },
+      { "codice": "8009470011570", "nome": "Monge Natural Superpremium Mini Adult Salmone con Riso" }
+    ],
+    "ingredients": "Pollo fresco (21%), farina di pollo (20%), orzo perlato, piselli interi, avena integrale, grasso di pollo (8%), avena intera, fibra di ceci, olio di pesce (1%), cloruro di potassio, alga kelp disidratata, sale, radice di cicoria disidratata, zucca intera fresca, zucca butternut intera fresca, carote intere fresche, mele intere fresche, pere intere fresche, zucchine intere fresche, cavolo riccio fresco, spinaci freschi, cime di rapa fresche, foglie di barbabietola fresche, mirtilli rossi interi, mirtilli interi, bacche Saskatoon intere, curcuma, cardo mariano, radice di bardana, lavanda, radice di altea, bacche di rosa.",
+    "nutrition": {
+      "Proteine": "27%",
+      "Grassi": "16%",
+      "Fibra": "5%",
+      "Ceneri": "7.5%",
+      "Umidità": "12%",
+      "Calcio": "1.1%",
+      "Fosforo": "0.9%",
+      "Omega 6": "2.6%",
+      "Omega 3": "0.5%",
+      "DHA": "0.1%",
+      "EPA": "0.1%"
+    },
+    "additivi": "Estratto di tocoferolo da oli vegetali 110 mg/kg, acido citrico 40 mg/kg, estratto di rosmarino 75 mg/kg, cloruro di colina 700 mg/kg, taurina 400 mg/kg, zinco proteinato 88 mg/kg, rame proteinato 11 mg/kg, vitamina B1 100 mg/kg, B2 20 mg/kg, B3 200 mg/kg, B5 60 mg/kg, B6 35 mg/kg, B9 7 mg/kg, B12 0,2 mg/kg, vitamina A 6000 UI/kg, D3 800 UI/kg, E 330 UI/kg, C 0,15 mg/kg, Enterococcus faecium NCIMB 10415 1×10^9 CFU/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 21% + farina di pollo 20%, fonti animali specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo conservanti naturali: tocoferoli, acido citrico, rosmarino)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 27% · Grassi 16% · Omega 3/6 · Fibra 5%", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Formula di alta qualità della linea Acana Classics: pollo fresco (21%) e farina di pollo (20%) come fonti animali principali, 27% di proteine, 16% di grassi, fibre al 5% (ceci, avena, cicoria), omega-3/6 da olio di pesce, taurina 400 mg/kg, prebiotici e probiotici. Senza conservanti artificiali (solo tocoferoli, acido citrico, rosmarino). Adatto a cani adulti di tutte le taglie; con 380 kcal/100g l’app calcola la razione giornaliera."
+  }
+
     "8003170076273": {
     "name": "Petfriends Patè con Vitello 100 g (Conad)",
     "brand": "Conad",
