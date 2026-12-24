@@ -893,6 +893,46 @@
         "verdict": "Eccellente. Crocchette monoproteiche di alta qualità (Made in Italy): pollo come unica fonte animale (44%, di cui fresco 10%), 35% di proteine, Taurina 2000 mg/kg e DL-Metionina, Omega-3 da olio di salmone, FOS e polpa di barbabietola per la digestione. Senza coloranti né conservanti artificiali aggiunti. 🏆 Queste crocchette sono risultate le migliori del test di Altroconsumo del 2026"
   },
   "8005852140067": { "aliasDi": "8005852121066" },
+
+  "0064992186203": {
+    "name": "Orijen Dog Senior",
+    "brand": "Orijen",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 94,
+    "tipo": "completo",
+    "kcal100g": 400,
+    "image": "images/0064992186203.jpg",
+    "suggerimenti": [
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" },
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" }
+    ],
+    "ingredients": "Carne fresca di pollo (13%), uova fresche intere (7%), carne fresca di tacchino (7%), fegato di pollo fresco (6%), aringa intera fresca (7%), fegato di pollo fresco (6%), passera del Pacifico (flounder) intera fresca (4%) intero fresco (4%), fegato di tacchino fresco (4%), colli di pollo freschi (4%), cuore di pollo fresco (4%), cuore di tacchino fresco (4%), pollo (disidratato, 4%), tacchino (disidratato, 4%), sugarello del pacifico intero (disidratato, 4%), sardina intera (disidratata, 4%), aringa intera (disidratata, 4%), lenticchie rosse intere, lenticchie verdi intere, piselli interi, fibra di lenticchia, ceci interi, piselli gialli interi, fagioli pinto interi, fagioli bianchi interi, olio di aringa (1%), grasso di pollo (1%), cartilagine di tacchino (1%), fegato di pollo liofilizzato, fegato di tacchino liofilizzato, zucca intera fresca, zucca popone intera fresca, zucchina intera fresca, pastinaca intera fresca, carote fresche, mele Red Delicious intere fresche, pere Bartlett intere fresche, cavolo riccio fresco, spinaci freschi, foglie di barbabietola fresche, cime di rapa fresche, alga bruna kelp, mirtilli rossi interi, mirtilli interi, bacche Saskatoon intere, radice di cicoria, radice di curcuma, cardo mariano, radice di bardana, lavanda, radice di altea, bacche di rosa.",
+    "nutrition": {
+      "Proteine": "38%",
+      "Grassi": "15%",
+      "Fibra": "8%",
+      "Ceneri": "8%",
+      "Calcio": "1.2-1.5%",
+      "Fosforo": "0.9-1.2%",
+      "Omega 6": "2.5%",
+      "Omega 3": "1.0%",
+      "DHA / EPA": "0.6% / 0.3%",
+      "Glucosamina": "1400 mg/kg",
+      "Condroitina": "1200 mg/kg"
+    },
+    "additivi": "Chelato di zinco 100 mg/kg, Enterococcus faecium NCIMB 10415 600×10^6 CFU/kg. Conservanti naturali (tocoferoli, rosmarino).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 13% + tacchino, uova, pesce e carni disidratate; 38% proteine", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate per ogni fonte animale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo chelato di zinco, probiotici, conservanti naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 38% · Grassi 15% · Omega 3/6 · Glucosamina/Condroitina", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Formula specifica per cani senior: 38% di proteine, 15% di grassi, ridotto tenore di carboidrati, fonti animali di alta qualità (pollo fresco 13%, uova, tacchino, aringa, fegato, cuori, pesce), glucosamina 1400 mg/kg e condroitina 1200 mg/kg per le articolazioni, Omega-3/6, DHA/EPA. Senza conservanti artificiali. Adatta a cani anziani di tutte le taglie; con 400 kcal/100g l’app calcola la razione giornaliera."
+  },
+
+  "0064992186609": { "aliasDi": "0064992186203" },
+  "0064992186128": { "aliasDi": "0064992186203" },
   
   "064992184209": {
     "name": "Orijen Regional Red Gatto",
@@ -973,6 +1013,104 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 27% · Grassi 16% · Omega 3/6 · Fibra 5%", "badge": "ok" }
     ],
     "verdict": "Eccellente. Formula di alta qualità della linea Acana Classics: pollo fresco (21%) e farina di pollo (20%) come fonti animali principali, 27% di proteine, 16% di grassi, fibre al 5% (ceci, avena, cicoria), omega-3/6 da olio di pesce, taurina 400 mg/kg, prebiotici e probiotici. Senza conservanti artificiali (solo tocoferoli, acido citrico, rosmarino). Adatto a cani adulti di tutte le taglie; con 380 kcal/100g l’app calcola la razione giornaliera."
+  },
+  "8410650627038": {
+    "name": "Natural Trainer Paté Medium & Maxi Mature (Senior)",
+    "brand": "Natural Trainer (Affinity Petcare)",
+    "animal": "cane",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 90,
+    "image": "images/8410650627038.jpg",
+    "suggerimenti": [
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" },
+      { "codice": "0064992182205", "nome": "Orijen Dog Original Adult" }
+    ],
+    "ingredients": "Pollo* (30%), tacchino* (14%), manzo* (8%), maiale* (8%), riso* (4%), sostanze minerali, olio di salmone*, polpa di barbabietola*, inulina* (0,2%), mannano-oligosaccaridi (0,3%). *Ingredienti naturali.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "6%",
+      "Fibra": "0.8%",
+      "Ceneri": "2.5%",
+      "Umidità": "79%"
+    },
+    "additivi": "Vitamina D3 140 UI/kg, Vitamina E 30 mg/kg, Manganese 2 mg/kg, Zinco 20 mg/kg, Rame 2,3 mg/kg, Iodio 0,5 mg/kg, L-carnitina 75 mg/kg. Senza coloranti e conservanti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 30% + tacchino 14% + manzo 8% + maiale 8%: fonti specifiche, buona varietà", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate per ogni carne, ingredienti naturali", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo vitamine, minerali e L-carnitina)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 6% · Umidità 79% · L-carnitina", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento completo umido per cani senior di taglia media e grande: pollo 30% e tacchino 14% come fonti proteiche principali, con manzo e maiale, riso, olio di salmone, inulina e MOS per la digestione, L-carnitina per il supporto metabolico. Senza coloranti né conservanti aggiunti. Proteine 9% e grassi 6% su umidità 79%: adatto a cani anziani con attività moderata."
+  },
+
+  "8015699006891": {
+    "name": "Natural Trainer Daily Senior Medium (cani senior 11-30 kg, +7 anni)",
+    "brand": "Natural Trainer (Affinity Petcare)",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 75,
+    "tipo": "completo",
+    "kcal100g": 372.5,
+    "image": "images/8015699006891.jpg",
+    "suggerimenti": [
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" },
+      { "codice": "8009470011228", "nome": "Monge Natural Superpremium Adult Light – Salmone con Riso" }
+    ],
+    "ingredients": "Pollo fresco 18%, granturco, proteine disidratate di pollo e tacchino 14%, fioretto di granturco, riso, piselli disidratati, proteina di granturco, proteine animali idrolizzate (pollame, maiale, pesce), polpa di barbabietola 2,5%, grasso di pollame, semi di lino 2%, olio di granturco, proteine disidratate di maiale, sostanze minerali, concentrato secco di radice di cicoria (fonte di inulina) 0,8%, lignocellulosa, fibra di pisello 0,25%, mela disidratata in polvere 0,15%, concentrato di limone in polvere 0,1%, peptidi di collagene bioattivi 0,06%. Ingredienti specifici di origine naturale.",
+    "nutrition": {
+      "Proteine": "27%",
+      "Grassi": "13%",
+      "Fibra": "3%",
+      "Ceneri": "6.5%",
+      "Calcio": "1.2%",
+      "Energia": "3725 kcal/kg"
+    },
+    "additivi": "Vitamina A 27.000 UI/kg, Vitamina D3 1.200 UI/kg, Vitamina E 500 mg/kg, Vitamina C 100 mg/kg, Vitamina B1 50 mg/kg, B2 22,5 mg/kg, Calcio D-pantotenato 45 mg/kg, B6 12,5 mg/kg, Acido folico 6 mg/kg, B12 75 μg/kg, Niacina 175 mg/kg, Biotina 1 mg/kg, L-carnitina 250 mg/kg, Rame 8,8 mg/kg, Ferro 86 mg/kg, Iodio 1,4 mg/kg, Selenio 0,1 mg/kg, Zinco 148 mg/kg, Manganese 40 mg/kg. Clinoptilolite di origine sedimentaria 4000 mg/kg. Estratto secco di artiglio del diavolo 100 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 18% + proteine disidratate pollo/tacchino 14%, fonti specifiche; granturco e riso presenti", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo vitamine, minerali, clinoptilolite, artiglio del diavolo)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 27% · Grassi 13% · Fibra 3% · 3725 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula specifica per cani senior di taglia media (11-30 kg, +7 anni): pollo fresco 18% e proteine disidratate di pollo/tacchino 14%, 27% di proteine, 13% di grassi, L-carnitina 250 mg/kg, clinoptilolite e artiglio del diavolo per il benessere articolare, semi di lino e olio di granturco per il pelo. Senza coloranti né conservanti artificiali. Presenti granturco e riso; con 3725 kcal/kg l’app calcola la razione giornaliera."
+  },
+
+  "8015699006907": { "aliasDi": "8015699006891" },
+
+  "8710255202174": {
+    "name": "Eukanuba Senior Medium Breed (cani senior 10-25 kg, da 10 anni)",
+    "brand": "Eukanuba",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 74,
+    "tipo": "completo",
+    "kcal100g": 380,
+    "image": "images/8710255202174.jpg",
+    "suggerimenti": [
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" },
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" }
+    ],
+    "ingredients": "Pollo e tacchino disidratati (21%, di cui pollo 13%, fonte naturale di glucosamina, solfato di condroitina e taurina), pollo fresco (17%), mais, frumento, grasso di pollame, avena, farina di pesce (fonte naturale di acidi grassi omega-3), riso, orzo, polpa di barbabietola disidratata (3%), salsa al pollo, uova intere disidratate, sostanze minerali (tra cui esametafosfato di sodio 0,34%), fruttoligosaccaridi (0,37%, prebiotico naturale), olio di pesce (fonte naturale di acidi grassi omega-3), mannanoligosaccaridi (prebiotico naturale), glucosamina (da tessuti di origine animale) (0,04%), solfato di condroitina (0,004%).",
+    "nutrition": {
+      "Proteine": "28%",
+      "Grassi": "15%",
+      "Fibra": "1.9%",
+      "Ceneri": "6.3%",
+      "Calcio": "1.29%",
+      "Fosforo": "1.09%",
+      "Omega 6": "3.1%",
+      "Omega 3": "0.51%"
+    },
+    "additivi": "Vitamina A 47.160 UI/kg, Vitamina C 59 mg/kg, Vitamina D3 1.565 UI/kg, Vitamina E 262 mg/kg, Beta-carotene 5,1 mg/kg, L-carnitina 50 mg/kg, Rame 8 mg/kg, Iodio 1,1 mg/kg, Manganese 3,8 mg/kg, Zinco 95 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali 74 mg/kg. Estratto di rosmarino biologico 33 mg/kg, estratto di tè 17 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo e tacchino disidratati 21% + pollo fresco 17%, fonti animali specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate per carni e ingredienti funzionali", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (antiossidanti naturali: tocoferoli, rosmarino, tè)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 28% · Grassi 15% · Omega 3/6 · Glucosamina/Condroitina", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula specifica per cani senior di taglia media (10-25 kg, da 10 anni): pollo e tacchino disidratati (21%) e pollo fresco (17%), 28% di proteine, 15% di grassi, glucosamina e condroitina per le articolazioni, L-carnitina, FOS e MOS per la digestione, omega-3 da farina e olio di pesce. Senza coloranti né conservanti artificiali aggiunti (solo antiossidanti naturali). Presenti mais, frumento, riso e orzo; con 380 kcal/100g l’app calcola la razione giornaliera."
   },
 
     "8003170076273": {
