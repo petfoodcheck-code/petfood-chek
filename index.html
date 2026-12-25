@@ -203,9 +203,13 @@
 
   <div class="content" id="tab1">
     <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti archiviati (da db.json):</p>
-    <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
+        <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
+    <select id="catalogSort" onchange="changeCatalogSort(this.value)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ffcc80;font-size:14px;background:#fff;margin-bottom:10px">
+      <option value="nome">Ordina per: Nome (A → Z)</option>
+      <option value="punteggio">Ordina per: Punteggio (alto → basso)</option>
+      <option value="codice">Ordina per: Codice a barre</option>
+    </select>
     <div id="catalog"></div>
-  </div>
 
   <div class="content" id="tab2">
     <div class="subtabs">
@@ -500,6 +504,8 @@ var pets = loadLS("pfc_pets", []);
 var activePetId = null;
 try { activePetId = localStorage.getItem("pfc_active_pet") || null; } catch (e) {}
 var savedView = "fav";
+var catalogSort = "nome";
+try { catalogSort = localStorage.getItem("pfc_catalog_sort") || "nome"; } catch (e) {}
 
 var html5Qr = null;
 var scanning = false;
@@ -1336,7 +1342,11 @@ function clearSavedView() {
   renderSaved();
   updateProductButtons();
 }
-
+function changeCatalogSort(v) {
+  catalogSort = v;
+  try { localStorage.setItem("pfc_catalog_sort", v); } catch (e) {}
+  renderCatalog();
+}
 function switchSavedView(view) {
   savedView = view;
   document.getElementById("subFav").classList.toggle("active", view === "fav");
@@ -1918,18 +1928,32 @@ async function renderCatalog() {
     return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
   });
 
-  codes.sort(function(a, b) {
-    var pa = DB[a], pb = DB[b];
-    var na = normText(pa.name || "");
-    var nb = normText(pb.name || "");
-    if (na < nb) return -1;
-    if (na > nb) return 1;
-    var ba = normText(pa.brand || "");
-    var bb = normText(pb.brand || "");
-    if (ba < bb) return -1;
-    if (ba > bb) return 1;
-    return 0;
-  });
+    if (catalogSort === "punteggio") {
+    codes.sort(function(a, b) {
+      var sa = (DB[a].score != null && !isNaN(DB[a].score)) ? Number(DB[a].score) : -1;
+      var sb = (DB[b].score != null && !isNaN(DB[b].score)) ? Number(DB[b].score) : -1;
+      return sb - sa;
+    });
+  } else if (catalogSort === "codice") {
+    codes.sort(function(a, b) {
+      var na = Number(a) || 0;
+      var nb = Number(b) || 0;
+      return na - nb;
+    });
+  } else {
+    codes.sort(function(a, b) {
+      var pa = DB[a], pb = DB[b];
+      var na = normText(pa.name || "");
+      var nb = normText(pb.name || "");
+      if (na < nb) return -1;
+      if (na > nb) return 1;
+      var ba = normText(pa.brand || "");
+      var bb = normText(pb.brand || "");
+      if (ba < bb) return -1;
+      if (ba > bb) return 1;
+      return 0;
+    });
+  }
 
   if (!codes.length) {
     el.innerHTML = '<div class="empty">Nessun prodotto trovato' + (q ? ' per “' + esc(searchEl.value.trim()) + '”' : '') + '.</div>';
@@ -2454,6 +2478,8 @@ async function shareApp() {
 
 loadAdminState();
 initPets();
+var selSort = document.getElementById("catalogSort");
+if (selSort) selSort.value = catalogSort;
 renderPendingDB();
 loadDB().catch(function(e) { console.error("DB non caricato:", e); });
 </script>
