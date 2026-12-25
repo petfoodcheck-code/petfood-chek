@@ -1298,39 +1298,40 @@
   },
 
   "5998749144534": { "aliasDi": "5010394005760" },
-  "8010276043542": {
+
+    "8010276043542": {
     "name": "Farmina Vet Life Treat Hypo Adult Mini Maiale & Patate",
     "brand": "Farmina",
     "animal": "cane",
     "categoria": "snack",
-    "score": 70,
+    "score": 72,
     "tipo": "complementare",
-    "kcal100g": 267,
+    "kcal100g": 279,
     "image": "images/8010276043542.jpg",
     "suggerimenti": [
       { "codice": "8010276043085", "nome": "Farmina Vet Life Treat Hypo Adult Mini Pesce & Patate" },
       { "codice": "5010394005760", "nome": "Pedigree Dentastix Daily Fresh Dog Medium" }
     ],
-    "ingredients": "Ortaggi (patata dolce 65%), pesci e sottoprodotti dei pesci (proteina di aringa disidratata 6%, proteina di pesce idrolizzata 4%), sostanze minerali, olio di pesce.",
+    "ingredients": "Ortaggi (patata dolce 60%), carni e derivati (proteine di suino disidratate 10%, proteine di suino idrolizzate 5%), sostanze minerali, oli e grassi.",
     "nutrition": {
-      "Proteine": "3.2%",
-      "Grassi": "0.9%",
-      "Fibra": "6.1%",
-      "Ceneri": "7.1%",
+      "Proteine": "11.2%",
+      "Grassi": "1.8%",
+      "Fibra": "5.3%",
+      "Ceneri": "6.6%",
       "Umidità": "14%",
-      "Omega 6": "0.05%",
-      "Omega 3": "0.10%",
-      "Energia": "2669 kcal/kg"
+      "Omega 6": "0.3%",
+      "Omega 3": "0.1%",
+      "Energia": "2792 kcal/kg"
     },
     "additivi": "Vitamina E 600 mg/kg, Zinco 200 mg/kg, gomma di guar, cellulosa microcristallina, carbossimetilcellulosa, estratti di tocoferolo da oli vegetali 10 mg/kg.",
     "criteria": [
-      { "label": "Qualità proteine", "value": "Aringa disidratata + proteina di pesce idrolizzata, monoproteico", "badge": "ok" },
+      { "label": "Qualità proteine", "value": "Suino disidratato 10% + suino idrolizzato 5%, monoproteico", "badge": "ok" },
       { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, ingredienti limitati", "badge": "ok" },
       { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali, vitamina E, zinco)", "badge": "ok" },
-      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 3,2% · grassi 0,9% · fibra 6,1% · 2669 kcal/kg", "badge": "ok" }
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 11,2% · grassi 1,8% · fibra 5,3% · 2792 kcal/kg", "badge": "ok" }
     ],
-    "verdict": "Buono come snack funzionale. Formula monoproteica e monocarboidrato (aringa e patata dolce), pensata per cani adulti di taglia mini con sensibilità o intolleranze alimentari: omega-3 da olio di pesce per la pelle, fibra per la regolarità intestinale, consistenza masticabile per l’igiene dentale. Senza conservanti artificiali. Da usare come premio quotidiano in aggiunta a una dieta completa."
-  },
+    "verdict": "Buono come snack funzionale. Formula monoproteica e monocarboidrato (suino e patata dolce) per cani con sensibilità o intolleranze alimentari: proteine 11,2%, grassi 1,8%, fibra 5,3%, omega-3/6, consistenza masticabile per l’igiene dentale. Senza conservanti artificiali. Alimento complementare per cani oltre i 4 mesi: da usare come premio in aggiunta a una dieta completa."
+  }
   "8010276043085": {
     "name": "Farmina Vet Life Treat Hypo Adult Mini Pesce & Patate",
     "brand": "Farmina",
