@@ -1,84 +1,4 @@
 {
-  "8001234567890": {
-    "name": "Crocchette Adult Pollo (Test)",
-    "brand": "MarcaPremium",
-    "animal": "cane",
-    "score": 88,
-    "tipo": "complementare",
-    "kcal100g": 416,
-    "image": "images/Logo.jpg",
-    "ingredients": "Pollo disidratato (30%), riso, mais, grasso di pollo, polpa di barbabietola, lievito di birra, olio di pesce, vitamina A, vitamina D3, vitamina E, zinco, ferro, rame, manganese.",
-    "nutrition": { "Proteine": "28%", "Grassi": "16%", "Fibra": "3%", "Ceneri": "7%" },
-    "additivi": "Vitamine A, D3, E; minerali elencati per nome.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Pollo disidratato specifico", "badge": "ok" },
-      { "label": "Trasparenza ingredienti", "value": "Additivi elencati per nome", "badge": "ok" },
-      { "label": "Additivi a rischio", "value": "Nessuno rilevato", "badge": "ok" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 28% · Grassi 16%", "badge": "ok" }
-    ],
-    "verdict": "Ottimo. Proteine di alta qualità, ingredienti trasparenti, nessun additivo sospetto."
-  },
-
-  "8009876543210": {
-    "name": "Crocchette Economiche (Test)",
-    "brand": "RisparmioPet",
-    "animal": "cane",
-    "score": 35,
-    "tipo": "complementare",
-    "kcal100g": 416,
-    "image": "images/Logo.jpg",
-    "ingredients": "Cereali, sottoprodotti animali (pollame), oli e grassi, sostanze minerali, antiossidanti (BHA, BHT), coloranti.",
-    "nutrition": { "Proteine": "20%", "Grassi": "8%", "Fibra": "2.5%", "Ceneri": "8%" },
-    "additivi": "BHA, BHT, coloranti artificiali.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Sottoprodotti animali generici", "badge": "ko" },
-      { "label": "Trasparenza ingredienti", "value": "Categorie generiche", "badge": "ko" },
-      { "label": "Additivi a rischio", "value": "BHA + BHT + coloranti", "badge": "ko" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 20% · Grassi 8%", "badge": "mid" }
-    ],
-    "verdict": "Scarso. Sottoprodotti animali non specificati, additivi potenzialmente dannosi. Sconsigliato."
-  },
-
-  "8012345678901": {
-    "name": "Crocchette Gatto Sterilizzato (Test)",
-    "brand": "FelinoPlus",
-    "animal": "gatto",
-    "score": 72,
-    "tipo": "complementare",
-    "kcal100g": 416,
-    "image": "images/Logo.jpg",
-    "ingredients": "Pollo fresco (20%), tacchino disidratato (15%), riso, mais glutine, grasso animale, lievito, olio di pesce, taurina, vitamine.",
-    "nutrition": { "Proteine": "34%", "Grassi": "12%", "Fibra": "3%", "Ceneri": "7%", "Taurina": "1000 mg/kg" },
-    "additivi": "Vitamine e minerali elencati per nome. Taurina presente.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Pollo + tacchino specifici", "badge": "ok" },
-      { "label": "Trasparenza ingredienti", "value": "Buona, 'grasso animale' generico", "badge": "mid" },
-      { "label": "Additivi a rischio", "value": "Nessuno rilevato", "badge": "ok" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 12%", "badge": "ok" }
-    ],
-    "verdict": "Buono. Proteine di qualità e taurina presente. Migliorabile la trasparenza del grasso animale."
-  },
-
-  "8055556667778": {
-    "name": "Crocchette Gatto Economiche (Test)",
-    "brand": "GattoRisparmio",
-    "animal": "gatto",
-    "score": 28,
-    "tipo": "complementare",
-    "kcal100g": 416,
-    "image": "images/Logo.jpg",
-    "ingredients": "Cereali, carne e sottoprodotti animali, oli e grassi, sottoprodotti vegetali, antiossidanti (BHA), coloranti.",
-    "nutrition": { "Proteine": "25%", "Grassi": "9%", "Fibra": "2%", "Ceneri": "8%" },
-    "additivi": "BHA, coloranti.",
-    "criteria": [
-      { "label": "Qualità proteine", "value": "Sottoprodotti animali generici", "badge": "ko" },
-      { "label": "Trasparenza ingredienti", "value": "Solo categorie generiche", "badge": "ko" },
-      { "label": "Additivi a rischio", "value": "BHA + coloranti", "badge": "ko" },
-      { "label": "Equilibrio nutrizionale", "value": "Proteine 25% · Grassi 9%", "badge": "mid" }
-    ],
-    "verdict": "Scarso. Ingredienti non specificati, BHA e coloranti. Sconsigliato."
-  },
-
     "8001234567891": {
     "name": "Ultima Cat Adulto 1-10 Anni con Manzo",
     "brand": "Ultima",
@@ -1202,5 +1122,146 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 5% · Umidità 81%", "badge": "mid" }
     ],
     "verdict": "Nella media. Alimento completo umido per gatti adulti: carni e derivati generici con manzo all’11%, sottoprodotti vegetali, nessun colorante aggiunto né conservante artificiale. Proteine 10,5% e grassi 5% su umidità 81%: sul secco i grassi risultano contenuti (~26%) ma la fonte proteica è poco specifica. Accettabile come pasto economico quotidiano, non premium."
-  }
+  },
+  "8059006657994": {
+    "name": "Virtus Dog Original Senior Earth Formula",
+    "brand": "Virtus",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 84,
+    "tipo": "completo",
+    "kcal100g": 373,
+    "image": "images/8059006657994.jpg",
+    "suggerimenti": [
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" },
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" }
+    ],
+    "ingredients": "Tacchino fresco 35%, piselli decorticati, proteine di maiale disidratate 10%, patata dolce 6,5%, proteine di pollo idrolizzate 5%, proteine di manzo disidratate 4%, polpa di barbabietola essiccata, grasso di pollo, lieviti inattivati idrolizzati 1,5%, sostanze minerali, semi di lino, lignocellulosa, lieviti inattivati, inulina di cicoria - fonte di FOS 0,3%, fibra di pisello, prodotti del lievito - fonte di β-glucani (800 mg/kg), Yucca schidigera (250 mg/kg), prodotti ottenuti dalla lavorazione di erbe (Curcuma longa 160 mg/kg).",
+    "nutrition": {
+      "Proteine": "26%",
+      "Grassi": "14%",
+      "Fibra": "3%",
+      "Ceneri": "7.5%",
+      "Calcio": "1.2%",
+      "Fosforo": "0.8%",
+      "Energia": "3730 kcal/kg"
+    },
+    "additivi": "Vitamina A 20.000 UI/kg, Vitamina D3 1.125 UI/kg, Vitamina E 400 mg/kg, Vitamina C 200 mg/kg, DL-metionina 1.120 mg/kg, Cloruro di colina 1.200 mg/kg, Taurina 1.055 mg/kg, Rame 7,29+3,13 mg/kg, Ferro 41,67+16,67 mg/kg, Manganese 20+6,67 mg/kg, Zinco 81,67+35 mg/kg, Iodio 2,08 mg/kg, Selenio 0,04 mg/kg. Antiossidanti: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tacchino fresco 35% + maiale e manzo disidratati; 80% proteine animali", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 26% · Grassi 14% · Fosforo 0,8% · 3730 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Formula senior grain-free: tacchino fresco 35% come prima fonte, 80% proteine animali, patata dolce come carboidrato, lieviti idrolizzati e β-glucani (800 mg/kg) per le articolazioni, curcuma e vitamine C/E per la difesa antiossidante, FOS e Yucca per la digestione. Proteine 26% e grassi 14% con fosforo moderato (0,8%). Senza cereali e senza conservanti artificiali."
+  },
+
+  "8059006658007": { "aliasDi": "8059006657994" },
+  "0052742038797": {
+    "name": "Hill's Prescription Diet Derm Complete Mini",
+    "brand": "Hill's",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 395,
+    "image": "images/0052742038797.jpg",
+    "suggerimenti": [
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" },
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" }
+    ],
+    "ingredients": "Cereali, oli e grassi (olio di pesce 1,8%), uova e derivati a base di uova, carne e derivati di origine animale, estratti di proteine vegetali, semi, sostanze minerali, derivati di origine vegetale, verdure, frutta. Fonti di carboidrati: mezzagrana di riso, riso integrale. Fonte proteica: uova intere disidratate, proteine del riso.",
+    "nutrition": {
+      "Proteine": "16.9%",
+      "Grassi": "15.2%",
+      "Fibra": "1.4%",
+      "Ceneri": "5.4%",
+      "Calcio": "0.68%",
+      "Fosforo": "0.57%",
+      "Sodio": "0.31%",
+      "Potassio": "0.84%",
+      "Magnesio": "0.09%",
+      "Omega 3": "1.7%",
+      "EPA + DHA": "0.52%",
+      "Acido linoleico": "3.5%"
+    },
+    "additivi": "Vitamina A 8.211 UI/kg, Vitamina D3 693 UI/kg, Vitamina E 800 mg/kg, Vitamina C 100 mg/kg, Beta-carotene 1,5 mg/kg, Ferro 77,5 mg/kg, Iodio 1,9 mg/kg, Rame 7,6 mg/kg, Manganese 8,0 mg/kg, Zinco 136 mg/kg, Selenio 0,2 mg/kg, con antiossidante naturale.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Uova intere disidratate e proteine del riso; fonti limitate per dermatosi", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche (cereali, carni e derivati) ma fonti chiave indicate", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (antiossidante naturale)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 16,9% · Grassi 15,2% · EPA+DHA 0,52% · Omega 3 1,7%", "badge": "ok" }
+    ],
+    "verdict": "Nella media/alta. Alimento dietetico veterinario per dermatosi e perdita di pelo: fonti proteiche e di carboidrati limitate (uova, proteine del riso, riso), alti livelli di acido linoleico (3,5%) ed EPA+DHA (0,52%), Omega-3 1,7%, con Histaguard Complex e S+OXSHIELD per il supporto urinario. Da usare sotto indicazione del veterinario e come alimentazione a lungo termine. Proteine basse (16,9%) per un cane adulto, ma coerenti con la formulazione dietetica."
+  },
+
+  "0052742047485": { "aliasDi": "0052742038797" },
+  "4047777096986": {
+    "name": "Select Gold Sensitive Mini Senior con Agnello e Riso",
+    "brand": "Select Gold",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 80,
+    "tipo": "completo",
+    "kcal100g": 365,
+    "image": "images/4047777096986.jpg",
+    "suggerimenti": [
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" },
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" }
+    ],
+    "ingredients": "Farina di riso (23%), riso (23%), proteina di agnello (17%), carne di agnello (idrolizzata, 10%), proteina di riso (6%), grasso di volatili, polpa di barbabietole melassata (dezuccherata), idrolizzato di fegato, cellulosa in polvere (1,5%), semi di lino (1,5%), residuo della spremitura di mele, olio di semi di girasole (0,8%), olio di colza (0,2%), lievito (estratto 0,2% = 0,032% mannano-oligosaccaridi e 0,034% beta-glucani), cicoria in polvere (0,15% = 0,1% inulina), alghe marine (0,05%), yucca schidigera (0,05%), polvere di tè verde (0,04%), anice (0,025%), cumino (0,025%), glucosamina da tessuto animale (0,01%). Può contenere tracce di altri ingredienti.",
+    "nutrition": {
+      "Proteine": "22%",
+      "Grassi": "12%",
+      "Fibra": "3.5%",
+      "Ceneri": "6.5%",
+      "Calcio": "1.35%",
+      "Fosforo": "0.85%"
+    },
+    "additivi": "Vitamina A 14.000 UI/kg, Vitamina D3 1.400 UI/kg, Vitamina E 140 mg/kg, Vitamina C 25 mg/kg, Rame 13 mg/kg, Ferro 130 mg/kg, Iodio 1,5 mg/kg, Manganese 16 mg/kg, Selenio 0,15 mg/kg, Zinco 110 mg/kg, Biotina 500 μg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Agnello come unica fonte animale (proteina 17% + idrolizzata 10%), monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (vitamine, minerali, biotina)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 22% · Grassi 12% · Fibra 3,5% · Calcio/Fosforo 1,35/0,85", "badge": "ok" }
+    ],
+    "verdict": "Buono. Formula specifica per cani senior di taglia piccola (5-10 kg, da 8 anni) con sensibilità digestive: agnello come unica fonte proteica animale (17% + idrolizzato 10%), riso (46% tra farina e riso), FOS e MOS, beta-glucani, tè verde, selenio, omega-3/6 da girasole e colza, biotina per cute e mantello, glucosamina. Proteine 22% e grassi 12%. Adatta a soggetti sensibili o con intolleranze alimentari."
+  },
+
+  "4047777097099": { "aliasDi": "4047777096986" },
+  "052742282602": {
+    "name": "Hill's Science Plan Small & Mini Mature Adult 7+ con Pollo",
+    "brand": "Hill's",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 72,
+    "tipo": "completo",
+    "kcal100g": 370,
+    "image": "images/052742282602.jpg",
+    "suggerimenti": [
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" },
+      { "codice": "3182550708203", "nome": "Royal Canin Medium Adult 7+" }
+    ],
+    "ingredients": "Frumento, mezzagrana di riso, riso integrale, mais, pollo e tacchino disidratati (pollo 7%; pollame totale 11%), idrolisati, orzo, avena, grasso animale, polpa di barbabietola disidratata, semi di lino, olio di soia, minerali, vitamine, crusca d'avena, frutto-oligosaccaridi, vinacce di pomodoro disidratate, polpa d'agrumi disidratata, spinaci in polvere, elementi in tracce e beta-carotene. Con antiossidante naturale (tocoferoli misti).",
+    "nutrition": {
+      "Proteine": "17.3%",
+      "Grassi": "14%",
+      "Fibra": "2.4%",
+      "Ceneri": "4.9%",
+      "Calcio": "0.72%",
+      "Fosforo": "0.56%",
+      "Sodio": "0.23%",
+      "Potassio": "0.73%",
+      "Magnesio": "0.10%",
+      "Omega 6": "3.8%"
+    },
+    "additivi": "Vitamina A 9.787 UI/kg, Vitamina D3 696 UI/kg, Vitamina E 996 mg/kg, Vitamina C 117 mg/kg, Beta-carotene 1,5 mg/kg, Ferro 79,4 mg/kg, Iodio 2,0 mg/kg, Rame 7,8 mg/kg, Manganese 8,2 mg/kg, Zinco 139 mg/kg, Selenio 0,2 mg/kg, con antiossidante naturale.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo e tacchino disidratati 11% (pollo 7%), ma base di frumento, riso e mais", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo, fonti principali elencate", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (antiossidante naturale: tocoferoli misti)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 17,3% · Grassi 14% · Omega 6 3,8% · basso fosforo (0,56%)", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Formula per cani maturi di taglia piccola/mini (da 7 anni): pollo e tacchino disidratati (11%), minerali bilanciati per cuore, reni e vescica (fosforo 0,56%, sodio 0,23%), ActivBiome+ con fibre prebiotiche, Omega-6 (3,8%) e vitamina E per cute e mantello, senza conservanti, coloranti o aromi artificiali. Base cerealicola importante (frumento, riso, mais, orzo, avena) e proteine al 17,3%: adatto alla fase matura ma non premium per qualità proteica."
+  },
 }
