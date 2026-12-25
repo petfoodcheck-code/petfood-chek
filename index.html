@@ -201,15 +201,16 @@
     <div class="card" id="result"></div>
   </div>
 
-  <div class="content" id="tab1">
+    <div class="content" id="tab1">
     <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti archiviati (da db.json):</p>
-        <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
+    <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
     <select id="catalogSort" onchange="changeCatalogSort(this.value)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ffcc80;font-size:14px;background:#fff;margin-bottom:10px">
       <option value="nome">Ordina per: Nome (A → Z)</option>
       <option value="punteggio">Ordina per: Punteggio (alto → basso)</option>
       <option value="codice">Ordina per: Codice a barre</option>
     </select>
     <div id="catalog"></div>
+  </div>
 
   <div class="content" id="tab2">
     <div class="subtabs">
