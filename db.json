@@ -934,6 +934,7 @@
     ],
     "verdict": "Eccellente. Formula di alta qualità della linea Acana Classics: pollo fresco (21%) e farina di pollo (20%) come fonti animali principali, 27% di proteine, 16% di grassi, fibre al 5% (ceci, avena, cicoria), omega-3/6 da olio di pesce, taurina 400 mg/kg, prebiotici e probiotici. Senza conservanti artificiali (solo tocoferoli, acido citrico, rosmarino). Adatto a cani adulti di tutte le taglie; con 380 kcal/100g l’app calcola la razione giornaliera."
   },
+
   "8410650627038": {
     "name": "Natural Trainer Paté Medium & Maxi Mature (Senior)",
     "brand": "Natural Trainer (Affinity Petcare)",
@@ -1265,6 +1266,43 @@
     ],
     "verdict": "Nella media. Formula per cani maturi di taglia piccola/mini (da 7 anni): pollo e tacchino disidratati (11%), minerali bilanciati per cuore, reni e vescica (fosforo 0,56%, sodio 0,23%), ActivBiome+ con fibre prebiotiche, Omega-6 (3,8%) e vitamina E per cute e mantello, senza conservanti, coloranti o aromi artificiali. Base cerealicola importante (frumento, riso, mais, orzo, avena) e proteine al 17,3%: adatto alla fase matura ma non premium per qualità proteica."
   },
+  "5425039485171": {
+    "name": "Edgard & Cooper Dog Senior Pollo e Salmone",
+    "brand": "Edgard & Cooper",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 84,
+    "tipo": "completo",
+    "kcal100g": 349,
+    "image": "images/5425039485171.jpg",
+    "suggerimenti": [
+      { "codice": "8059006657994", "nome": "Virtus Dog Original Senior Earth Formula" },
+      { "codice": "8015699006891", "nome": "Natural Trainer Daily Senior Medium" }
+    ],
+    "ingredients": "Pollo fresco* 35%, patata dolce* (essiccata) 16,2%, piselli* (essiccati), patate* (essiccate), salmone fresco* 5%, proteina di piselli*, proteina di patate, sughetto di pollo, lieviti* (essiccati) 2%, residuo della spremitura di pomodoro*, semi di lino* 2%, polpa di barbabietola* (essiccata), sostanze minerali*, cicoria* (essiccata) 0,5%, olio di salmone* 0,5%, grasso di pollo*, broccoli* (essiccati) 0,4%, mirtilli* (essiccati) 0,1%, glucosamina 0,04%, solfato di condroitina* 0,04%, cinorrodi* (essiccato) 0,02%, curcuma* (essiccata) 0,02%. *Naturale.",
+    "nutrition": {
+      "Proteine": "22%",
+      "Grassi": "12%",
+      "Fibra": "5%",
+      "Ceneri": "7.5%",
+      "Calcio": "0.9%",
+      "Fosforo": "0.6%",
+      "Omega 6": "3%",
+      "Omega 3": "0.8%",
+      "Energia": "3486 kcal/kg"
+    },
+    "additivi": "Vitamina A 27.000 UI/kg, Vitamina D3 1.700 UI/kg, Vitamina E 600 mg/kg, Vitamina C 175 mg/kg, Taurina 1.000 mg/kg, Rame 5,5 mg/kg, Zinco 120 mg/kg, Manganese 12 mg/kg, Iodio 3,5 mg/kg, Ferro 75 mg/kg, Selenio 0,25 mg/kg. Antiossidanti naturali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 35% + salmone fresco 5% + proteine vegetali (piselli, patate)", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, ingredienti naturali, additivi per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo vitamine, minerali, antiossidanti naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 22% · Grassi 12% · Omega 3/6 · Fosforo 0,6% · 3486 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Formula senior grain-free con pollo fresco (35%) e salmone fresco (5%) come fonti animali principali, patata dolce e piselli come carboidrati, semi di lino, cicoria, mirtilli, broccoli, glucosamina e condroitina per le articolazioni, curcuma. Proteine 22%, grassi 12%, fosforo moderato (0,6%) e 3486 kcal/kg. Senza cereali e con ingredienti naturali; adatto a cani senior, anche sterilizzati."
+  },
+
+  "5425039485164": { "aliasDi": "5425039485171" },
+  "5425039485188": { "aliasDi": "5425039485171" },
 
   "5010394005760": {
     "name": "Pedigree Dentastix Daily Fresh Dog Medium",
@@ -1366,5 +1404,112 @@
       { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 3,2% · grassi 0,9% · fibra 6,1% · 2669 kcal/kg", "badge": "ok" }
     ],
     "verdict": "Buono come snack funzionale. Formula monoproteica e monocarboidrato (aringa e patata dolce), pensata per cani adulti di taglia mini con sensibilità o intolleranze alimentari: omega-3 da olio di pesce per la pelle, fibra per la regolarità intestinale, consistenza masticabile per l’igiene dentale. Senza conservanti artificiali. Da usare come premio quotidiano in aggiunta a una dieta completa."
-  }
+  },
+  "8010276025272": {
+    "name": "Farmina Vet Life Cane Hypoallergenic Uova e Riso",
+    "brand": "Farmina",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 68,
+    "tipo": "completo",
+    "veterinario": true,
+    "kcal100g": 365,
+    "image": "images/8010276025272.jpg",
+    "suggerimenti": [
+      { "codice": "8009470081009", "nome": "Monge VetSolution Dog Dermatosis" },
+      { "codice": "3182550938785", "nome": "Royal Canin V-Diet Anallergic Small Breeds" }
+    ],
+    "ingredients": "Riso (67%), uova intere disidratate (22%), olio di pesce, cloruro di potassio, carbonato di calcio, fosfato monobicalcico, cloruro di sodio. Fonti proteiche: uova. Fonti di carboidrati: riso.",
+    "nutrition": {
+      "Proteine": "15.5%",
+      "Grassi": "13%",
+      "Fibra": "1.1%",
+      "Ceneri": "5.7%",
+      "Calcio": "0.7%",
+      "Fosforo": "0.5%",
+      "Sodio": "0.25%",
+      "Potassio": "0.6%",
+      "Magnesio": "0.045%",
+      "Omega 6": "1.5%",
+      "Omega 3": "0.6%",
+      "EPA": "0.15%",
+      "DHA": "0.23%",
+      "Energia": "3650 kcal/kg"
+    },
+    "additivi": "Vitamina A 15.000 UI/kg, Vitamina D3 900 UI/kg, Vitamina E 150 mg/kg, Vitamina C 150 mg/kg, Niacina 38 mg/kg, Acido pantotenico 15 mg/kg, Vitamina B2 7,5 mg/kg, Vitamina B6 6 mg/kg, Vitamina B1 4,5 mg/kg, Vitamina H 0,4 mg/kg, Acido folico 0,45 mg/kg, Vitamina B12 0,06 mg/kg, Cloruro di colina 2000 mg/kg, Beta-carotene 1,5 mg/kg, Chelato di zinco 970 mg/kg, Chelato di manganese 400 mg/kg, Chelato di ferro 185 mg/kg, Chelato di rame 68 mg/kg, Selenometionina 68 mg/kg, Iodato di calcio anidro 2,4 mg/kg, Taurina 1000 mg/kg. Cellulosa microcristallina. Antiossidanti naturali (tocoferoli 10 mg/kg).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Uova intere disidratate 22% come unica fonte proteica (monoproteico)", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Ingredienti limitati e chiari: riso 67%, uova 22%", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo vitamine, minerali chelati, tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 13% · Omega 3 0,6% · EPA+DHA 0,38%", "badge": "mid" }
+    ],
+    "verdict": "Alimento dietetico veterinario per la riduzione delle intolleranze alimentari: formula monoproteica (uova 22%) e monocarboidrato (riso 67%), con olio di pesce fonte di omega-3, EPA/DHA e taurina. Proteine basse (15,5%) per ridurre il potenziale allergizzante, grassi 13%. Da usare sotto indicazione del veterinario; adatto anche come supporto alla funzione trofica di cute, orecchie, occhi e sacche anali."
+  },
+  "8009470081009": {
+    "name": "Monge VetSolution Dog Dermatosis",
+    "brand": "Monge",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 70,
+    "tipo": "completo",
+    "veterinario": true,
+    "kcal100g": 390,
+    "image": "images/8009470081009.jpg",
+    "suggerimenti": [
+      { "codice": "8010276025272", "nome": "Farmina Vet Life Cane Hypoallergenic Uova e Riso" },
+      { "codice": "3182550938785", "nome": "Royal Canin V-Diet Anallergic Small Breeds" }
+    ],
+    "ingredients": "Proteina di salmone idrolizzata (23%), piselli essiccati, tapioca, patate, grasso animale (olio di anatra)*, fibra di piselli, grasso animale (olio di pollo)*, olio di pesce (olio di salmone)*, polvere di carruba, sali minerali, lievito di birra, xilo-oligosaccaridi (XOS 0,4%), Aloe vera (0,06%), prodotti e sottoprodotti della trasformazione di frutta e verdura fresca (concentrato di succo di melone – Cucumis melo cantalupensis – fonte di superossidodismutasi – 0,005%). *purificato al 99,6% e conservato con antiossidanti naturali.",
+    "nutrition": {
+      "Proteine": "23%",
+      "Grassi": "17%",
+      "Fibra": "7%",
+      "Ceneri": "6.3%",
+      "EPA + DHA": "0.84%",
+      "Acido linoleico": "4.35%"
+    },
+    "additivi": "Vitamina A 25.000 UI/kg, Vitamina D3 1.500 UI/kg, Selenio 0,1 mg/kg, Manganese 20,8 mg/kg, Rame 8,2 mg/kg, Ferro 69 mg/kg, Iodio 4 mg/kg, L-Carnitina 200 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Proteina di salmone idrolizzata 23%, fonte specifica e a basso potenziale allergenico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per proteina, fibre, XOS, aloe e melone", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali, L-carnitina)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 23% · Grassi 17% · EPA+DHA 0,84% · Acido linoleico 4,35%", "badge": "ok" }
+    ],
+    "verdict": "Alimento dietetico veterinario per dermatosi e perdita eccessiva di pelo: proteina di salmone idrolizzata (23%), grassi 17%, elevato acido linoleico (4,35%) ed EPA+DHA (0,84%) per il supporto cutaneo, XOS, Aloe vera e concentrato di melone per antiossidanti. Da usare su indicazione del veterinario, periodo di impiego raccomandato fino a 2 mesi. Formula senza cereali."
+  },
+
+  "8009470081016": { "aliasDi": "8009470081009" },
+  "3182550938785": {
+    "name": "Royal Canin V-Diet Anallergic Small Breeds",
+    "brand": "Royal Canin",
+    "animal": "cane",
+    "categoria": "crocchette",
+    "score": 65,
+    "tipo": "completo",
+    "veterinario": true,
+    "kcal100g": 385,
+    "image": "images/3182550938785.jpg",
+    "suggerimenti": [
+      { "codice": "8010276025272", "nome": "Farmina Vet Life Cane Hypoallergenic Uova e Riso" },
+      { "codice": "8009470081009", "nome": "Monge VetSolution Dog Dermatosis" }
+    ],
+    "ingredients": "Amido di mais, idrolizzato di piume a basso peso molecolare (fonte di L-aminoacidi e oligopeptidi), olio di copra, sali minerali, olio di soia, fibre vegetali, frutto-oligosaccaridi, polpa di cicoria, mono- e digliceridi di acidi palmitico e stearico esterificati con acido citrico, olio di pesce, grasso animale, farina di tagete. Fonte di proteine: idrolizzato di piume a basso peso molecolare (22,3%). Fonte di carboidrati: amido di mais (46%).",
+    "nutrition": {
+      "Proteine": "20%",
+      "Grassi": "15%",
+      "Fibra": "1.8%",
+      "Ceneri": "6.7%",
+      "Acido linoleico": "2.5%"
+    },
+    "additivi": "Vitamina A 30.000 UI/kg, Vitamina D3 1.000 UI/kg, Ferro 40 mg/kg, Iodio 3,3 mg/kg, Rame 15 mg/kg, Manganese 53 mg/kg, Zinco 144 mg/kg, Selenio 0,33 mg/kg. Antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Idrolizzato di piume a basso peso molecolare 22,3%: proteine selezionate e altamente idrolizzate", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Fonti proteiche e carboidrati indicate con percentuali; categoria di piume", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno (vitamine e minerali); 'antiossidanti' generici", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 20% · Grassi 15% · Acido linoleico 2,5%", "badge": "mid" }
+    ],
+    "verdict": "Alimento dietetico veterinario per cani adulti di piccola taglia con allergie alimentari e diete di esclusione: proteine altamente idrolizzate a basso peso molecolare (22,3%), amido di mais come carboidrato (46%), olio di copra e soia, olio di pesce, FOS e cicoria. Proteine 20% e grassi 15%. Da usare su indicazione del veterinario; non sostituisce farmaci né terapie."
+  },
+
+  "3182550938983": { "aliasDi": "3182550938785" }
 }

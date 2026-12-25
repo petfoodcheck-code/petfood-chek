@@ -1563,6 +1563,9 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     ? '<div style="text-align:center;margin-bottom:8px"><span class="badge mid">Alimento complementare</span></div>'
     : "";
   var categoriaBadge = '<div style="text-align:center;margin-bottom:8px"><span class="badge ' + (cat === "snack" ? "mid" : "ok") + '">' + categoryEmoji(p) + ' ' + categoryLabel(p) + '</span></div>';
+  var vetBadge = p.veterinario
+    ? '<div style="text-align:center;margin-bottom:8px"><span class="badge ko">🩺 Alimento dietetico veterinario</span></div>'
+    : "";
   var snackHtml = cat === "snack"
     ? '<div class="portion-box" style="background:#fff3e0;border-left-color:#e65100;color:#bf360c">🍖 <b>Snack / premio</b>: non è un pasto completo né un complementare da abbinare; va dato con moderazione (in genere non oltre il 10% delle calorie giornaliere).</div>'
     : "";
@@ -1623,6 +1626,7 @@ function renderProduct(p, sourceLabel, code, recordFlag) {
     '<div class="product-brand">' + esc(p.brand || "Marca sconosciuta") + (p.animal ? ' · per ' + (p.animal === "cane" ? "🐶 cane" : "🐱 gatto") : "") + '</div>' +
     (sourceLabel ? '<div class="source-tag">Fonte: ' + esc(sourceLabel) + '</div>' : "") +
     tipoBadge +
+    vetBadge +
     categoriaBadge +
     '<div class="verdict" style="border-color:' + color + '">' + esc(p.verdict) + '</div>' +
     criteriaHtml +
