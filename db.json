@@ -1157,6 +1157,7 @@
   },
 
   "8059006658007": { "aliasDi": "8059006657994" },
+
   "0052742038797": {
     "name": "Hill's Prescription Diet Derm Complete Mini",
     "brand": "Hill's",
@@ -1263,5 +1264,104 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 17,3% · Grassi 14% · Omega 6 3,8% · basso fosforo (0,56%)", "badge": "ok" }
     ],
     "verdict": "Nella media. Formula per cani maturi di taglia piccola/mini (da 7 anni): pollo e tacchino disidratati (11%), minerali bilanciati per cuore, reni e vescica (fosforo 0,56%, sodio 0,23%), ActivBiome+ con fibre prebiotiche, Omega-6 (3,8%) e vitamina E per cute e mantello, senza conservanti, coloranti o aromi artificiali. Base cerealicola importante (frumento, riso, mais, orzo, avena) e proteine al 17,3%: adatto alla fase matura ma non premium per qualità proteica."
+  },
+  "5010394005760": {
+    "name": "Pedigree Dentastix Daily Fresh Dog Medium",
+    "brand": "Pedigree",
+    "animal": "cane",
+    "categoria": "snack",
+    "score": 45,
+    "tipo": "complementare",
+    "kcal100g": 308,
+    "image": "images/5010394005760.jpg",
+    "suggerimenti": [
+      { "codice": "8010276043085", "nome": "Farmina Vet Life Treat Hypo Adult Mini Pesce & Patate" },
+      { "codice": "8010276043542", "nome": "Farmina Vet Life Treat Hypo Adult Mini Maiale & Patate" }
+    ],
+    "ingredients": "Cereali, sottoprodotti di origine vegetale (di cui 0,2% estratto di tè verde deteinato e 0,03% olio di eucalipto), sostanze minerali (di cui 2,3% tripolifosfato di sodio), carni e derivati, oli e grassi.",
+    "nutrition": {
+      "Proteine": "7.7%",
+      "Grassi": "1.3%",
+      "Fibra": "0.7%",
+      "Ceneri": "5.4%",
+      "Umidità": "16.2%",
+      "Energia": "308 kcal/100g"
+    },
+    "additivi": "Vitamina E 1.365 mg/kg, Solfato di zinco eptaidrato 830 mg/kg, aromatizzante 36,3 mg/kg. Coloranti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici, cereali in testa", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; additivo 'aromatizzante' non specificato", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Coloranti dichiarati; aromatizzante generico", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack dentale: proteine 7,7% · grassi 1,3% · basso contenuto di grassi", "badge": "mid" }
+    ],
+    "verdict": "Snack dentale per cani di taglia media: aiuta a ridurre la placca e il tartaro grazie alla masticazione e al tripolifosfato di sodio, con estratto di tè verde e olio di eucalipto per l’alito. Basso contenuto di grassi e senza zuccheri aggiunti, ma tra gli ingredienti ci sono cereali, carni e derivati generici e coloranti dichiarati. Da usare come premio occasionale, non come pasto."
+  },
+
+  "5998749144534": { "aliasDi": "5010394005760" },
+  "8010276043542": {
+    "name": "Farmina Vet Life Treat Hypo Adult Mini Maiale & Patate",
+    "brand": "Farmina",
+    "animal": "cane",
+    "categoria": "snack",
+    "score": 70,
+    "tipo": "complementare",
+    "kcal100g": 267,
+    "image": "images/8010276043542.jpg",
+    "suggerimenti": [
+      { "codice": "8010276043085", "nome": "Farmina Vet Life Treat Hypo Adult Mini Pesce & Patate" },
+      { "codice": "5010394005760", "nome": "Pedigree Dentastix Daily Fresh Dog Medium" }
+    ],
+    "ingredients": "Ortaggi (patata dolce 65%), pesci e sottoprodotti dei pesci (proteina di aringa disidratata 6%, proteina di pesce idrolizzata 4%), sostanze minerali, olio di pesce.",
+    "nutrition": {
+      "Proteine": "3.2%",
+      "Grassi": "0.9%",
+      "Fibra": "6.1%",
+      "Ceneri": "7.1%",
+      "Umidità": "14%",
+      "Omega 6": "0.05%",
+      "Omega 3": "0.10%",
+      "Energia": "2669 kcal/kg"
+    },
+    "additivi": "Vitamina E 600 mg/kg, Zinco 200 mg/kg, gomma di guar, cellulosa microcristallina, carbossimetilcellulosa, estratti di tocoferolo da oli vegetali 10 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Aringa disidratata + proteina di pesce idrolizzata, monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, ingredienti limitati", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali, vitamina E, zinco)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 3,2% · grassi 0,9% · fibra 6,1% · 2669 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono come snack funzionale. Formula monoproteica e monocarboidrato (aringa e patata dolce), pensata per cani adulti di taglia mini con sensibilità o intolleranze alimentari: omega-3 da olio di pesce per la pelle, fibra per la regolarità intestinale, consistenza masticabile per l’igiene dentale. Senza conservanti artificiali. Da usare come premio quotidiano in aggiunta a una dieta completa."
+  },
+  "8010276043085": {
+    "name": "Farmina Vet Life Treat Hypo Adult Mini Pesce & Patate",
+    "brand": "Farmina",
+    "animal": "cane",
+    "categoria": "snack",
+    "score": 70,
+    "tipo": "complementare",
+    "kcal100g": 267,
+    "image": "images/8010276043085.jpg",
+    "suggerimenti": [
+      { "codice": "8010276043542", "nome": "Farmina Vet Life Treat Hypo Adult Mini Maiale & Patate" },
+      { "codice": "5010394005760", "nome": "Pedigree Dentastix Daily Fresh Dog Medium" }
+    ],
+    "ingredients": "Ortaggi (patata dolce 65%), pesci e sottoprodotti dei pesci (proteina di aringa disidratata 6%, proteina di pesce idrolizzata 4%), sostanze minerali, olio di pesce.",
+    "nutrition": {
+      "Proteine": "3.2%",
+      "Grassi": "0.9%",
+      "Fibra": "6.1%",
+      "Ceneri": "7.1%",
+      "Umidità": "14%",
+      "Omega 6": "0.05%",
+      "Omega 3": "0.10%",
+      "Energia": "2669 kcal/kg"
+    },
+    "additivi": "Vitamina E 600 mg/kg, Zinco 200 mg/kg, gomma di guar, cellulosa microcristallina, carbossimetilcellulosa, estratti di tocoferolo da oli vegetali 10 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Aringa disidratata + proteina di pesce idrolizzata, monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, ingredienti limitati", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali, vitamina E, zinco)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 3,2% · grassi 0,9% · fibra 6,1% · 2669 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono come snack funzionale. Formula monoproteica e monocarboidrato (aringa e patata dolce), pensata per cani adulti di taglia mini con sensibilità o intolleranze alimentari: omega-3 da olio di pesce per la pelle, fibra per la regolarità intestinale, consistenza masticabile per l’igiene dentale. Senza conservanti artificiali. Da usare come premio quotidiano in aggiunta a una dieta completa."
   }
 }
