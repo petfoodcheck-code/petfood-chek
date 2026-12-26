@@ -1413,10 +1413,22 @@ function renderCompare() {
     area.innerHTML = '<div class="empty">Nessun prodotto nel confronto.<br>Aggiungi prodotti con "➕ Confronta" dalla scheda prodotto o dai Salvati.</div>';
     return;
   }
+
+  // 1) Trova il punteggio più alto
+  var bestScore = null;
+  compareList.forEach(function(rec) {
+    var s = rec.product && rec.product.score;
+    if (s != null && !isNaN(s)) {
+      if (bestScore === null || Number(s) > bestScore) bestScore = Number(s);
+    }
+  });
+
+  // 2) Griglia dei prodotti
   var html = '<div class="compare-grid">';
   compareList.forEach(function(rec) {
     var p = rec.product || {};
     var cls = scoreCls(p.score);
+    var isBest = (bestScore !== null && p.score != null && Number(p.score) === bestScore);
     var crit = (p.criteria || []).map(function(c) {
       return '<div class="compare-crit"><span>' + esc(c.label) + '</span><span class="badge ' + c.badge + '">' + esc(c.value) + '</span></div>';
     }).join("");
@@ -1426,10 +1438,12 @@ function renderCompare() {
         }).join("")
       : '<span style="color:#999">—</span>';
     var scFont = p.score != null ? "20px" : "14px";
-    html += '<div class="compare-col">' +
+    var colStyle = isBest ? ' style="border:2px solid #43a047;box-shadow:0 0 0 2px rgba(67,160,71,.15)"' : "";
+    html += '<div class="compare-col"' + colStyle + '>' +
+      (isBest ? '<div style="text-align:center;margin-bottom:4px"><span class="badge ok">🥇 Migliore</span></div>' : "") +
       '<div class="score-circle ' + cls + '" style="width:54px;height:54px;font-size:' + scFont + ';margin:0 auto 6px">' + esc(scoreText(p.score)) + '</div>' +
       '<div class="product-name" style="font-size:11.5px">' + esc(p.name || "Prodotto") + '</div>' +
-      '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + categoryEmoji(p) + ' ' + esc(p.brand || "") + '</div>' +
+      '<div class="product-brand" style="font-size:10px;margin-bottom:4px">' + esc(p.brand || "") + '</div>' +
       '<div style="text-align:center"><button class="mini-btn" onclick="removeCompare(\'' + esc(rec.code) + '\')">✕ Rimuovi</button></div>' +
       '<div class="compare-section"><b>Criteri</b>' + crit + '</div>' +
       '<div class="compare-section"><b>Nutrizione</b>' + nutr + '</div>' +
@@ -1437,6 +1451,55 @@ function renderCompare() {
     '</div>';
   });
   html += '</div>';
+
+  // 3) Differenze principali
+  var rows = "";
+
+  // 3a) Scarto di punteggio
+  var scores = compareList.map(function(rec) {
+    var s = rec.product && rec.product.score;
+    return (s != null && !isNaN(s)) ? Number(s) : null;
+  }).filter(function(s) { return s !== null; });
+  if (scores.length > 1) {
+    var maxS = Math.max.apply(null, scores);
+    var minS = Math.min.apply(null, scores);
+    if (maxS > minS) {
+      rows += '<div class="criterion" style="font-size:12px"><span>Differenza di punteggio</span><span style="font-weight:700;color:#bf360c">' + (maxS - minS) + ' punti</span></div>';
+    }
+  }
+
+  // 3b) Per ogni criterio, chi ha il badge migliore
+  var labels = [];
+  compareList.forEach(function(rec) {
+    var p = rec.product || {};
+    (p.criteria || []).forEach(function(c) {
+      if (labels.indexOf(c.label) === -1) labels.push(c.label);
+    });
+  });
+  labels.forEach(function(label) {
+    var bestVal = 0;
+    var bestNames = [];
+    compareList.forEach(function(rec) {
+      var p = rec.product || {};
+      var c = (p.criteria || []).filter(function(x) { return x.label === label; })[0];
+      if (!c) return;
+      var w = c.badge === "ok" ? 3 : c.badge === "mid" ? 2 : c.badge === "ko" ? 1 : 0;
+      var nm = p.name || rec.code;
+      if (w > bestVal) { bestVal = w; bestNames = [nm]; }
+      else if (w === bestVal && w > 0) { bestNames.push(nm); }
+    });
+    if (bestNames.length) {
+      rows += '<div class="criterion" style="font-size:12px"><span>' + esc(label) + '</span><span style="font-weight:700;color:#1b5e20;text-align:right">' + esc(bestNames.join(", ")) + '</span></div>';
+    }
+  });
+
+  if (rows) {
+    html += '<div style="margin-top:12px;padding:12px;background:#fafafa;border-radius:12px;border-left:4px solid #e65100">' +
+      '<h4 style="font-size:12.5px;color:#bf360c;margin-bottom:6px">🔍 Differenze principali</h4>' +
+      rows +
+    '</div>';
+  }
+
   area.innerHTML = html;
 }
 
