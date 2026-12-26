@@ -147,6 +147,9 @@
   .modal-hint { font-size: 10.5px; color: #777; line-height: 1.4; margin-top: 10px; }
   .modal-hint a { color: #e65100; }
   #catalogSearch { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ffcc80; font-size: 14px; background: #fff; margin-bottom: 10px; }
+  .cat-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .cat-filter { width: auto; padding: 6px 10px; font-size: 12px; font-weight: 700; border-radius: 20px; background: #fff3e0; color: #e65100; border: 1px solid #ffcc80; cursor: pointer; margin: 0; }
+  .cat-filter.active { background: #e65100; color: #fff; border-color: #e65100; }
 </style>
 </head>
 <body>
@@ -201,12 +204,19 @@
     <div class="card" id="result"></div>
   </div>
 
-    <div class="content" id="tab1">
+      <div class="content" id="tab1">
     <p style="font-size:12px;color:#666;margin-bottom:10px">Prodotti archiviati (da db.json):</p>
     <input type="text" id="catalogSearch" placeholder="🔍 Cerca per nome o marca..." oninput="renderCatalog()">
+    <div class="cat-filters">
+      <button class="cat-filter" data-cat="tutte" onclick="changeCatalogCat('tutte', this)">Tutte</button>
+      <button class="cat-filter" data-cat="crocchette" onclick="changeCatalogCat('crocchette', this)">🥣 Crocchette</button>
+      <button class="cat-filter" data-cat="umido" onclick="changeCatalogCat('umido', this)">🥫 Umido</button>
+      <button class="cat-filter" data-cat="snack" onclick="changeCatalogCat('snack', this)">🍖 Snack</button>
+    </div>
     <select id="catalogSort" onchange="changeCatalogSort(this.value)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ffcc80;font-size:14px;background:#fff;margin-bottom:10px">
       <option value="nome">Ordina per: Nome (A → Z)</option>
       <option value="punteggio">Ordina per: Punteggio (alto → basso)</option>
+      <option value="preferiti">Ordina per: Preferiti prima</option>
       <option value="codice">Ordina per: Codice a barre</option>
     </select>
     <div id="catalog"></div>
@@ -507,6 +517,8 @@ try { activePetId = localStorage.getItem("pfc_active_pet") || null; } catch (e) 
 var savedView = "fav";
 var catalogSort = "nome";
 try { catalogSort = localStorage.getItem("pfc_catalog_sort") || "nome"; } catch (e) {}
+var catalogCat = "tutte";
+try { catalogCat = localStorage.getItem("pfc_catalog_cat") || "tutte"; } catch (e) {}
 
 var html5Qr = null;
 var scanning = false;
@@ -1348,6 +1360,14 @@ function changeCatalogSort(v) {
   try { localStorage.setItem("pfc_catalog_sort", v); } catch (e) {}
   renderCatalog();
 }
+function changeCatalogCat(cat, btn) {
+  catalogCat = cat;
+  try { localStorage.setItem("pfc_catalog_cat", cat); } catch (e) {}
+  document.querySelectorAll(".cat-filter").forEach(function(b) {
+    b.classList.toggle("active", b.getAttribute("data-cat") === cat);
+  });
+  renderCatalog();
+}
 function switchSavedView(view) {
   savedView = view;
   document.getElementById("subFav").classList.toggle("active", view === "fav");
@@ -1922,18 +1942,30 @@ async function renderCatalog() {
   var searchEl = document.getElementById("catalogSearch");
   var q = searchEl ? normText(searchEl.value.trim()) : "";
 
-  var codes = Object.keys(DB).filter(function(code) {
+    var codes = Object.keys(DB).filter(function(code) {
     var p = DB[code];
     if (p.animal !== animal) return false;
+    if (catalogCat !== "tutte" && getCategory(p) !== catalogCat) return false;
     if (!q) return true;
     return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
   });
 
-    if (catalogSort === "punteggio") {
+      if (catalogSort === "punteggio") {
     codes.sort(function(a, b) {
       var sa = (DB[a].score != null && !isNaN(DB[a].score)) ? Number(DB[a].score) : -1;
       var sb = (DB[b].score != null && !isNaN(DB[b].score)) ? Number(DB[b].score) : -1;
       return sb - sa;
+    });
+  } else if (catalogSort === "preferiti") {
+    codes.sort(function(a, b) {
+      var fa = isFavorite(a) ? 0 : 1;
+      var fb = isFavorite(b) ? 0 : 1;
+      if (fa !== fb) return fa - fb;
+      var na = normText(DB[a].name || "");
+      var nb = normText(DB[b].name || "");
+      if (na < nb) return -1;
+      if (na > nb) return 1;
+      return 0;
     });
   } else if (catalogSort === "codice") {
     codes.sort(function(a, b) {
@@ -2481,6 +2513,9 @@ loadAdminState();
 initPets();
 var selSort = document.getElementById("catalogSort");
 if (selSort) selSort.value = catalogSort;
+document.querySelectorAll(".cat-filter").forEach(function(b) {
+  b.classList.toggle("active", b.getAttribute("data-cat") === catalogCat);
+});
 renderPendingDB();
 loadDB().catch(function(e) { console.error("DB non caricato:", e); });
 </script>
