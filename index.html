@@ -302,19 +302,6 @@
       <button class="secondary" onclick="copyContactEmail()">📋 Copia indirizzo email</button>
     </div>
 
-    <div style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
-      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">🔒 Area amministratore</h3>
-      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Inserisci il PIN per sbloccare le funzioni di gestione DB locale.</p>
-      <div id="adminPinBox">
-        <input type="password" id="adminPinInput" placeholder="PIN" style="width:100%;padding:9px;border-radius:8px;border:1px solid #ffcc80;font-size:13px;margin-bottom:6px">
-        <button onclick="unlockAdmin()">🔓 Sblocca</button>
-      </div>
-      <div id="adminUnlockedBox" style="display:none">
-        <p style="font-size:12px;color:#1b5e20;margin-bottom:6px">✅ Area sbloccata su questo dispositivo.</p>
-        <button class="secondary" onclick="lockAdmin()">🔒 Blocca</button>
-      </div>
-    </div>
-
     <div id="pendingDBBox" style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100;display:none">
       <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">🗂️ Il mio DB locale</h3>
       <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Prodotti salvati sul telefono e pronti per essere aggiunti a db.json. Esporta il file aggiornato e caricalo su GitHub.</p>
@@ -329,6 +316,18 @@
       <button onclick="exportUserData()" style="margin-top:0">📤 Esporta dati</button>
       <button class="secondary" onclick="triggerImportData()">📥 Importa dati</button>
       <input type="file" id="importFileInput" accept="application/json,.json" style="display:none" onchange="importUserData(event)">
+    </div>
+
+<div style="margin-top:12px;padding:14px;background:#fff3e0;border-radius:12px;border-left:4px solid #e65100">
+      <h3 style="font-size:14px;color:#e65100;margin-bottom:6px">🔒 Area amministratore</h3>
+      <p style="font-size:12px;color:#444;line-height:1.5;margin-bottom:8px">Inserisci il PIN per sbloccare le funzioni di gestione DB locale.</p>
+      <div id="adminPinBox">
+        <input type="password" id="adminPinInput" placeholder="PIN" style="width:100%;padding:9px;border-radius:8px;border:1px solid #ffcc80;font-size:13px;margin-bottom:6px">
+        <button onclick="unlockAdmin()">🔓 Sblocca</button>
+      </div>
+      <div id="adminUnlockedBox" style="display:none">
+        <p style="font-size:12px;color:#1b5e20;margin-bottom:6px">✅ Area sbloccata su questo dispositivo.</p>
+        <button class="secondary" onclick="lockAdmin()">🔒 Blocca</button>
     </div>
   </div>
 </div>
