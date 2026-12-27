@@ -1727,7 +1727,98 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 0,8% · Umidità 85% · taurina non quantificata", "badge": "mid" }
     ],
     "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e manzo 4,7% come fonti specifiche, riso 1,5%. Proteine 12% e grassi 0,8% su umidità 85%: sul secco le proteine sono elevate (~80%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+  "8005852172761": {
+    "name": "Schesir Complete Nutrition Tonnetto con Spigola in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852172761.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, spigola 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12.5%",
+      "Grassi": "1%",
+      "Fibra": "0.5%",
+      "Ceneri": "0.8%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + spigola 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e spigola; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12,5% · Grassi 1% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e spigola 6% come fonti specifiche, riso 1,5%, con taurina, vitamine A/E e omega-3/6 (valori non indicati). Proteine 12,5% e grassi 1% su umidità 85%: sul secco le proteine sono elevate (~83%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+  "8005852122131": {
+    "name": "Schesir Tonnetto con Carote in Gelatina",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 68,
+    "tipo": "complementare",
+    "image": "images/8005852122131.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, carote 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "1%",
+      "Fibra": "0.5%",
+      "Ceneri": "0.8%",
+      "Umidità": "85%"
+    },
+    "additivi": "Nessun additivo dichiarato. Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + carote 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e carote", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Alimento complementare: proteine 12% · grassi 1% · umidità 85%", "badge": "mid" }
+    ],
+    "verdict": "Buono come complemento. Veri filetti di tonnetto (51%) con carote (6%) e riso (1,5%), senza conservanti né coloranti aggiunti. Proteine 12% e grassi 1% su umidità 85%: buon apporto proteico, ma essendo un alimento complementare va abbinato a crocchette o a un umido completo."
+  },
+
+  "8005852172839": { "aliasDi": "8005852122131" },
+
+  "8005852750150": {
+    "name": "Schesir Complete Nutrition Salmone in Brodo",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 72,
+    "tipo": "completo",
+    "image": "images/8005852750150.jpg",
+    "suggerimenti": [
+      { "codice": "8005852172761", "nome": "Schesir Complete Nutrition Tonnetto con Spigola" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Salmone 55%, riso 1,5%, olio di girasole raffinato 2%, minerali.",
+    "nutrition": {
+      "Proteine": "11%",
+      "Grassi": "2.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "84%",
+      "Taurina": "500 mg/kg"
+    },
+    "additivi": "Zinco 22 mg/kg, Ferro 13,5 mg/kg, Manganese 1,2 mg/kg, Rame 1 mg/kg, Iodio 0,2 mg/kg, Vitamina A 14.500 UI/kg, Cloruro di colina 900 mg/kg, Taurina 500 mg/kg, Vitamina B3 96 mg/kg, Vitamina E 48 mg/kg, Vitamina B1 38 mg/kg, Vitamina B5 20 mg/kg, Vitamina B6 11,5 mg/kg, Vitamina B2 7 mg/kg, Vitamina B9 1,9 mg/kg, Vitamina B7 0,1 mg/kg, Vitamina B12 0,02 mg/kg. Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone 55% come primo ingrediente, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 11% · Grassi 2,5% · Umidità 84% · Taurina 500 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: salmone 55% come primo ingrediente, riso 1,5%, olio di girasole e minerali. Proteine 11% e grassi 2,5% su umidità 84%: sul secco le proteine sono elevate (~69%) e i grassi contenuti. Taurina 500 mg/kg, sotto la soglia consigliata di 1000 mg/kg. Senza conservanti né coloranti aggiunti."
   }
-
-
 }
