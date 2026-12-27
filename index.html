@@ -2118,9 +2118,8 @@ async function renderCatalog() {
     if (p.animal !== animal) return false;
     if (catalogCat !== "tutte" && getCategory(p) !== catalogCat) return false;
     if (!q) return true;
-    var tokens = q.split(/\s+/).filter(function(t) { return t.length > 0; });
-    var hay = normText((p.name || "") + " " + (p.brand || ""));
-    return tokens.every(function(t) { return hay.indexOf(t) !== -1; });
+    return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
+  });
 
       if (catalogSort === "punteggio") {
     codes.sort(function(a, b) {
