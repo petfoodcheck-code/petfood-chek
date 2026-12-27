@@ -182,14 +182,24 @@
     <p class="animal-hint" id="animalHint">Scegli un animale per iniziare!</p>
 
     <h3 class="section-title">Cosa vuoi fare?</h3>
-    <button class="action-btn" onclick="openScannerPanel()">📷 SCANSIONA UN PRODOTTO</button>
+        <button class="action-btn" onclick="openScannerPanel()">📷 SCANSIONA UN PRODOTTO</button>
     <button class="action-btn outline" onclick="openManualPanel()">🔍 Cerca un alimento</button>
+    <button class="action-btn outline" onclick="openNameSearchPanel()">🔎 Cerca per nome</button>
 
     <div id="manualPanel" class="panel-hidden">
       <div class="manual" style="margin-top:12px">
         <label>Inserisci il codice a barre manualmente:</label>
         <input type="text" id="barcodeInput" placeholder="Es. 8001234567890" onkeydown="if(event.key==='Enter'){event.preventDefault();lookupBarcode();}">
         <button onclick="lookupBarcode()">🔍 Cerca</button>
+      </div>
+    </div>
+
+    <div id="nameSearchPanel" class="panel-hidden">
+      <div class="manual" style="margin-top:12px">
+        <label>Cerca per nome (database locale + Open Pet Food Facts):</label>
+        <input type="text" id="nameSearchInput" placeholder="Es. Schesir pollo" onkeydown="if(event.key==='Enter'){event.preventDefault();searchByName();}">
+        <button onclick="searchByName()">🔍 Cerca per nome</button>
+        <div id="nameSearchResults" style="margin-top:10px"></div>
       </div>
     </div>
 
@@ -1051,11 +1061,107 @@ function closeScannerModal() {
 
 function openManualPanel() {
   closeScannerModal();
+  var np = document.getElementById("nameSearchPanel");
+  if (np) { np.classList.add("panel-hidden"); np.classList.remove("panel-visible"); }
   var mp = document.getElementById("manualPanel");
   mp.classList.remove("panel-hidden");
   mp.classList.add("panel-visible");
   var inp = document.getElementById("barcodeInput");
   if (inp) inp.focus();
+}
+function openNameSearchPanel() {
+  closeScannerModal();
+  var mp = document.getElementById("manualPanel");
+  if (mp) { mp.classList.add("panel-hidden"); mp.classList.remove("panel-visible"); }
+  var np = document.getElementById("nameSearchPanel");
+  if (!np) return;
+  np.classList.remove("panel-hidden");
+  np.classList.add("panel-visible");
+  var inp = document.getElementById("nameSearchInput");
+  if (inp) inp.focus();
+}
+
+function showProductFromSearch(code) {
+  document.getElementById("barcodeInput").value = code;
+  switchTab(0);
+  var p = lookupBarcode(code);
+  if (p && p.then) {
+    p.then(function() {
+      var r = document.getElementById("result");
+      if (r) { try { r.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) {} }
+    });
+  }
+}
+
+async function searchByName() {
+  var q = (document.getElementById("nameSearchInput").value || "").trim();
+  var resultsEl = document.getElementById("nameSearchResults");
+  if (!resultsEl) return;
+  if (!q) {
+    resultsEl.innerHTML = '<div class="empty">Inserisci un nome (es. Schesir pollo).</div>';
+    return;
+  }
+
+  try { await loadDB(); } catch (e) {}
+  var qNorm = normText(q);
+  var localResults = Object.keys(DB).filter(function(code) {
+    var p = DB[code];
+    if (!p) return false;
+    return normText(p.name || "").indexOf(qNorm) !== -1 || normText(p.brand || "").indexOf(qNorm) !== -1;
+  });
+
+  var localCodes = {};
+  localResults.forEach(function(c) { localCodes[String(c).replace(/^0+/, "")] = true; });
+
+  function resultItem(code, name, brand, imgUrl, extraRight) {
+    var img = imgUrl
+      ? '<img src="' + esc(imgUrl) + '" alt="" style="width:44px;height:44px;object-fit:contain;border-radius:6px;background:#fff;flex-shrink:0" onerror="this.style.display=\'none\'">'
+      : '<span style="width:44px;height:44px;display:inline-block;flex-shrink:0"></span>';
+    return '<div class="cat-item" onclick="showProductFromSearch(\'' + esc(code) + '\')">' +
+      img +
+      '<div style="flex:1;margin-left:8px;min-width:0"><b>' + esc(name) + '</b><br><span style="color:#888;font-size:11px">' + esc(brand || "") + '</span></div>' +
+      (extraRight || "") +
+    '</div>';
+  }
+
+  var html = "";
+  if (localResults.length) {
+    html += '<p style="font-size:11px;color:#1b5e20;font-weight:700;margin:4px 0 6px">✅ Nel database PetFood Check (' + localResults.length + ')</p>';
+    html += localResults.map(function(code) {
+      var p = DB[code];
+      var cls = scoreCls(p.score);
+      return resultItem(code, p.name, (p.brand || "") + " · " + categoryEmoji(p), p.image, '<span class="cat-score ' + cls + '" style="margin-left:6px">' + esc(scoreText(p.score)) + '</span>');
+    }).join("");
+  }
+
+  html += '<p style="font-size:11px;color:#666;font-weight:700;margin:12px 0 6px">🌐 Ricerca in Open Pet Food Facts…</p>';
+  resultsEl.innerHTML = html;
+
+  try {
+    var url = "https://world.openpetfoodfacts.org/cgi/search.pl?search_terms=" + encodeURIComponent(q) + "&search_simple=1&action=process&json=1&page_size=15&fields=code,product_name,brands,image_front_small_url";
+    var res = await fetch(url);
+    var data = await res.json();
+    var products = (data && data.products) || [];
+    var online = products.filter(function(p) {
+      if (!p || !p.code || !p.product_name) return false;
+      var nc = String(p.code).replace(/^0+/, "");
+      if (localCodes[nc]) return false;
+      return true;
+    });
+
+    if (!online.length) {
+      html += '<div class="empty">Nessun altro risultato online.</div>';
+    } else {
+      html += '<p style="font-size:11px;color:#666;font-weight:700;margin:6px 0 6px">🌐 Su Open Pet Food Facts (' + online.length + ')</p>';
+      html += online.map(function(p) {
+        return resultItem(p.code, p.product_name, p.brands || "", p.image_front_small_url, '<span style="font-size:11px;color:#e65100;margin-left:6px">Apri →</span>');
+      }).join("");
+    }
+  } catch (e) {
+    html += '<div class="empty">⚠️ Ricerca online non raggiungibile. Riprova.</div>';
+  }
+
+  resultsEl.innerHTML = html;
 }
 
 function editScannedCode(code) {
