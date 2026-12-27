@@ -1513,5 +1513,221 @@
     "verdict": "Alimento dietetico veterinario per cani adulti di piccola taglia con allergie alimentari e diete di esclusione: proteine altamente idrolizzate a basso peso molecolare (22,3%), amido di mais come carboidrato (46%), olio di copra e soia, olio di pesce, FOS e cicoria. Proteine 20% e grassi 15%. Da usare su indicazione del veterinario; non sostituisce farmaci né terapie."
   },
 
-  "3182550938983": { "aliasDi": "3182550938785" }
+  "3182550938983": { "aliasDi": "3182550938785" },
+
+  "8005852750044": {
+    "name": "Schesir Complete Nutrition Tonnetto con Gamberetti in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852750044.jpg",
+    "suggerimenti": [
+      { "codice": "8005852172709", "nome": "Schesir Complete Nutrition Tonnetto con Alicette" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, gamberetti 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "0.8%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + gamberetti 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e gamberetti; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 0,8% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e gamberetti 6% come fonti specifiche, riso 1,5%, con taurina, vitamine A/E e omega-3/6 (valori non indicati in etichetta). Proteine 12% e grassi 0,8% su umidità 85%: sul secco le proteine sono elevate (~80%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+  "8005852273598": { "aliasDi": "8005852750044" },
+
+  "8005852172709": {
+    "name": "Schesir Complete Nutrition Tonnetto con Alicette in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 76,
+    "tipo": "completo",
+    "image": "images/8005852172709.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, alicette 4%, riso 1,5%, olio di girasole raffinato, minerali.",
+    "nutrition": {
+      "Proteine": "13%",
+      "Grassi": "2.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "82%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + alicette 4%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e alicette; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 2,5% · Umidità 82% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e alicette 4% come fonti specifiche, riso 1,5%, olio di girasole e minerali. Proteine 13% e grassi 2,5% su umidità 82%: sul secco le proteine sono elevate (~72%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+  "8005852750037": { "aliasDi": "8005852172709" },
+
+  "8005852172747": {
+    "name": "Schesir Complete Nutrition Tonnetto con Orata in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852172747.jpg",
+    "suggerimenti": [
+      { "codice": "8005852172709", "nome": "Schesir Complete Nutrition Tonnetto con Alicette" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, orata 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12.5%",
+      "Grassi": "1%",
+      "Fibra": "0.5%",
+      "Ceneri": "0.8%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + orata 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e orata; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12,5% · Grassi 1% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e orata 6% come fonti specifiche, riso 1,5%. Proteine 12,5% e grassi 1% su umidità 85%: sul secco le proteine sono elevate (~83%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+    "8005852172815": {
+    "name": "Schesir Complete Nutrition Tonnetto con Pesce Azzurro in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852172815.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, pesce azzurro 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12.5%",
+      "Grassi": "1%",
+      "Fibra": "0.5%",
+      "Ceneri": "0.8%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + pesce azzurro 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e pesce azzurro; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12,5% · Grassi 1% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e pesce azzurro 6% come fonti specifiche, riso 1,5%, con taurina, vitamine A/E e omega-3/6 (valori non indicati). Proteine 12,5% e grassi 1% su umidità 85%: sul secco le proteine sono elevate (~83%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  }
+
+  "8005852750020": {
+    "name": "Schesir Complete Nutrition Tonnetto con Prosciutto in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852750020.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750075", "nome": "Schesir Complete Nutrition Tonnetto con Manzo" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, prosciutto 6%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "0.8%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + prosciutto 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e prosciutto; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 0,8% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e prosciutto 6% come fonti specifiche, riso 1,5%, con taurina, vitamine A/E e omega-3/6 (valori non indicati). Proteine 12% e grassi 0,8% su umidità 85%: sul secco le proteine sono elevate (~80%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+  "8005852750068": {
+    "name": "Schesir Complete Nutrition Tonnetto con Surimi in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 72,
+    "tipo": "completo",
+    "image": "images/8005852750068.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, surimi 5% (preparazione a base di Nemipterus spp), riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "0.8%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + surimi 5% (Nemipterus spp), fonte specifica ma processata", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare; surimi con specie indicata, additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 0,8% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti: tonnetto 51% e surimi 5% (preparazione a base di Nemipterus spp), riso 1,5%. Proteine 12% e grassi 0,8% su umidità 85%: sul secco le proteine sono elevate (~80%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Il surimi è una preparazione lavorata: qualità inferiore rispetto a carne o pesce fresco, ma la base di tonnetto resta buona. Taurina non quantificata."
+  },
+
+  "8005852750075": {
+    "name": "Schesir Complete Nutrition Tonnetto con Manzo in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 75,
+    "tipo": "completo",
+    "image": "images/8005852750075.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750020", "nome": "Schesir Complete Nutrition Tonnetto con Prosciutto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, manzo 4,7%, riso 1,5%.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "0.8%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "85%"
+    },
+    "additivi": "Taurina, vitamine A ed E, acidi grassi Omega-3 e Omega-6 (valori non specificati). Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + manzo 4,7%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e manzo; additivi senza valori", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 0,8% · Umidità 85% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e manzo 4,7% come fonti specifiche, riso 1,5%. Proteine 12% e grassi 0,8% su umidità 85%: sul secco le proteine sono elevate (~80%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina non quantificata: verificare in etichetta."
+  },
+
+
 }
