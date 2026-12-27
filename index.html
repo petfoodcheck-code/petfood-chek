@@ -1104,10 +1104,12 @@ async function searchByName() {
 
   try { await loadDB(); } catch (e) {}
   var qNorm = normText(q);
+  var tokens = qNorm.split(/\s+/).filter(function(t) { return t.length > 0; });
   var localResults = Object.keys(DB).filter(function(code) {
     var p = DB[code];
     if (!p) return false;
-    return normText(p.name || "").indexOf(qNorm) !== -1 || normText(p.brand || "").indexOf(qNorm) !== -1;
+    var hay = normText((p.name || "") + " " + (p.brand || ""));
+    return tokens.every(function(t) { return hay.indexOf(t) !== -1; });
   });
 
   var localCodes = {};
@@ -2116,8 +2118,9 @@ async function renderCatalog() {
     if (p.animal !== animal) return false;
     if (catalogCat !== "tutte" && getCategory(p) !== catalogCat) return false;
     if (!q) return true;
-    return normText(p.name).indexOf(q) !== -1 || normText(p.brand).indexOf(q) !== -1;
-  });
+    var tokens = q.split(/\s+/).filter(function(t) { return t.length > 0; });
+    var hay = normText((p.name || "") + " " + (p.brand || ""));
+    return tokens.every(function(t) { return hay.indexOf(t) !== -1; });
 
       if (catalogSort === "punteggio") {
     codes.sort(function(a, b) {
