@@ -1820,5 +1820,35 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 11% · Grassi 2,5% · Umidità 84% · Taurina 500 mg/kg", "badge": "mid" }
     ],
     "verdict": "Buono. Alimento umido completo per gatti adulti: salmone 55% come primo ingrediente, riso 1,5%, olio di girasole e minerali. Proteine 11% e grassi 2,5% su umidità 84%: sul secco le proteine sono elevate (~69%) e i grassi contenuti. Taurina 500 mg/kg, sotto la soglia consigliata di 1000 mg/kg. Senza conservanti né coloranti aggiunti."
+  },
+  "8005852750051": {
+    "name": "Schesir Complete Nutrition Tonnetto con Pollo in Jelly",
+    "brand": "Schesir",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 73,
+    "tipo": "completo",
+    "image": "images/8005852750051.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonnetto 51%, pollo 4%, riso 1,5%, olio di girasole raffinato 2%, minerali.",
+    "nutrition": {
+      "Proteine": "13%",
+      "Grassi": "2.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "0.5%",
+      "Umidità": "82%",
+      "Taurina": "200 mg/kg"
+    },
+    "additivi": "Zinco 22,75 mg/kg, Manganese 1,6 mg/kg, Ferro 1 mg/kg, Rame 0,5 mg/kg, Iodio 0,15 mg/kg, Vitamina A 15.000 UI/kg, Cloruro di colina 1000 mg/kg, Taurina 200 mg/kg, Vitamina B3 82 mg/kg, Vitamina E 50 mg/kg, Vitamina B1 41 mg/kg, Vitamina B5 21 mg/kg, Vitamina B6 12,4 mg/kg, Vitamina B2 3,6 mg/kg, Vitamina B9 2 mg/kg, Vitamina B7 0,1 mg/kg, Vitamina B12 0,02 mg/kg. Senza conservanti né coloranti aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto 51% + pollo 4%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 2,5% · Umidità 82% · Taurina 200 mg/kg (bassa)", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e pollo 4% come fonti specifiche, riso 1,5%, olio di girasole e minerali. Proteine 13% e grassi 2,5% su umidità 82%: sul secco le proteine sono elevate (~72%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina 200 mg/kg, sotto la soglia consigliata di 1000 mg/kg per il gatto: da integrare o alternare con alimenti più ricchi di taurina."
   }
 }
