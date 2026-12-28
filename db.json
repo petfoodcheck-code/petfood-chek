@@ -1850,5 +1850,306 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 2,5% · Umidità 82% · Taurina 200 mg/kg (bassa)", "badge": "mid" }
     ],
     "verdict": "Buono. Alimento umido completo per gatti adulti: tonnetto 51% e pollo 4% come fonti specifiche, riso 1,5%, olio di girasole e minerali. Proteine 13% e grassi 2,5% su umidità 82%: sul secco le proteine sono elevate (~72%) e i grassi contenuti. Senza conservanti né coloranti aggiunti. Taurina 200 mg/kg, sotto la soglia consigliata di 1000 mg/kg per il gatto: da integrare o alternare con alimenti più ricchi di taurina."
+  },
+  "8009470012010": {
+    "name": "Monge BWild Low Grain Gatto Adulto Acciughe",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 86,
+    "tipo": "completo",
+    "kcal100g": 410.5,
+    "image": "images/8009470012010.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012058", "nome": "Monge BWild Adulto Merluzzo con patate e lenticchie" }
+    ],
+    "ingredients": "Acciughe pesce disidratato (38%), grasso animale 15% (olio di pollo purificato al 99,5%), carne fresca di pollo (12%), tapioca, piselli gialli, riso (5%), avena (5%), polpa di barbabietola essiccata, proteine animali idrolizzate, sali minerali, lievito di birra (fonte di MOS), uova essiccate (1%), semi di lino (1%), carote essiccate 1% (pari a 8,6% di carote fresche), residuo della spremitura di pomodoro (1%), fibra di piselli, xilo-oligosaccaride (XOS 0,3%), yucca schidigera, residuo della spremitura di ananas essiccato, polpa di mirtillo nero essiccato, polpa di mirtillo rosso essiccato, polpa di lamponi essiccati, proteina di latte in polvere.",
+    "nutrition": {
+      "Proteine": "34%",
+      "Grassi": "17%",
+      "Fibra": "2.5%",
+      "Ceneri": "7%",
+      "Calcio": "1.10%",
+      "Fosforo": "0.8%",
+      "Omega 3": "0.95%",
+      "Omega 6": "3.00%",
+      "Taurina": "2600 mg/kg",
+      "Energia": "4105 kcal/kg"
+    },
+    "additivi": "Vitamina A 26.000 UI/kg, Vitamina D3 1.200 UI/kg, Vitamina E 470 mg/kg, Manganese 10,4 mg/kg, Zinco 84,3 mg/kg, Rame 3,3 mg/kg, Ferro 36,2 mg/kg, Selenio 0,09 mg/kg, Iodio 1,17 mg/kg, DL-metionina 1.000 mg/kg, Taurina 2.600 mg/kg, L-carnitina 550 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Acciughe disidratate 38% + pollo fresco 12%, fonte animale specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 17% · Taurina 2600 mg/kg · 4105 kcal/kg", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Low grain per gatti adulti: acciughe disidratate (38%) e pollo fresco (12%) come fonti animali principali, 34% di proteine, 17% di grassi, taurina 2600 mg/kg, omega-3 da semi di lino, carote, XOS e MOS per la digestione, senza coloranti né conservanti artificiali. Cereali ridotti (riso 5%, avena 5%) ma presenti tapioca e piselli. Con 4105 kcal/kg l’app calcola la razione giornaliera."
+  },
+
+  "8009470012065": {
+    "name": "Monge BWild Grain Free Large Breed All Life Stage Bufalo con Patate e Lenticchie",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 86,
+    "tipo": "completo",
+    "image": "images/8009470012065.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012089", "nome": "Monge BWild Grain Free Sterilizzato Tonno con piselli" }
+    ],
+    "ingredients": "Carne di bufalo (disidratato 38%, fresco 15%), patate (15%), grassi animali (13%) (olio di pollo purificato al 99,5%), lenticchie (8%), proteina di patata, olio di pesce (olio di salmone purificato al 99,5%), proteine animali idrolizzate, polpa di barbabietola essiccata, lievito di birra, minerali, mannano-oligo-saccaridi (MOS 1%), xilo-oligosaccaride (XOS 0,3%), yucca schidigera (0,1%), spirulina (0,1%), glucosamina (0,057%), solfato di condroitina (0,04%).",
+    "nutrition": {
+      "Proteine": "31%",
+      "Grassi": "20%",
+      "Fibra": "2%",
+      "Ceneri": "8%",
+      "Calcio": "1%",
+      "Fosforo": "0.6%",
+      "Omega 3": "0.8%",
+      "Omega 6": "3.85%",
+      "Taurina": "3000 mg/kg"
+    },
+    "additivi": "Vitamina A 20.000 UI/kg, Vitamina D3 1.400 UI/kg, Vitamina E 60 mg/kg, Selenio 0,08 mg/kg, Manganese 8,5 mg/kg, Zinco 98 mg/kg, Rame 2,6 mg/kg, Ferro 28,8 mg/kg, Iodio 0,9 mg/kg, DL-metionina 1.000 mg/kg, Taurina 3.000 mg/kg, L-carnitina 1.000 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Bufalo disidratato 38% + fresco 15%, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 31% · Grassi 20% · Taurina 3000 mg/kg · Omega 3/6", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Grain free per gatti di taglia grande di tutte le età: bufalo (38% disidratato + 15% fresco) come fonte animale principale, patate e lenticchie come carboidrati alternativi, 31% di proteine, 20% di grassi, taurina 3000 mg/kg, glucosamina e condroitina per le articolazioni, spirulina, yucca e prebiotici XOS/MOS. Senza cereali, coloranti né conservanti artificiali. Crocchetta extra-large per stimolare la masticazione."
+  },
+
+  "8009470012058": {
+    "name": "Monge BWild Grain Free Formula Gatto Adulto Merluzzo con Patate e Lenticchie",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 85,
+    "tipo": "completo",
+    "image": "images/8009470012058.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012010", "nome": "Monge BWild Low Grain Gatto Adulto Acciughe" }
+    ],
+    "ingredients": "Merluzzo (disidratato 38%, fresco 15%), grassi animali (13%) (olio di pollo purificato al 99,5%), patate (12%), lenticchie (8%), proteine animali idrolizzate, proteina di patata, polpa di barbabietola essiccata, olio di pesce (olio di salmone purificato al 99,5%), lievito di birra, fibra di piselli, minerali, mannano-oligo-saccaridi (MOS 1%), spirulina (0,6%), xilo-oligosaccaride (XOS 0,3%), yucca schidigera (0,1%), proteina di latte in polvere.",
+    "nutrition": {
+      "Proteine": "34%",
+      "Grassi": "14%",
+      "Fibra": "3.9%",
+      "Ceneri": "8%",
+      "Calcio": "1.6%",
+      "Fosforo": "0.9%",
+      "Omega 3": "0.4%",
+      "Omega 6": "2.10%",
+      "Taurina": "2000 mg/kg"
+    },
+    "additivi": "Vitamina A 20.000 UI/kg, Vitamina D3 1.400 UI/kg, Vitamina E 130 mg/kg, Selenio 0,11 mg/kg, Manganese 12,2 mg/kg, Zinco 140,5 mg/kg, Rame 3,8 mg/kg, Ferro 41,1 mg/kg, Iodio 1,3 mg/kg, DL-metionina 1.000 mg/kg, Taurina 2.000 mg/kg, L-carnitina 1.000 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Merluzzo disidratato 38% + fresco 15%, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 14% · Taurina 2000 mg/kg · Calcio 1,6%", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Grain free per gatti adulti: merluzzo (38% disidratato + 15% fresco) come fonte animale principale, patate e lenticchie come carboidrati alternativi, 34% di proteine, 14% di grassi, taurina 2000 mg/kg, omega-3 da olio di salmone, spirulina, yucca e prebiotici XOS/MOS. Senza cereali, coloranti né conservanti artificiali. Calcio 1,6%: da verificare in gatti con esigenze renali."
+  },
+
+  "8009470012089": {
+    "name": "Monge BWild Grain Free Formula Gatto Sterilizzato Tonno con Piselli",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 82,
+    "tipo": "completo",
+    "image": "images/8009470012089.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonno (disidratato 38%, fresco 15%), patate (15%), grassi animali (10%) (olio di pollo purificato al 99,5%), proteina di patata, polpa di barbabietola essiccata, piselli (5%), fibra di piselli, proteine animali idrolizzate, salmone pesce disidratato (4%), minerali, olio di pesce (olio di salmone purificato al 99,5%), mannano-oligo-saccaridi (MOS 1%), spirulina (0,6%), xilo-oligosaccaride (XOS 0,3%), yucca schidigera (0,1%), proteina di latte in polvere.",
+    "nutrition": {
+      "Proteine": "33%",
+      "Grassi": "11%",
+      "Fibra": "6%",
+      "Ceneri": "7.5%",
+      "Calcio": "1.4%",
+      "Fosforo": "1.0%",
+      "Magnesio": "0.08%",
+      "Sodio": "0.6%",
+      "Omega 3": "0.5%",
+      "Omega 6": "2.5%",
+      "Taurina": "1200 mg/kg"
+    },
+    "additivi": "Vitamina A 34.300 UI/kg, Vitamina D3 2.000 UI/kg, Vitamina E 490 mg/kg, Selenio 0,3 mg/kg, Manganese 32 mg/kg, Zinco 150 mg/kg, Rame 12 mg/kg, Ferro 108 mg/kg, Iodio 1,7 mg/kg, DL-metionina 1.000 mg/kg, L-carnitina 1.000 mg/kg, Taurina 1.200 mg/kg. Antiossidanti naturali: estratti di tocoferolo da oli vegetali.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonno disidratato 38% + fresco 15%, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali dettagliate, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (solo tocoferoli naturali)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 33% · Grassi 11% · Fibra 6% · Taurina 1200 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Grain free per gatti sterilizzati: tonno (38% disidratato + 15% fresco) come fonte animale principale, patate e piselli come carboidrati alternativi, 33% di proteine e solo 11% di grassi per il controllo del peso, fibra al 6% (piselli e fibra di piselli), L-carnitina e DL-metionina, taurina 1200 mg/kg. Senza cereali, coloranti né conservanti artificiali. Sodio 0,6%: da tenere presente per gatti con esigenze renali."
+  },
+  "8009470007962": {
+    "name": "Monge Supreme Gattino Tonno con Riso Integrale e Cocco",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 85.2,
+    "image": "images/8009470007962.jpg",
+    "ingredients": "Tonnetto striato (Katsuwonus pelamis) 55%, riso integrale 4%, cocco 4%, tapioca, fruttoligosaccaridi (F.O.S.) 0,04%.",
+    "nutrition": {
+      "Proteine": "16.5%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.5%",
+      "Umidità": "80%",
+      "Energia": "852 kcal/kg"
+    },
+    "additivi": "Vitamina E (DL-alfa-tocoferile acetato) 50 mg/kg. Nessuna taurina, vitamina A/D3 o calcio/fosforo dichiarati nell'etichetta fornita.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto striato 55% come primo ingrediente, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno, riso e cocco", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun additivo critico; elenco minimo (solo vitamina E, taurina non dichiarata)", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 16,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gattini: tonnetto striato al 55% come primo ingrediente, riso integrale 4% e cocco 4% (Superfood), FOS prebiotici. Proteine 16,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, fondamentali per un gattino in crescita: verificare in etichetta o abbinare a crocchette kitten."
+  },
+  "8009470007955": {
+    "name": "Monge Supreme Gattino Tonno con Orata",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 84.5,
+    "image": "images/8009470007955.jpg",
+    "ingredients": "Tonnetto striato (Katsuwonus pelamis) 50%, orata (Sparus aurata) 5%, riso, tapioca, fruttoligosaccaridi (F.O.S.) 0,04%.",
+    "nutrition": {
+      "Proteine": "15.5%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.5%",
+      "Umidità": "80%",
+      "Energia": "845 kcal/kg"
+    },
+    "additivi": "Vitamina E (DL-alfa-tocoferile acetato) 50 mg/kg. Nessuna taurina, vitamina A/D3 o calcio/fosforo dichiarati nell'etichetta fornita.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto striato 50% + orata 5%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno e orata; riso e tapioca senza percentuale", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun additivo critico; elenco minimo (solo vitamina E, taurina non dichiarata)", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gattini: tonnetto striato al 50% e orata al 5% come fonti specifiche, riso e tapioca, FOS prebiotici, vitamina E. Proteine 15,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, fondamentali per un gattino in crescita: verificare in etichetta o abbinare a crocchette kitten."
+  },
+  "8009470007931": {
+    "name": "Monge Supreme Gatto Sterilizzato Tonno con Spigola",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 84.5,
+    "image": "images/8009470007931.jpg",
+    "ingredients": "Tonnetto striato (Katsuwonus pelamis) 50%, spigola (Dicentrarchus labrax) 5%, riso, tapioca, fruttoligosaccaridi (F.O.S.) 0,04%.",
+    "nutrition": {
+      "Proteine": "15.5%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.5%",
+      "Umidità": "80%",
+      "Energia": "845 kcal/kg"
+    },
+    "additivi": "Vitamina E (DL-alfa-tocoferile acetato) 50 mg/kg. Nessuna taurina, vitamina A/D3 o calcio/fosforo dichiarati nell'etichetta fornita.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto striato 50% + spigola 5%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno e spigola; riso e tapioca senza percentuale", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun additivo critico; elenco minimo (solo vitamina E, taurina non dichiarata)", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti sterilizzati: tonnetto striato al 50% e spigola al 5% come fonti specifiche, riso e tapioca, FOS prebiotici, vitamina E. Proteine 15,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, né parametri specifici per il controllo del peso dello sterilizzato: verificare in confezione o abbinare a crocchette sterilised."
+  },
+  "8009470007887": {
+    "name": "Monge Supreme Gatto Sterilizzato Tonno con Granchio",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 84.5,
+    "image": "images/8009470007887.jpg",
+    "ingredients": "Tonnetto striato (Katsuwonus pelamis) 50%, granchio (Portunus spp.) 5%, riso, tapioca, fruttoligosaccaridi (F.O.S.) 0,04%.",
+    "nutrition": {
+      "Proteine": "15.5%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.5%",
+      "Umidità": "80%",
+      "Energia": "845 kcal/kg"
+    },
+    "additivi": "Vitamina E (DL-alfa-tocoferile acetato) 50 mg/kg. Nessuna taurina, vitamina A/D3 o calcio/fosforo dichiarati nell'etichetta fornita.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto striato 50% + granchio 5%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno e granchio; riso e tapioca senza percentuale", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun additivo critico; elenco minimo (solo vitamina E, taurina non dichiarata)", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti sterilizzati: tonnetto striato al 50% e granchio al 5% come fonti specifiche, riso e tapioca, FOS prebiotici, vitamina E. Proteine 15,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, né parametri specifici per il controllo del peso dello sterilizzato: verificare in confezione o abbinare a crocchette sterilised."
+  },
+  "8009470012898": {
+    "name": "Monge BWild Grain Free Gatto Sterilizzato Tonno con Ortaggi (Fagiolini e Carote)",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 72,
+    "tipo": "completo",
+    "kcal100g": 75,
+    "image": "images/8009470012898.jpg",
+    "ingredients": "Tonno (26%), fegato di suino, carne di pollo, carote fresche (2%), residuo della spremitura di pomodoro essiccato, fagiolini essiccati 1% (pari a 4,3% di fagiolini freschi), sostanze minerali, proteine animali idrolizzate, fibra di piselli, xilo-oligosaccaride (XOS 0,1%), yucca schidigera (0,1%), spirulina.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "3%",
+      "Fibra": "1.25%",
+      "Ceneri": "2%",
+      "Umidità": "79%",
+      "Taurina": "1000 mg/kg"
+    },
+    "additivi": "Vitamina D3 294 UI/kg, Vitamina E 10,5 mg/kg, Selenio 0,02 mg/kg, Manganese 2,4 mg/kg, Zinco 28,1 mg/kg, Rame 0,76 mg/kg, Ferro 8,22 mg/kg, Iodio 0,26 mg/kg, Taurina 1.000 mg/kg. Vitamina A non dichiarata nell'etichetta fornita; calcio e fosforo non indicati.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonno 26% + fegato di suino + pollo, fonti specifiche ma con percentuali parziali", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno, carote e fagiolini; fegato e pollo senza percentuale", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno; taurina 1000 mg/kg, XOS e yucca; vitamina A non dichiarata", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12% · Grassi 3% · Umidità 79% · Taurina 1000 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Umido completo grain free per gatti sterilizzati: tonno (26%), fegato di suino e pollo come fonti animali, carote e fagiolini freschi, XOS e yucca per la digestione, spirulina. Proteine 12% e grassi 3% su umidità 79%: sul secco proteine ~57% e grassi contenuti, coerenti con la formula per sterilizzati. Taurina 1.000 mg/kg (in linea con la soglia consigliata). Da verificare in etichetta la presenza di vitamina A e di calcio/fosforo, non dichiarati nella scheda fornita."
+  },
+  "8009470007825": {
+    "name": "Monge Supreme Gatto Senior Tonno con Riso Integrale e Tè Verde Matcha",
+    "brand": "Monge",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 70,
+    "tipo": "completo",
+    "kcal100g": 84.5,
+    "image": "images/8009470007825.jpg",
+    "ingredients": "Tonnetto striato (Katsuwonus pelamis) 50%, riso integrale 4%, matcha tè verde 4%, tapioca, fruttoligosaccaridi (F.O.S.) 0,04%.",
+    "nutrition": {
+      "Proteine": "15.5%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.5%",
+      "Umidità": "80%",
+      "Energia": "845 kcal/kg"
+    },
+    "additivi": "Vitamina E (DL-alfa-tocoferile acetato) 50 mg/kg. Nessuna taurina, vitamina A/D3 o calcio/fosforo dichiarati nell'etichetta fornita.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonnetto striato 50% come primo ingrediente, fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno, riso integrale e matcha; tapioca senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun additivo critico; elenco minimo (solo vitamina E, taurina non dichiarata)", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti anziani: tonnetto striato al 50% come primo ingrediente, riso integrale 4% e tè verde matcha 4% (Superfood ricco di antiossidanti), FOS prebiotici, vitamina E. Proteine 15,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, importanti per il gatto senior: verificare in etichetta o abbinare a crocchette senior."
   }
 }
