@@ -150,6 +150,21 @@
   .cat-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
   .cat-filter { width: auto; padding: 6px 10px; font-size: 12px; font-weight: 700; border-radius: 20px; background: #fff3e0; color: #e65100; border: 1px solid #ffcc80; cursor: pointer; margin: 0; }
   .cat-filter.active { background: #e65100; color: #fff; border-color: #e65100; }
+  .diary-item { display: flex; gap: 8px; align-items: flex-start; padding: 10px; background: #fff; border: 1px solid #ffe0b2; border-radius: 10px; margin-bottom: 8px; font-size: 12px; }
+  .diary-icon { font-size: 18px; line-height: 1.1; flex-shrink: 0; }
+  .diary-main { flex: 1; min-width: 0; }
+  .diary-main b { display: block; color: #3e2723; }
+  .diary-meta { color: #8d4e2a; font-size: 10.5px; }
+  .diary-notes { color: #555; font-size: 11.5px; margin-top: 2px; line-height: 1.4; white-space: pre-wrap; }
+  .diary-badge { display: inline-block; padding: 2px 7px; border-radius: 10px; font-size: 9.5px; font-weight: 700; margin-right: 4px; }
+  .diary-badge.pasto { background: #e8f5e9; color: #1b5e20; }
+  .diary-badge.vaccino { background: #e3f2fd; color: #0d47a1; }
+  .diary-badge.visita { background: #fff3e0; color: #bf360c; }
+  .diary-badge.malattia { background: #ffebee; color: #b71c1c; }
+  .diary-badge.nota { background: #f3e5f5; color: #4a148c; }
+  .diary-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .diary-filter { width: auto; padding: 5px 9px; font-size: 11px; font-weight: 700; border-radius: 16px; background: #fff3e0; color: #e65100; border: 1px solid #ffcc80; cursor: pointer; margin: 0; }
+  .diary-filter.active { background: #e65100; color: #fff; border-color: #e65100; }
 </style>
 </head>
 <body>
@@ -445,7 +460,47 @@
     </div>
   </div>
 </div>
+<div class="modal-overlay" id="diaryModal" onclick="if(event.target===this) closeDiaryModal()">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px">
+      <h3 style="margin:0" id="diaryModalTitle">📔 Diario</h3>
+      <button class="mini-btn" onclick="closeDiaryModal()" style="margin:0;padding:6px 10px;font-size:12px">✖ Chiudi</button>
+    </div>
+    <p class="modal-sub" id="diaryModalSub">Annota pasti, vaccini, visite, malattie e altro per questo animale.</p>
 
+    <label>Tipo</label>
+    <select id="diaryType">
+      <option value="pasto">🍽️ Pasto</option>
+      <option value="vaccino">💉 Vaccino</option>
+      <option value="visita">🩺 Visita</option>
+      <option value="malattia">🤒 Malattia</option>
+      <option value="nota">📝 Nota</option>
+    </select>
+
+    <div class="modal-row">
+      <div>
+        <label>Data</label>
+        <input type="date" id="diaryDate">
+      </div>
+      <div>
+        <label>Ora (facoltativa)</label>
+        <input type="time" id="diaryTime">
+      </div>
+    </div>
+
+    <label>Titolo *</label>
+    <input type="text" id="diaryTitle" placeholder="Es. Vaccino trivalente, Pasto con Schesir pollo">
+
+    <label>Note (facoltative)</label>
+    <textarea id="diaryNotes" rows="3" placeholder="Dettagli utili..."></textarea>
+
+    <div class="modal-actions">
+      <button onclick="addDiaryEntry()">➕ Aggiungi al diario</button>
+    </div>
+
+    <div id="diaryList" style="margin-top:14px"></div>
+  </div>
+</div>
 <div class="modal-overlay" id="addProductModal" onclick="if(event.target===this) closeAddProductModal()">
   <div class="modal">
     <h3 id="apTitle">➕ Aiutaci a migliorare l'app</h3>
@@ -522,6 +577,9 @@ var historyList = loadLS("pfc_history", []);
 var favorites = loadLS("pfc_favorites", []);
 var compareList = loadLS("pfc_compare", []);
 var pets = loadLS("pfc_pets", []);
+var diary = loadLS("pfc_diary", []);
+var diaryFilter = "tutti";
+var currentDiaryPetId = null;
 var activePetId = null;
 try { activePetId = localStorage.getItem("pfc_active_pet") || null; } catch (e) {}
 var savedView = "fav";
@@ -717,6 +775,7 @@ function renderPets() {
           '<button onclick="addWeight(\'' + esc(p.id) + '\')">➕ Peso</button>' +
         '</div>' +
         '<div class="pd-actions">' +
+          '<button class="secondary" onclick="openDiaryModal(\'' + esc(p.id) + '\')">📔 Diario</button>' +
           '<button class="secondary" onclick="addReminderToCalendar(\'' + esc(p.id) + '\')">📅 Promemoria calendario</button>' +
           '<button class="secondary" onclick="openPairModal()">🍽️ Abbina secco + umido</button>' +
           '<button class="secondary" onclick="openPetModal(\'' + esc(p.id) + '\')">✏️ Modifica</button>' +
@@ -796,6 +855,141 @@ function closePetModal() {
   if (m) m.classList.remove("open");
 }
 
+function diaryTypeInfo(type) {
+  var map = {
+    pasto: { icon: "🍽️", label: "Pasto" },
+    vaccino: { icon: "💉", label: "Vaccino" },
+    visita: { icon: "🩺", label: "Visita" },
+    malattia: { icon: "🤒", label: "Malattia" },
+    nota: { icon: "📝", label: "Nota" }
+  };
+  return map[type] || map.nota;
+}
+
+function formatDiaryDate(date, time) {
+  if (!date) return "";
+  var p = String(date).split("-");
+  var d = p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : date;
+  return time ? d + " · " + time : d;
+}
+
+function openDiaryModal(petId) {
+  currentDiaryPetId = petId || activePetId;
+  var pet = findPet(currentDiaryPetId);
+  if (!pet) { alert("Seleziona prima un animale."); return; }
+
+  document.getElementById("diaryModalTitle").textContent = "📔 Diario – " + pet.name;
+  document.getElementById("diaryModalSub").textContent = "Annota pasti, vaccini, visite, malattie e altro per " + pet.name + ".";
+  document.getElementById("diaryDate").value = todayISO();
+  document.getElementById("diaryTime").value = "";
+  document.getElementById("diaryTitle").value = "";
+  document.getElementById("diaryNotes").value = "";
+  document.getElementById("diaryType").value = "pasto";
+  diaryFilter = "tutti";
+
+  renderDiary();
+  document.getElementById("diaryModal").classList.add("open");
+}
+
+function closeDiaryModal() {
+  var m = document.getElementById("diaryModal");
+  if (m) m.classList.remove("open");
+}
+
+function setDiaryFilter(f) {
+  diaryFilter = f;
+  renderDiary();
+}
+
+function renderDiary() {
+  var el = document.getElementById("diaryList");
+  if (!el) return;
+
+  var pet = findPet(currentDiaryPetId);
+  if (!pet) {
+    el.innerHTML = '<div class="empty">Seleziona un animale.</div>';
+    return;
+  }
+
+  var all = diary.filter(function(e) { return e.petId === currentDiaryPetId; });
+  var filtered = diaryFilter === "tutti" ? all.slice() : all.filter(function(e) { return e.type === diaryFilter; });
+
+  filtered.sort(function(a, b) {
+    var da = (a.date || "") + " " + (a.time || "");
+    var db = (b.date || "") + " " + (b.time || "");
+    if (da < db) return 1;
+    if (da > db) return -1;
+    return (b.createdAt || 0) - (a.createdAt || 0);
+  });
+
+  var types = ["tutti", "pasto", "vaccino", "visita", "malattia", "nota"];
+  var chips = types.map(function(t) {
+    var label = t === "tutti" ? "Tutti" : diaryTypeInfo(t).icon + " " + diaryTypeInfo(t).label;
+    var count = t === "tutti" ? all.length : all.filter(function(e) { return e.type === t; }).length;
+    return '<button class="diary-filter' + (diaryFilter === t ? " active" : "") + '" onclick="setDiaryFilter(\'' + t + '\')">' + label + ' (' + count + ')</button>';
+  }).join("");
+
+  var html = '<div class="diary-filters">' + chips + '</div>';
+
+  if (!filtered.length) {
+    html += '<div class="empty">Nessuna voce nel diario' + (diaryFilter !== "tutti" ? " per questo filtro" : "") + '.</div>';
+    el.innerHTML = html;
+    return;
+  }
+
+  html += filtered.map(function(e) {
+    var info = diaryTypeInfo(e.type);
+    return '<div class="diary-item">' +
+      '<div class="diary-icon">' + info.icon + '</div>' +
+      '<div class="diary-main">' +
+        '<b>' + esc(e.title || "") + '</b>' +
+        '<div class="diary-meta"><span class="diary-badge ' + esc(e.type) + '">' + esc(info.label) + '</span>' + esc(formatDiaryDate(e.date, e.time)) + '</div>' +
+        (e.notes ? '<div class="diary-notes">' + esc(e.notes) + '</div>' : "") +
+      '</div>' +
+      '<div class="saved-actions">' +
+        '<button class="mini-btn" title="Elimina" onclick="deleteDiaryEntry(\'' + esc(e.id) + '\')">🗑</button>' +
+      '</div>' +
+    '</div>';
+  }).join("");
+
+  el.innerHTML = html;
+}
+
+function addDiaryEntry() {
+  if (!currentDiaryPetId) { alert("Nessun animale selezionato."); return; }
+
+  var title = document.getElementById("diaryTitle").value.trim();
+  if (!title) { alert("Inserisci un titolo per la voce del diario."); return; }
+
+  var date = document.getElementById("diaryDate").value || todayISO();
+  var time = document.getElementById("diaryTime").value || "";
+  var type = document.getElementById("diaryType").value || "nota";
+  var notes = document.getElementById("diaryNotes").value.trim();
+
+  diary.push({
+    id: Date.now().toString() + Math.floor(Math.random() * 1000),
+    petId: currentDiaryPetId,
+    date: date,
+    time: time,
+    type: type,
+    title: title,
+    notes: notes,
+    createdAt: Date.now()
+  });
+
+  saveLS("pfc_diary", diary);
+
+  document.getElementById("diaryTitle").value = "";
+  document.getElementById("diaryNotes").value = "";
+  renderDiary();
+}
+
+function deleteDiaryEntry(id) {
+  if (!confirm("Eliminare questa voce dal diario?")) return;
+  diary = diary.filter(function(e) { return e.id !== id; });
+  saveLS("pfc_diary", diary);
+  renderDiary();
+}
 function savePet() {
   var id = document.getElementById("petId").value;
   var name = document.getElementById("petName").value.trim();
@@ -863,6 +1057,8 @@ function savePet() {
 function deletePet(id) {
   if (!confirm("Eliminare questo animale?")) return;
   pets = pets.filter(function(p) { return p.id !== id; });
+  diary = diary.filter(function(e) { return e.petId !== id; });
+  saveLS("pfc_diary", diary);
   if (activePetId === id) activePetId = pets.length ? pets[0].id : null;
   savePets();
   renderPets();
@@ -2509,7 +2705,7 @@ function lockAdmin() {
   updateAdminUI();
 }
 
-var PFC_BACKUP_KEYS = ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare", "pfc_active_pet"];
+var PFC_BACKUP_KEYS = ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare", "pfc_diary", "pfc_active_pet"];
 
 function exportUserData() {
   var data = {
@@ -2558,12 +2754,12 @@ function importUserData(ev) {
       var payload = parsed && parsed.data ? parsed.data : parsed;
       if (!payload || typeof payload !== "object") throw new Error("Formato non valido");
       var hasAny = false;
-      ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare"].forEach(function(k) {
+      ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare", "pfc_diary"].forEach(function(k) {
         if (Array.isArray(payload[k])) hasAny = true;
       });
       if (!hasAny) throw new Error("Nessun dato riconosciuto nel file");
       if (!confirm("Importare i dati dal backup? I dati attuali di preferiti, storico, confronto e animali verranno sostituiti.")) return;
-      ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare"].forEach(function(k) {
+      ["pfc_pets", "pfc_favorites", "pfc_history", "pfc_compare", "pfc_diary"].forEach(function(k) {
         if (Array.isArray(payload[k])) {
           try { localStorage.setItem(k, JSON.stringify(payload[k])); } catch (e) {}
         }
