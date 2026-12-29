@@ -2151,5 +2151,334 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 15,5% · Grassi 1% · Umidità 80% · mancano Ca/P e taurina", "badge": "mid" }
     ],
     "verdict": "Nella media. Alimento umido completo per gatti anziani: tonnetto striato al 50% come primo ingrediente, riso integrale 4% e tè verde matcha 4% (Superfood ricco di antiossidanti), FOS prebiotici, vitamina E. Proteine 15,5% (alte sul secco) ma grassi solo 1% e umidità 80%; l’etichetta fornita non dichiara taurina, vitamina A/D3 né calcio/fosforo, importanti per il gatto senior: verificare in etichetta o abbinare a crocchette senior."
-  }
+  },
+  "7613036505208": {
+    "name": "Purina Pro Plan Kitten Healthy Start Ricco in Pollo (1-12 mesi)",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 82,
+    "tipo": "completo",
+    "kcal100g": 436,
+    "image": "images/7613036505208.jpg",
+    "suggerimenti": [
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Pollo di alta qualità (20,0%) (incluso dorso e torace), proteina di pollame disidratata, riso, glutine di frumento, grassi animali, mais, farina di proteine di mais, proteina di piselli, amido di mais, uova disidratate, sostanze minerali, interiora aromatizzanti, lieviti, olio di pesce, colostro (0,10%).",
+    "nutrition": {
+      "Proteine": "40%",
+      "Grassi": "20%",
+      "Fibra": "1%",
+      "Ceneri": "7.5%",
+      "Umidità": "6%",
+      "Calcio": "1.35%",
+      "Fosforo": "1.13%",
+      "Magnesio": "0.10%",
+      "Sodio": "0.39%",
+      "Potassio": "0.69%",
+      "Taurina": "1779 mg/kg",
+      "Omega 3": "0.30%",
+      "Omega 6": "2.43%",
+      "EPA + DHA": "0.10%",
+      "Energia": "4360 kcal/kg"
+    },
+    "additivi": "Vitamina A 36.500 UI/kg, Vitamina D3 1.200 UI/kg, Vitamina E 670 UI/kg, Vitamina C 140 mg/kg, Ferro 160 mg/kg, Iodio 2,5 mg/kg, Rame 17 mg/kg, Manganese 60 mg/kg, Zinco 150 mg/kg, Selenio 0,18 mg/kg. Antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo di alta qualità 20% + proteina di pollame disidratata; 40% proteine", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo e colostro; glutine di frumento e mais presenti", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante dichiarato; 'antiossidanti' generici", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 40% · Grassi 20% · Taurina 1779 mg/kg · Ca/P 1,35/1,13", "badge": "ok" }
+    ],
+    "verdict": "Buono/ottimo. Crocchette per gattini 1-12 mesi: pollo di alta qualità (20%) e proteina di pollame disidratata, 40% di proteine e 20% di grassi per la crescita, taurina 1779 mg/kg, omega-3/6, EPA+DHA, colostro. Presenti glutine di frumento, mais, farina di mais, proteina di piselli e amido di mais; antiossidanti non specificati. Apporto energetico alto (4360 kcal/kg): adatto a gattini in crescita."
+  },
+
+  "8445291543898": {
+    "name": "Purina Pro Plan Veterinary Diets Feline UR St/Ox Urinary Mousse",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 55,
+    "tipo": "completo",
+    "veterinario": true,
+    "kcal100g": 85,
+    "image": "images/8445291543898.jpg",
+    "suggerimenti": [
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" },
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" }
+    ],
+    "ingredients": "Carni e derivati, cereali, sostanze minerali, sottoprodotti di origine vegetale, zuccheri.",
+    "nutrition": {
+      "Proteine": "10%",
+      "Grassi": "5%",
+      "Fibra": "0.4%",
+      "Ceneri": "1.7%",
+      "Umidità": "80.8%",
+      "Calcio": "0.22%",
+      "Fosforo": "0.18%",
+      "Magnesio": "0.02%",
+      "Sodio": "0.12%",
+      "Potassio": "0.29%",
+      "Taurina": "1788 mg/kg",
+      "Energia": "849 kcal/kg"
+    },
+    "additivi": "Vitamina A 985 UI/kg, Vitamina D3 135 UI/kg, Vitamina E 245 UI/kg, Ferro 9 mg/kg, Iodio 0,36 mg/kg, Rame 0,9 mg/kg, Manganese 1,6 mg/kg, Zinco 17 mg/kg, Taurina 1787 mg/kg. Aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici, cereali; proteina 10% sul tal quale", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; nessuna percentuale", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Zuccheri e aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Dietetico per struvite: magnesio 0,02%, taurina 1788 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Alimento dietetico veterinario per la dissoluzione di calcoli di struvite e riduzione delle recidive: proprietà acidificanti delle urine, bassa concentrazione di magnesio (0,02%), taurina adeguata (1788 mg/kg). Ingredienti generici (carni e derivati, cereali) con zuccheri e aromatizzanti. Da usare solo su indicazione del veterinario e per il periodo consigliato; non adatto a gestazione, allattamento, crescita, insufficienza renale."
+  },
+
+  "7613036693462": {
+    "name": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 72,
+    "tipo": "completo",
+    "kcal100g": 111,
+    "image": "images/7613036693462.jpg",
+    "suggerimenti": [
+      { "codice": "7613036505208", "nome": "Purina Pro Plan Kitten Healthy Start Ricco in Pollo (crocchette)" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati (di cui pollo 18%), pesci e sottoprodotti dei pesci, sostanze minerali, sottoprodotti di origine vegetale, latte e derivati del latte (di cui 0,66% proteine di siero di latte), zuccheri.",
+    "nutrition": {
+      "Proteine": "13%",
+      "Grassi": "7%",
+      "Fibra": "0.1%",
+      "Ceneri": "3.2%",
+      "Umidità": "75%",
+      "Calcio": "0.44%",
+      "Fosforo": "0.41%",
+      "Magnesio": "0.03%",
+      "Sodio": "0.33%",
+      "Potassio": "0.28%",
+      "Taurina": "1126 mg/kg",
+      "Omega 3": "0.05%",
+      "Omega 6": "0.86%",
+      "Energia": "1111 kcal/kg"
+    },
+    "additivi": "Vitamina A 1000 UI/kg, Vitamina D3 140 UI/kg, Ferro 12 mg/kg, Iodio 0,35 mg/kg, Rame 0,9 mg/kg, Manganese 1,6 mg/kg, Zinco 17 mg/kg, Taurina 456 mg/kg. Conservanti, aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici con pollo 18% + pesci, siero di latte", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; percentuale solo per pollo e siero", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Zuccheri, aromatizzanti, conservanti dichiarati", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 7% · Umidità 75% · Taurina 1126 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono per la fase di crescita. Alimento umido completo per gattini e gatte in gestazione/allattamento: pollo 18%, pesci, latte e proteine di siero, proteine 13% e grassi 7%, taurina 1126 mg/kg, rapporto Ca/P 0,44/0,41. Presenti zuccheri, aromatizzanti e conservanti dichiarati. Coerente con le esigenze energetiche del gattino (1111 kcal/kg)."
+  },
+
+  "3222270776431": {
+    "name": "Purina Pro Plan Feline Adult Patè Ricco in Pollo",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 60,
+    "tipo": "completo",
+    "kcal100g": 100,
+    "image": "images/3222270776431.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" }
+    ],
+    "ingredients": "Carni e derivati (di cui pollo 14%), sostanze minerali, zuccheri, sottoprodotti di origine vegetale.",
+    "nutrition": {
+      "Proteine": "12.5%",
+      "Grassi": "6%",
+      "Fibra": "0.1%",
+      "Ceneri": "3%",
+      "Umidità": "77%",
+      "Calcio": "0.37%",
+      "Fosforo": "0.37%",
+      "Magnesio": "0.03%",
+      "Sodio": "0.41%",
+      "Potassio": "0.38%",
+      "Taurina": "983 mg/kg",
+      "Omega 3": "0.02%",
+      "Omega 6": "0.72%",
+      "Energia": "998 kcal/kg"
+    },
+    "additivi": "Vitamina A 1232 UI/kg, Vitamina D3 172 UI/kg, Vitamina E non dichiarata, Ferro 14 mg/kg, Iodio 0,43 mg/kg, Rame 1,1 mg/kg, Manganese 2,0 mg/kg, Zinco 21 mg/kg, Taurina 560 mg/kg. Aromatizzanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (pollo 14%)", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; percentuale solo per pollo", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Zuccheri e aromatizzanti", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 12,5% · Grassi 6% · Umidità 77% · Taurina 983 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti: carni e derivati generici con pollo 14%, zuccheri e aromatizzanti; proteine 12,5% e grassi 6% su umidità 77%. Taurina 983 mg/kg, leggermente sotto la soglia consigliata di 1000 mg/kg. Accettabile come pasto quotidiano alternato, non premium."
+  },
+
+  "8445290799586": {
+    "name": "Purina Pro Plan Sterilised Adult Maintenance Pezzetti con Manzo in Salsa",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 62,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8445290799586.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati (di cui manzo 4%), estratti di proteine vegetali, pesci e sottoprodotti dei pesci, sottoprodotti di origine vegetale, oli e grassi, sostanze minerali, zuccheri.",
+    "nutrition": {
+      "Proteine": "13%",
+      "Grassi": "3.3%",
+      "Fibra": "0.4%",
+      "Ceneri": "2%",
+      "Umidità": "78%",
+      "Calcio": "0.36%",
+      "Fosforo": "0.22%",
+      "Magnesio": "0.02%",
+      "Sodio": "0.14%",
+      "Potassio": "0.19%",
+      "Taurina": "693 mg/kg",
+      "Omega 3": "0.13%",
+      "Omega 6": "0.74%",
+      "EPA + DHA": "0.06%",
+      "Energia": "851 kcal/kg"
+    },
+    "additivi": "Vitamina A 1204 UI/kg, Vitamina D3 168 UI/kg, Vitamina E 342 UI/kg, Taurina 519 mg/kg, Ferro 35 mg/kg, Iodio 0,68 mg/kg, Rame 4,3 mg/kg, Manganese 6,2 mg/kg, Zinco 85 mg/kg, Selenio 0,05 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici (manzo 4%) + estratti di proteine vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; percentuale solo per manzo", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Zuccheri", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 3,3% · Umidità 78% · Taurina 693 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Umido completo per gatti adulti sterilizzati: carni e derivati generici con manzo 4%, estratti di proteine vegetali, pesci, zuccheri; grassi bassi (3,3%) adatti al controllo del peso, proteine 13% su umidità 78%. Taurina 693 mg/kg, sotto la soglia consigliata di 1000 mg/kg. Accettabile per lo sterilizzato, ma fonti proteiche poco specifiche."
+  },
+  "8445290529541": {
+    "name": "Purina Pro Plan Sterilised Maintenance Terrine Tonno e Salmone",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 64,
+    "tipo": "completo",
+    "kcal100g": 94.8,
+    "image": "images/8445290529541.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati, pesci e sottoprodotti dei pesci (tonno 4%, salmone 4%), sostanze minerali, zuccheri, sottoprodotti di origine vegetale.",
+    "nutrition": {
+      "Proteine": "13%",
+      "Grassi": "5%",
+      "Fibra": "0.1%",
+      "Ceneri": "3%",
+      "Umidità": "77%",
+      "Calcio": "0.43%",
+      "Fosforo": "0.41%",
+      "Magnesio": "0.03%",
+      "Sodio": "0.39%",
+      "Potassio": "0.40%",
+      "Taurina": "1021 mg/kg",
+      "Omega 3": "0.08%",
+      "Omega 6": "0.47%",
+      "EPA + DHA": "0.07%",
+      "Energia": "948 kcal/kg"
+    },
+    "additivi": "Vitamina A 1.379 UI/kg, Vitamina D3 193 UI/kg, Solfato ferroso monoidrato 51 mg/kg, Iodato di calcio anidro 0,76 mg/kg, Solfato rameico pentaidrato 4,9 mg/kg, Solfato manganoso monoidrato 7,1 mg/kg, Solfato di zinco monoidrato 91 mg/kg, Gomma cassia 2120 mg/kg. Con conservanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici + pesci (tonno 4%, salmone 4%)", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche + zuccheri; percentuali solo per tonno e salmone", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Zuccheri + conservanti dichiarati", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 13% · Grassi 5% · Umidità 77% · Taurina 1021 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Umido completo per gatti adulti sterilizzati: carni e derivati generici con tonno e salmone al 4% ciascuno, zuccheri, sottoprodotti vegetali e conservanti dichiarati. Proteine 13% e grassi 5% su umidità 77%; taurina 1021 mg/kg, in linea con la soglia consigliata. Accettabile per lo sterilizzato, ma fonti proteiche poco specifiche."
+  },
+
+  "7613033568558": { "aliasDi": "8445290529541" },
+
+  "7613036732369": {
+    "name": "Purina Pro Plan Sterilised Adult 1+ Savoury Duo Ricco in Anatra con Fegato",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 76,
+    "tipo": "completo",
+    "kcal100g": 350.3,
+    "image": "images/7613036732369.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8009470012089", "nome": "Monge BWild Grain Free Gatto Sterilizzato Tonno con Piselli" }
+    ],
+    "ingredients": "Anatra (14%), riso, farina di glutine di mais, proteina di pollame disidratata, farina di glutine di frumento, concentrato di proteine di piselli, crusca di frumento, fegato (4%), mais, cellulosa, sostanze minerali, grasso animale, uova disidratate, olio di pesce, interiora aromatizzanti, lieviti.",
+    "nutrition": {
+      "Proteine": "42%",
+      "Grassi": "13%",
+      "Fibra": "5%",
+      "Ceneri": "7.5%",
+      "Umidità": "6%",
+      "Calcio": "1.23%",
+      "Fosforo": "1.03%",
+      "Magnesio": "0.10%",
+      "Sodio": "0.46%",
+      "Potassio": "0.82%",
+      "Taurina": "1851 mg/kg",
+      "Omega 3": "0.40%",
+      "Omega 6": "1.99%",
+      "EPA + DHA": "0.26%",
+      "Energia": "3503 kcal/kg"
+    },
+    "additivi": "Vitamina A 32.000 UI/kg, Vitamina D3 1.000 UI/kg, Vitamina E 670 UI/kg, Vitamina C 140 mg/kg, Ferro 100 mg/kg, Iodio 2,7 mg/kg, Rame 16 mg/kg, Manganese 50 mg/kg, Zinco 160 mg/kg, Selenio 0,15 mg/kg. Antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Anatra 14% e fegato 4% + proteina di pollame disidratata; presenti riso, glutini di mais/frumento e proteine di piselli", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali per anatra e fegato; glutini, aromatizzanti e antiossidanti generici", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante dichiarato; 'antiossidanti' generici", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 42% · Grassi 13% · Fibra 5% · Taurina 1851 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Crocchette per gatti adulti sterilizzati: anatra 14% e fegato 4%, proteina di pollame disidratata, 42% di proteine e 13% di grassi per il controllo del peso, fibra 5%, taurina 1851 mg/kg, omega-3/6 e uova. Base cerealica e proteica vegetale importante (riso, glutini di mais e frumento, piselli, crusca) e voci generiche (interiora aromatizzanti, antiossidanti). Accettabile, non premium."
+  },
+
+  "7613036732727": { "aliasDi": "7613036732369" },
+
+  "7613033568671": {
+    "name": "Purina Pro Plan Adult 1+ Delicate Digestion Ricco in Tacchino",
+    "brand": "Purina Pro Plan",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 78,
+    "tipo": "completo",
+    "kcal100g": 387.5,
+    "image": "images/7613033568671.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" }
+    ],
+    "ingredients": "Tacchino di alta qualità (18,0%) (incluso dorso e torace), farina di proteine di mais, riso, proteina di tacchino disidratata, proteina di pisello, grassi animali, proteine di soia in polvere, amido di mais, uova disidratate, mais, radice di cicoria disidratata, sostanze minerali, olio di pesce, interiora aromatizzanti, lievito.",
+    "nutrition": {
+      "Proteine": "40%",
+      "Grassi": "18%",
+      "Fibra": "1.5%",
+      "Ceneri": "7.5%",
+      "Umidità": "6%",
+      "Calcio": "1.41%",
+      "Fosforo": "1.26%",
+      "Magnesio": "0.10%",
+      "Sodio": "0.36%",
+      "Potassio": "0.78%",
+      "Taurina": "1751 mg/kg",
+      "Omega 3": "0.47%",
+      "Omega 6": "2.25%",
+      "EPA + DHA": "0.27%",
+      "Energia": "3875 kcal/kg"
+    },
+    "additivi": "Vitamina A 35.000 UI/kg, Vitamina D3 970 UI/kg, Vitamina E 130 UI/kg, Vitamina C 140 mg/kg, Ferro 130 mg/kg, Iodio 2,0 mg/kg, Rame 14 mg/kg, Manganese 48 mg/kg, Zinco 120 mg/kg, Selenio 0,14 mg/kg. Antiossidanti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tacchino 18% + tacchino disidratato; presenti farina di mais, riso, piselli e soia", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuale per tacchino; aromatizzanti e antiossidanti generici", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante dichiarato; 'antiossidanti' generici", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 40% · Grassi 18% · Taurina 1751 mg/kg · Calcio/Fosforo 1,41/1,26", "badge": "ok" }
+    ],
+    "verdict": "Buono. Crocchette per gatti adulti con digestione sensibile: tacchino 18% e tacchino disidratato, 40% di proteine, 18% di grassi, taurina 1751 mg/kg, omega-3/6, uova e radice di cicoria. Presenti farina di proteine di mais, riso, piselli, soia, mais e amido di mais; voci generiche (interiora aromatizzanti, antiossidanti). Adatto a soggetti sensibili, ma non premium per qualità delle fonti."
+  },
+
+  "3222270884129": { "aliasDi": "7613033568671" },
+  "7613033569432": { "aliasDi": "7613033568671" }
 }
