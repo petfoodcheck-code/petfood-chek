@@ -2435,7 +2435,6 @@
     ],
     "verdict": "Buono. Crocchette per gatti adulti sterilizzati: anatra 14% e fegato 4%, proteina di pollame disidratata, 42% di proteine e 13% di grassi per il controllo del peso, fibra 5%, taurina 1851 mg/kg, omega-3/6 e uova. Base cerealica e proteica vegetale importante (riso, glutini di mais e frumento, piselli, crusca) e voci generiche (interiora aromatizzanti, antiossidanti). Accettabile, non premium."
   },
-
   "7613036732727": { "aliasDi": "7613036732369" },
 
   "7613033568671": {
@@ -2478,7 +2477,250 @@
     ],
     "verdict": "Buono. Crocchette per gatti adulti con digestione sensibile: tacchino 18% e tacchino disidratato, 40% di proteine, 18% di grassi, taurina 1751 mg/kg, omega-3/6, uova e radice di cicoria. Presenti farina di proteine di mais, riso, piselli, soia, mais e amido di mais; voci generiche (interiora aromatizzanti, antiossidanti). Adatto a soggetti sensibili, ma non premium per qualità delle fonti."
   },
-
   "3222270884129": { "aliasDi": "7613033568671" },
-  "7613033569432": { "aliasDi": "7613033568671" }
+  "7613033569432": { "aliasDi": "7613033568671" },
+
+  "8001154000313": {
+    "name": "HFC Our Best Adult Highly Appetizing Salmone Fresco",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 90,
+    "tipo": "completo",
+    "kcal100g": 398.7,
+    "image": "images/8001154000313.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012010", "nome": "Monge BWild Low Grain Gatto Adulto Acciughe" }
+    ],
+    "ingredients": "Salmone fresco* 50%, riso 26%, proteine animali idrolizzate, proteina di patate, lieviti, grasso di pollo**, sostanze minerali, inulina di cicoria (fonte di FOS) 0,1%, mannano-oligo-saccaridi 0,1%, Yucca schidigera 0,01%. *Fonte naturale di omega 3. **Non contiene proteine di pollo.",
+    "nutrition": {
+      "Proteine": "33%",
+      "Grassi": "18%",
+      "Fibra": "2.4%",
+      "Ceneri": "7.3%",
+      "Calcio": "1.8%",
+      "Fosforo": "1.5%",
+      "Magnesio": "0.12%",
+      "Omega 3": "2.6%",
+      "Omega 6": "2.6%",
+      "Umidità": "9%",
+      "Energia": "3987 kcal/kg"
+    },
+    "additivi": "Vitamina A 17.500 UI/kg, Vitamina D3 750 UI/kg, Vitamina E 500 mg/kg, Vitamina B1 12 mg/kg, B2 14 mg/kg, B6 12 mg/kg, B12 0,15 mg/kg, Vitamina K3 1 mg/kg, Acido folico 1 mg/kg, Calcio D-pantotenato 20 mg/kg, Biotina 0,5 mg/kg, Acido nicotinico 25 mg/kg, Cloruro di colina 4074 mg/kg, Taurina 1000 mg/kg, Iodio 1,07 mg/kg, Rame 4,78 mg/kg, Manganese 6,71 mg/kg, Zinco 52,5 mg/kg, Selenio 0,03 mg/kg, L-lisina 5000 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone fresco 50%, monoproteico, gluten free", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; vitamina K3 (menadione) e antiossidanti da verificare", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 33% · Grassi 18% · Taurina 1000 mg/kg · Ca/P 1,8/1,5", "badge": "ok" }
+    ],
+    "verdict": "Eccellente. Crocchette monoproteiche gluten free per gatti adulti: salmone fresco 50% (fonte naturale di omega 3), riso 26%, proteine animali idrolizzate, patate, FOS/MOS e yucca. Proteine 33% e grassi 18%; taurina 1000 mg/kg; calcio 1,8% e fosforo 1,5%. Human Grade, senza farine o disidratati di carne. Da notare vitamina K3 (menadione) e antiossidanti non specificati."
+  },
+  "8001154000368": { "aliasDi": "8001154000313" },
+
+  "8001154002904": {
+    "name": "HFC Our Best Kitten Pollo Fresco",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 85,
+    "tipo": "completo",
+    "kcal100g": 409.1,
+    "image": "images/8001154002904.jpg",
+    "suggerimenti": [
+      { "codice": "7613036505208", "nome": "Purina Pro Plan Kitten Healthy Start Ricco in Pollo" },
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" }
+    ],
+    "ingredients": "Pollo fresco 50%, proteine animali idrolizzate, riso 10,4%, sorgo bianco 6,9%, lieviti, farina di riso integrale, grasso di pollo, piselli 2,8%, sostanze minerali, proteina di patate, inulina di cicoria (fonte di FOS) 0,1%, mannano-oligo-saccaridi 0,1%, olio di salmone.",
+    "nutrition": {
+      "Proteine": "34%",
+      "Grassi": "19%",
+      "Fibra": "1.6%",
+      "Ceneri": "6.9%",
+      "Calcio": "1%",
+      "Fosforo": "0.85%",
+      "Magnesio": "0.12%",
+      "Omega 3": "0.35%",
+      "Omega 6": "4.03%",
+      "Umidità": "9%",
+      "Energia": "4091 kcal/kg"
+    },
+    "additivi": "Vitamina A 17.500 UI/kg, Vitamina D3 750 UI/kg, Vitamina E 300 mg/kg, Vitamina B1 12 mg/kg, B2 14 mg/kg, B6 12 mg/kg, B12 0,15 mg/kg, Vitamina K3 1 mg/kg, Acido folico 1 mg/kg, Calcio D-pantotenato 20 mg/kg, Biotina 0,5 mg/kg, Acido nicotinico 25 mg/kg, Cloruro di colina 3003 mg/kg, Taurina 600 mg/kg, Iodio 1,07 mg/kg, Rame 4,78 mg/kg, Manganese 6,71 mg/kg, Zinco 52,5 mg/kg, Selenio 0,03 mg/kg, DL-Metionina 650 mg/kg, L-lisina 5000 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 50%, monoproteico, gluten free", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare, additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; vitamina K3 e antiossidanti da verificare", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 34% · Grassi 19% · Taurina 600 mg/kg (sotto 1000)", "badge": "mid" }
+    ],
+    "verdict": "Buono/ottimo. Crocchette monoproteiche gluten free per gattini 2-12 mesi: pollo fresco 50%, riso 10,4%, sorgo bianco 6,9%, piselli, FOS/MOS; proteine 34%, grassi 19%, calcio 1% e fosforo 0,85%. Taurina 600 mg/kg, sotto la soglia consigliata di 1000 mg/kg per un alimento completo. Da notare vitamina K3 e antiossidanti non specificati. Adatto anche a gatte in gravidanza/allattamento."
+  },
+
+    "8001154000351": {
+    "name": "HFC Our Best Adult Sterilised Spigola e Orata Fresche",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 84,
+    "tipo": "completo",
+    "kcal100g": 365.8,
+    "image": "images/8001154000351.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Spigola fresca* 25%, orata fresca* 25%, riso 11,7%, sorgo bianco 6,5%, lieviti, proteina di patate, piselli 5,2%, polpa di barbabietola 4,1%, proteine animali idrolizzate, farina di riso integrale, grasso di pollo**, mirtillo rosso disidratato 0,92%, sostanze minerali, inulina di cicoria (fonte di FOS) 0,1%, mannano-oligo-saccaridi 0,1%, Yucca schidigera 0,01%. *Fonte naturale di omega 3. **Non contiene proteine di pollo.",
+    "nutrition": {
+      "Proteine": "33.5%",
+      "Grassi": "11%",
+      "Fibra": "2.9%",
+      "Ceneri": "7.1%",
+      "Calcio": "0.9%",
+      "Fosforo": "0.8%",
+      "Magnesio": "0.1%",
+      "Omega 3": "2.35%",
+      "Omega 6": "2.4%",
+      "Umidità": "9%",
+      "Taurina": "960 mg/kg",
+      "Energia": "3658 kcal/kg"
+    },
+    "additivi": "Vitamina A 17.500 UI/kg, Vitamina D3 750 UI/kg, Vitamina E 500 mg/kg, Vitamina B1 12 mg/kg, B2 14 mg/kg, B6 12 mg/kg, B12 0,15 mg/kg, Vitamina K3 1 mg/kg, Acido folico 1 mg/kg, Calcio D-pantotenato 20 mg/kg, Biotina 0,5 mg/kg, Acido nicotinico 25 mg/kg, Cloruro di colina 4193 mg/kg, Taurina 960 mg/kg, Iodio 1,07 mg/kg, Rame 4,78 mg/kg, Manganese 6,71 mg/kg, Zinco 52,5 mg/kg, Selenio 0,03 mg/kg, L-lisina 5000 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Spigola fresca 25% + orata fresca 25%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pesci e cereali; additivi elencati per nome", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; vitamina K3 e antiossidanti da verificare", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 33,5% · Grassi 11% · Taurina 960 mg/kg · Magnesio 0,1%", "badge": "mid" }
+    ],
+    "verdict": "Buono. Crocchette HFC per gatti adulti sterilizzati: spigola e orata fresche 50% in totale, riso e sorgo bianco, mirtillo rosso e basso magnesio per le vie urinarie, FOS/MOS e yucca. Proteine 33,5% e grassi 11% (adatti allo sterilizzato), omega-3 2,35%. Taurina 960 mg/kg, appena sotto la soglia consigliata di 1000 mg/kg: da verificare/integrare. Da notare vitamina K3 e antiossidanti non specificati."
+  },
+
+  "8001154000344": {
+    "name": "HFC Our Best Adult Sterilised Pollo Fresco",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 82,
+    "tipo": "completo",
+    "kcal100g": 374.9,
+    "image": "images/8001154000344.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Pollo fresco 40%, riso 14%, proteine animali idrolizzate, sorgo bianco 8,5%, proteina di patate, piselli 7,1%, polpa di barbabietola 2,8%, sostanze minerali, grasso di pollo, amido di piselli, lieviti, mirtillo rosso disidratato 0,92%, olio di salmone, inulina di cicoria (fonte di FOS) 0,1%, mannano-oligo-saccaridi 0,1%, Yucca schidigera 0,01%.",
+    "nutrition": {
+      "Proteine": "33%",
+      "Grassi": "12%",
+      "Fibra": "2.5%",
+      "Ceneri": "6.2%",
+      "Calcio": "0.8%",
+      "Fosforo": "0.6%",
+      "Magnesio": "0.09%",
+      "Omega 3": "0.32%",
+      "Omega 6": "2.94%",
+      "Umidità": "9%",
+      "Taurina": "740 mg/kg",
+      "Energia": "3749 kcal/kg"
+    },
+    "additivi": "Vitamina A 17.500 UI/kg, Vitamina D3 750 UI/kg, Vitamina E 500 mg/kg, Vitamina B1 12 mg/kg, B2 14 mg/kg, B6 12 mg/kg, B12 0,15 mg/kg, Vitamina K3 1 mg/kg, Acido folico 1 mg/kg, Calcio D-pantotenato 20 mg/kg, Biotina 0,5 mg/kg, Acido nicotinico 25 mg/kg, Cloruro di colina 4067 mg/kg, Taurina 740 mg/kg, Iodio 1,07 mg/kg, Rame 4,78 mg/kg, Manganese 6,71 mg/kg, Zinco 52,5 mg/kg, Selenio 0,03 mg/kg, DL-Metionina 5000 mg/kg, L-lisina 5000 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo fresco 40% come primo ingrediente, monoproteico", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo, riso, sorgo, piselli", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessun BHA/BHT/colorante; vitamina K3 e antiossidanti da verificare", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 33% · Grassi 12% · Taurina 740 mg/kg · Magnesio 0,09%", "badge": "mid" }
+    ],
+    "verdict": "Buono. Crocchette HFC per gatti sterilizzati: pollo fresco 40%, riso 14%, sorgo bianco e piselli, mirtillo rosso e basso magnesio per le vie urinarie, FOS/MOS e yucca. Proteine 33% e grassi 12%: profilo adatto allo sterilizzato. Taurina 740 mg/kg, sotto la soglia consigliata di 1000 mg/kg: da integrare o abbinare ad alimenti più ricchi. Da notare vitamina K3 e antiossidanti non specificati."
+  },
+ "8001154128434": {
+    "name": "HFC Complete Sterilised Merluzzo",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 78,
+    "tipo": "completo",
+    "kcal100g": 82,
+    "image": "images/8001154128434.jpg",
+    "suggerimenti": [
+      { "codice": "8005852750044", "nome": "Schesir Complete Nutrition Tonnetto con Gamberetti" },
+      { "codice": "8009470007931", "nome": "Monge Supreme Sterilizzato Tonno con Spigola" }
+    ],
+    "ingredients": "Merluzzo 26%, maiale 20%, pollo 16%, sostanze minerali, cellulosa 0,5%, olio di pesce 0,2%, cicoria 0,15%.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "4%",
+      "Fibra": "0.5%",
+      "Ceneri": "3.5%",
+      "Umidità": "80%",
+      "Energia": "820 kcal/kg"
+    },
+    "additivi": "Vitamina D3 100 UI/kg, Vitamina E 150 mg/kg, Zinco 14 mg/kg, Manganese 1 mg/kg, Rame 0,5 mg/kg, Iodio 0,5 mg/kg, DL-metionina 2 g/kg, L-carnitina 70 mg/kg. Taurina non dichiarata.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Merluzzo 26% + maiale 20% + pollo 16%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni e pesce; taurina non dichiarata", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno; DL-metionina e L-carnitina utili", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 4% · Umidità 80% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono come umido completo sterilizzato. Ricetta grain free e gluten free con merluzzo 26%, maiale 20% e pollo 16%, cellulosa, olio di pesce e cicoria; DL-metionina 2 g/kg per il benessere urinario e L-carnitina 70 mg/kg. Proteine 10,5% e grassi 4% su umidità 80%. Taurina non dichiarata: da verificare in etichetta o con il produttore."
+  },
+  "8001154128411": {
+    "name": "HFC Complete Sterilised Angus Irlandese",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 79,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8001154128411.jpg",
+    "suggerimenti": [
+      { "codice": "8001154128434", "nome": "HFC Complete Sterilised Merluzzo" },
+      { "codice": "8009470007931", "nome": "Monge Supreme Sterilizzato Tonno con Spigola" }
+    ],
+    "ingredients": "Angus irlandese 26%, pollo 25%, maiale 8%, sostanze minerali, cellulosa 0,5%, olio di pesce 0,2%, cicoria 0,15%.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "3.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "2%",
+      "Umidità": "80%",
+      "Energia": "850 kcal/kg"
+    },
+    "additivi": "Vitamina D3 100 UI/kg, Vitamina E 150 mg/kg, Zinco 14 mg/kg, Manganese 1 mg/kg, Rame 0,5 mg/kg, Iodio 0,5 mg/kg, DL-metionina 2 g/kg, L-carnitina 70 mg/kg. Taurina non dichiarata.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Angus irlandese 26% + pollo 25% + maiale 8%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni; taurina non dichiarata", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno; DL-metionina e L-carnitina utili", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 3,5% · Umidità 80% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono come umido completo sterilizzato. Ricetta grain free e gluten free con Angus irlandese 26%, pollo 25% e maiale 8%, cellulosa, olio di pesce e cicoria; DL-metionina 2 g/kg per il benessere urinario e L-carnitina 70 mg/kg. Proteine 10,5% e grassi 3,5% su umidità 80%. Taurina non dichiarata: da verificare in etichetta o con il produttore."
+  },
+  "8001154128458": {
+    "name": "HFC Complete Sterilised Pollo Free Range",
+    "brand": "Almo Nature (HFC)",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 79,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8001154128458.jpg",
+    "suggerimenti": [
+      { "codice": "8001154128411", "nome": "HFC Complete Sterilised Angus Irlandese" },
+      { "codice": "8001154128434", "nome": "HFC Complete Sterilised Merluzzo" }
+    ],
+    "ingredients": "Maiale 27%, pollo free range 26%, pollo 7%, sostanze minerali, cellulosa 0,5%, olio di pesce 0,2%, cicoria 0,15%.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "3.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "2%",
+      "Umidità": "80%",
+      "Energia": "850 kcal/kg"
+    },
+    "additivi": "Vitamina D3 100 UI/kg, Vitamina E 150 mg/kg, Zinco 14 mg/kg, Manganese 1 mg/kg, Rame 0,5 mg/kg, Iodio 0,5 mg/kg, DL-metionina 2 g/kg, L-carnitina 70 mg/kg. Taurina non dichiarata.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Maiale 27% + pollo free range 26% + pollo 7%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni; taurina non dichiarata", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessuno; DL-metionina e L-carnitina utili", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 3,5% · Umidità 80% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono come umido completo sterilizzato. Ricetta grain free e gluten free con maiale 27%, pollo free range 26% e pollo 7%, cellulosa, olio di pesce e cicoria; DL-metionina 2 g/kg per il benessere urinario e L-carnitina 70 mg/kg. Proteine 10,5% e grassi 3,5% su umidità 80%. Taurina non dichiarata: da verificare in etichetta o con il produttore."
+  }
 }
