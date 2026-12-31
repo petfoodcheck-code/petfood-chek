@@ -2722,5 +2722,96 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 3,5% · Umidità 80% · taurina non quantificata", "badge": "mid" }
     ],
     "verdict": "Buono come umido completo sterilizzato. Ricetta grain free e gluten free con maiale 27%, pollo free range 26% e pollo 7%, cellulosa, olio di pesce e cicoria; DL-metionina 2 g/kg per il benessere urinario e L-carnitina 70 mg/kg. Proteine 10,5% e grassi 3,5% su umidità 80%. Taurina non dichiarata: da verificare in etichetta o con il produttore."
+  },
+    "7613033737046": {
+    "name": "Felix Party Mix Snack Mixed Grill Manzo, Pollo e Salmone",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "snack",
+    "score": 44,
+    "tipo": "complementare",
+    "kcal100g": 380,
+    "image": "images/7613033737046.jpg",
+    "suggerimenti": [
+      { "codice": "7613033736926", "nome": "Felix Party Mix Snack Picnic Pollo, Formaggio e Tacchino" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati (33% di cui 7% pollo, 1% manzo), cereali, oli e grassi, estratti di proteine vegetali, sostanze minerali, lieviti, pesci e sottoprodotti dei pesci (1% salmone).",
+    "nutrition": {
+      "Proteine": "35.5%",
+      "Grassi": "19.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "8.5%",
+      "Omega 6": "2.6%"
+    },
+    "additivi": "Vitamina A 32.000 UI/kg, Vitamina D3 1.040 UI/kg, Vitamina E 170 UI/kg, Solfato di ferro(II) monoidrato 84 mg/kg, Iodato di calcio anidro 1,3 mg/kg, Solfato di rame(II) pentaidrato 8,8 mg/kg, Solfato manganoso monoidrato 30 mg/kg, Solfato di zinco monoidrato 77 mg/kg, Selenito di sodio 0,091 mg/kg. Coloranti e antiossidanti (non specificati).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 33% (pollo 7%, manzo 1%) + salmone 1%, categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali parziali ma categorie generiche; cereali presenti", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Coloranti e antiossidanti non specificati", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 35,5% · grassi 19,5% · omega 6 2,6%", "badge": "mid" }
+    ],
+    "verdict": "Snack per gatti adulti: mix di crocchette aromatizzate con carni e derivati (33%, di cui pollo 7% e manzo 1%) e salmone 1%, con cereali, oli e grassi, estratti di proteine vegetali. Proteine 35,5%, grassi 19,5%, omega-6 2,6%. Presenti coloranti e antiossidanti non specificati. Da dare come premio occasionale (fino a 13 g, circa 35 pezzi al giorno per un gatto di 4 kg), riducendo il pasto principale."
+  },
+    "7613036064439": {
+    "name": "Felix Party Mix Snack Dairy Delight Latte, Yogurt e Formaggio",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "snack",
+    "score": 42,
+    "tipo": "complementare",
+    "kcal100g": 380,
+    "image": "images/7613036064439.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Cereali, carni e derivati (25%), estratti di proteine vegetali, oli e grassi, sostanze minerali, lieviti, pesci e sottoprodotti dei pesci, latte e derivati del latte (0,2% latte scremato in polvere, 0,2% yogurt in polvere, 0,2% formaggio Cheddar in polvere).",
+    "nutrition": {
+      "Proteine": "35%",
+      "Grassi": "19%",
+      "Fibra": "1%",
+      "Ceneri": "9%",
+      "Calcio": "1.5%",
+      "Lattosio": "0.3%"
+    },
+    "additivi": "Vitamina A 32.000 UI/kg, Vitamina D3 1.040 UI/kg, Vitamina E 170 UI/kg, Solfato di ferro(II) monoidrato 84 mg/kg, Iodato di calcio anidro 1,3 mg/kg, Solfato di rame(II) pentaidrato 8,8 mg/kg, Solfato manganoso monoidrato 30 mg/kg, Solfato di zinco monoidrato 77 mg/kg, Selenito di sodio 0,091 mg/kg. Coloranti e antiossidanti (non specificati).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Cereali in testa, carni e derivati 25% generici", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuali solo per latte, yogurt e formaggio", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Coloranti e antiossidanti non specificati", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 35% · grassi 19% · calcio 1,5% · lattosio 0,3%", "badge": "mid" }
+    ],
+    "verdict": "Snack per gatti adulti con cereali come primo ingrediente, carni e derivati generici (25%) e una quota minima di latticini (0,2% latte + 0,2% yogurt + 0,2% formaggio Cheddar). Proteine 35%, grassi 19%, calcio 1,5%, lattosio 0,3%: attenzione ai gatti intolleranti al lattosio. Presenti coloranti e antiossidanti non specificati. Da dare come premio occasionale (fino a 13 g, circa 35 pezzi al giorno per un gatto di 4 kg), riducendo il pasto principale."
+  },
+  "7613033736926": {
+    "name": "Felix Party Mix Snack Picnic Pollo, Formaggio e Tacchino",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "snack",
+    "score": 45,
+    "tipo": "complementare",
+    "kcal100g": 380,
+    "image": "images/7613033736926.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati (34%, equivalente al 50% reidratati, con 10% pollo e 1% tacchino), cereali, oli e grassi, estratti di proteine vegetali, sostanze minerali, zuccheri, lieviti, pesci e sottoprodotti dei pesci, latte e derivati del latte (0,3% formaggio in polvere, equivalente all'1% reidratato).",
+    "nutrition": {
+      "Proteine": "35%",
+      "Grassi": "19.5%",
+      "Fibra": "0.5%",
+      "Ceneri": "9%",
+      "Omega 6": "2.6%"
+    },
+    "additivi": "Vitamina A 32.000 UI/kg, Vitamina D3 1.000 UI/kg, Vitamina E 170 UI/kg, Ferro 97 mg/kg, Iodio 2,5 mg/kg, Rame 15 mg/kg, Manganese 46 mg/kg, Zinco 150 mg/kg, Selenio 0,14 mg/kg. Coloranti e antiossidanti (non specificati).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati 34% con pollo 10% e tacchino 1%, categoria generica", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali parziali (carni, pollo, tacchino) ma categorie generiche e zuccheri", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Coloranti, antiossidanti non specificati, zuccheri", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 35% · grassi 19,5% · omega 6 2,6%", "badge": "mid" }
+    ],
+    "verdict": "Snack per gatti adulti: mix di crocchette aromatizzate con pollo (10%), tacchino (1%) e formaggio (0,3%). Proteine 35% e grassi 19,5%, omega-6; presenti cereali, zuccheri, coloranti e antiossidanti non specificati. Da dare come premio occasionale, non come pasto: razione consigliata dal produttore fino a 13 g (circa 35 pezzi) al giorno per un gatto di 4 kg, riducendo il pasto principale."
   }
 }
