@@ -2813,5 +2813,95 @@
       { "label": "Equilibrio nutrizionale", "value": "Snack: proteine 35% · grassi 19,5% · omega 6 2,6%", "badge": "mid" }
     ],
     "verdict": "Snack per gatti adulti: mix di crocchette aromatizzate con pollo (10%), tacchino (1%) e formaggio (0,3%). Proteine 35% e grassi 19,5%, omega-6; presenti cereali, zuccheri, coloranti e antiossidanti non specificati. Da dare come premio occasionale, non come pasto: razione consigliata dal produttore fino a 13 g (circa 35 pezzi) al giorno per un gatto di 4 kg, riducendo il pasto principale."
+  },
+  "7613035425576": {
+    "name": "Purina Friskies Junior (gattini)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 55,
+    "tipo": "completo",
+    "kcal100g": 345,
+    "image": "images/7613035425576.jpg",
+    "suggerimenti": [
+      { "codice": "7613036505208", "nome": "Purina Pro Plan Kitten Healthy Start Pollo" },
+      { "codice": "8001154002904", "nome": "HFC Our Best Kitten Pollo Fresco" }
+    ],
+    "ingredients": "Cereali, carni e derivati (di cui 2% pollo e 2% tacchino nelle crocchette a Y; contenuto totale nel prodotto 1,8% pollo e 1,8% tacchino), estratti di proteine vegetali, oli e grassi, pesci e sottoprodotti dei pesci, ortaggi (0,8% ortaggi disidratati equivalenti a 4% ortaggi reidratati nelle crocchette a Y; contenuto totale 3,9% ortaggi reidratati), sostanze minerali, lieviti, latte e derivati del latte (0,07% latte scremato in polvere equivalente a 4% latte scremato reidratato nelle crocchette tonde; contenuto totale 0,26% latte scremato reidratato). Composizione media: 90% crocchette a forma di Y, 20% crocchette tonde.",
+    "nutrition": {
+      "Proteine": "35%",
+      "Grassi": "12%",
+      "Fibra": "2%",
+      "Ceneri": "8%",
+      "Taurina": "1150 mg/kg"
+    },
+    "additivi": "Vitamina A 16.500 UI/kg, Vitamina D3 1.300 UI/kg, Vitamina E 110 UI/kg, Ferro 62 mg/kg, Iodio 2,0 mg/kg, Rame 11 mg/kg, Manganese 6,7 mg/kg, Zinco 88 mg/kg, Selenio 0,14 mg/kg, Taurina 1150 mg/kg. Antiossidanti e conservanti dichiarati.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Cereali in testa, carni e derivati generici (pollo 1,8% e tacchino 1,8%)", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuali minime per pollo, tacchino, ortaggi e latte", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Conservanti dichiarati + antiossidanti non specificati", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 35% · Grassi 12% · Taurina 1150 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Nella media. Crocchette per gattini (fino a 12 mesi, anche gatte in gestazione/allattamento): cereali come primo ingrediente e carni e derivati generici (solo 1,8% pollo e 1,8% tacchino), 35% di proteine, 12% di grassi, taurina 1150 mg/kg (adeguata). Punti deboli: fonti proteiche poco specifiche, conservanti e antiossidanti non specificati. Le dosi consigliate in etichetta variano da 50-70 g (6-12 settimane) a 80 g (6-12 mesi) al giorno; per gestazione/allattamento fino a 120-240 g. Accettabile per un cucciolo, ma non premium."
+  },
+  "3010470159068": {
+    "name": "Friskies Adult Pollo, Manzo e Verdure (2 kg)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 46,
+    "tipo": "completo",
+    "kcal100g": 370,
+    "image": "images/3010470159068.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Cereali, carni e derivati (di cui 2% manzo e 2% pollo nelle crocchette a forma di disco e bistecca; contenuto totale nel prodotto 1,6% manzo e 1,6% pollo), sottoprodotti di origine vegetale, sostanze minerali, ortaggi (0,2% piselli disidratati e 0,2% carote disidratate, equivalenti a 14% ortaggi reidratati nelle crocchette a forma di Y; contenuto totale 2% ortaggi reidratati), lieviti. Composizione media: 80% crocchette a forma di disco e bistecca, 20% crocchette a forma di Y.",
+    "nutrition": {
+      "Proteine": "30%",
+      "Grassi": "11%",
+      "Fibra": "3%",
+      "Ceneri": "7.5%",
+      "Taurina": "870 mg/kg"
+    },
+    "additivi": "Vitamina A 12.500 UI/kg, Vitamina D3 1.000 UI/kg, Vitamina E 89 UI/kg, Ferro 47 mg/kg, Iodio 1,5 mg/kg, Rame 8,9 mg/kg, Manganese 5,1 mg/kg, Zinco 66 mg/kg, Selenio 0,10 mg/kg, Taurina 870 mg/kg. Antiossidanti e conservanti dichiarati (non specificati).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Cereali in testa, carni e derivati generici (manzo 1,6%, pollo 1,6%)", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuali minime per manzo, pollo e ortaggi", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Conservanti dichiarati + antiossidanti non specificati", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 30% · Grassi 11% · Taurina 870 mg/kg (sotto soglia)", "badge": "mid" }
+    ],
+    "verdict": "Nella media/bassa. Crocchette per gatti adulti: cereali come primo ingrediente, carni e derivati generici (solo 1,6% manzo e 1,6% pollo), sottoprodotti vegetali, ortaggi in minima parte. Proteine 30% e grassi 11%; taurina 870 mg/kg, sotto la soglia consigliata di 1000 mg/kg. Dichiarato senza coloranti, ma con conservanti e antiossidanti non specificati. Accettabile come alimento quotidiano economico, non premium."
+  },
+  "7613035795150": {
+    "name": "Friskies Sterilized Pollo, Tacchino e Verdure (1,5 kg)",
+    "brand": "Purina",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 46,
+    "tipo": "completo",
+    "kcal100g": 365,
+    "image": "images/7613035795150.jpg",
+    "suggerimenti": [
+      { "codice": "3182550737555", "nome": "Royal Canin Sterilised 37 Gatto" },
+      { "codice": "8009470012089", "nome": "Monge BWild Grain Free Sterilizzato Tonno con Piselli" }
+    ],
+    "ingredients": "Cereali, carni e derivati (di cui 2% pollo e 2% tacchino nelle crocchette a forma di cubo; contenuto totale nel prodotto 1,6% pollo e 1,6% tacchino), estratti di proteine vegetali, oli e grassi, sottoprodotti di origine vegetale, sostanze minerali, ortaggi (0,2% piselli disidratati e carote disidratate equivalenti a 14% ortaggi reidratati nelle crocchette a forma di disco; contenuto totale 2% ortaggi reidratati), lieviti. Composizione media: 80% crocchette cubiche, 20% crocchette a disco.",
+    "nutrition": {
+      "Proteine": "31%",
+      "Grassi": "9%",
+      "Fibra": "3%",
+      "Ceneri": "7.5%",
+      "Taurina": "1150 mg/kg"
+    },
+    "additivi": "Vitamina A 16.500 UI/kg, Vitamina D3 1.350 UI/kg, Vitamina E 110 UI/kg, Ferro 62 mg/kg, Iodio 2,0 mg/kg, Rame 11 mg/kg, Manganese 6,7 mg/kg, Zinco 88 mg/kg, Selenio 0,14 mg/kg, Taurina 1150 mg/kg. Antiossidanti e conservanti dichiarati (non specificati).",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Cereali in testa, carni e derivati generici (pollo 1,6%, tacchino 1,6%) + estratti di proteine vegetali", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuali minime per pollo, tacchino e ortaggi", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Conservanti e antiossidanti non specificati", "badge": "ko" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 31% · Grassi 9% · Taurina 1150 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Nella media/bassa. Crocchette per gatti sterilizzati: cereali come primo ingrediente, carni e derivati generici (solo 1,6% pollo e 1,6% tacchino), estratti di proteine vegetali, sottoprodotti vegetali e ortaggi in minima parte. Proteine 31% e grassi 9% (adatti al controllo del peso), taurina 1150 mg/kg (in linea con la soglia consigliata). Dichiarato senza coloranti, ma con conservanti e antiossidanti non specificati. Accettabile come alimento quotidiano economico, non premium."
   }
 }
