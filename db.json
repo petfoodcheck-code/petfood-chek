@@ -2903,5 +2903,191 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 31% · Grassi 9% · Taurina 1150 mg/kg", "badge": "ok" }
     ],
     "verdict": "Nella media/bassa. Crocchette per gatti sterilizzati: cereali come primo ingrediente, carni e derivati generici (solo 1,6% pollo e 1,6% tacchino), estratti di proteine vegetali, sottoprodotti vegetali e ortaggi in minima parte. Proteine 31% e grassi 9% (adatti al controllo del peso), taurina 1150 mg/kg (in linea con la soglia consigliata). Dichiarato senza coloranti, ma con conservanti e antiossidanti non specificati. Accettabile come alimento quotidiano economico, non premium."
+  },
+  "8005852164131": {
+    "name": "ADoC Day by Day Sterilized Paté con Manzo",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 54,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8005852164131.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470060158", "nome": "LeChat Excellence Adult Pollo con riso, uova e mela" }
+    ],
+    "ingredients": "Carni e derivati 65% (4% manzo), sottoprodotti di origine vegetale, sostanze minerali. Senza conservanti e coloranti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "4.5%",
+      "Fibra": "0.4%",
+      "Ceneri": "1.5%",
+      "Umidità": "82.5%",
+      "Taurina": "450 mg/kg"
+    },
+    "additivi": "Taurina 450 mg/kg, L-carnitina 100 mg/kg, Vitamina D3 75 UI/kg, Vitamina E 30 mg/kg, Biotina 100 mg/kg, Zinco 15 mg/kg, Manganese 6 mg/kg, Rame 1 mg/kg, Iodio 0,5 mg/kg. Senza conservanti e coloranti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici 65%, manzo solo 4%", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuale solo per il manzo (4%)", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Nessun conservante o colorante artificiale aggiunto", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 4,5% · Umidità 82,5% · Taurina 450 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti sterilizzati: 65% carni e derivati ma con manzo solo al 4%, sottoprodotti vegetali e minerali. Proteine 9,5% e grassi 4,5% su umidità 82,5%: sul secco proteine ~54% e grassi ~26%; L-carnitina 100 mg/kg per il controllo del peso. Taurina 450 mg/kg, sotto la soglia consigliata di 1000 mg/kg, e fibra 0,4% molto bassa per uno sterilizzato. Senza conservanti né coloranti artificiali aggiunti."
+  },
+  "8005852164124": {
+    "name": "ADoC Day by Day Kitten Paté con Tacchino",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 55,
+    "tipo": "completo",
+    "kcal100g": 105,
+    "image": "images/8005852164124.jpg",
+    "suggerimenti": [
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" },
+      { "codice": "8001154002904", "nome": "HFC Our Best Kitten Pollo Fresco" }
+    ],
+    "ingredients": "Carni e derivati 65% (16% tacchino), oli e grassi, sottoprodotti di origine vegetale, sostanze minerali. Senza conservanti e coloranti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "10.5%",
+      "Grassi": "7%",
+      "Fibra": "0.4%",
+      "Ceneri": "1.5%",
+      "Umidità": "79%",
+      "Taurina": "450 mg/kg"
+    },
+    "additivi": "Taurina 450 mg/kg, L-carnitina 100 mg/kg, Vitamina D3 75 UI/kg, Vitamina E 30 mg/kg, Biotina 100 mg/kg, Zinco 15 mg/kg, Manganese 6 mg/kg, Rame 1 mg/kg, Iodio 0,5 mg/kg. Senza conservanti e coloranti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici 65%, tacchino 16%", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuale per il tacchino (16%)", "badge": "mid" },
+      { "label": "Additivi a rischio", "value": "Nessun conservante o colorante artificiale aggiunto", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10,5% · Grassi 7% · Umidità 79% · Taurina 450 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gattini: 65% carni e derivati con tacchino al 16%, oli e grassi, sottoprodotti vegetali e minerali. Proteine 10,5% e grassi 7% su umidità 79%: sul secco proteine ~50% e grassi ~33%, adatti alla crescita. Taurina 450 mg/kg, sotto la soglia consigliata di 1000 mg/kg per il gattino in crescita, e fibra 0,4% molto bassa. Senza conservanti né coloranti artificiali aggiunti. Da integrare o alternare con alimenti più ricchi di taurina."
+  },
+  "8005852164100": {
+    "name": "ADoC Day by Day Adult Paté con Prosciutto",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 52,
+    "tipo": "completo",
+    "kcal100g": 85,
+    "image": "images/8005852164100.jpg",
+    "suggerimenti": [
+      { "codice": "8005852164131", "nome": "ADoC Day by Day Sterilized Paté con Manzo" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Carni e derivati 65% (4% prosciutto), sottoprodotti di origine vegetale, sostanze minerali. Senza conservanti e coloranti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "4.5%",
+      "Fibra": "0.4%",
+      "Ceneri": "2%",
+      "Umidità": "82%",
+      "Taurina": "450 mg/kg"
+    },
+    "additivi": "Taurina 450 mg/kg, L-carnitina 100 mg/kg, Vitamina D3 75 UI/kg, Vitamina E 30 mg/kg, Biotina 100 mg/kg, Zinco 15 mg/kg, Manganese 6 mg/kg, Rame 1 mg/kg, Iodio 0,5 mg/kg. Senza conservanti e coloranti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Carni e derivati generici 65%, prosciutto solo 4%", "badge": "ko" },
+      { "label": "Trasparenza ingredienti", "value": "Categorie generiche; percentuale solo per il prosciutto (4%)", "badge": "ko" },
+      { "label": "Additivi a rischio", "value": "Nessun conservante o colorante artificiale aggiunto", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 4,5% · Umidità 82% · Taurina 450 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Nella media/bassa. Alimento umido completo per gatti adulti: 65% carni e derivati ma con prosciutto solo al 4%, sottoprodotti vegetali e minerali. Proteine 9,5% e grassi 4,5% su umidità 82%: sul secco proteine ~53% e grassi ~25%. Taurina 450 mg/kg, sotto la soglia consigliata di 1000 mg/kg, e fibra 0,4% molto bassa. Senza conservanti né coloranti artificiali aggiunti. Accettabile come pasto economico, non premium."
+  },
+  "8005852169648": {
+    "name": "ADoC Naturally Premium Filetti di Tonnetto con Gamberetti",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 72,
+    "tipo": "complementare",
+    "kcal100g": 65,
+    "image": "images/8005852169648.jpg",
+    "suggerimenti": [
+      { "codice": "8005852164131", "nome": "ADoC Day by Day Sterilized Paté con Manzo" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Filetti di tonnetto 51%, gamberetti 6%. Senza cereali, senza coloranti, aromi o conservanti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "0.8%",
+      "Fibra": "0.5%",
+      "Ceneri": "1%",
+      "Umidità": "85%"
+    },
+    "additivi": "Nessun additivo dichiarato. Senza coloranti, aromi o conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Filetti di tonnetto 51% + gamberetti 6%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto e gamberetti", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno dichiarato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Alimento complementare: proteine 12% · grassi 0,8% · umidità 85% · taurina non dichiarata", "badge": "mid" }
+    ],
+    "verdict": "Buono come complemento. Alimento umido grain free con filetti di tonnetto 51% e gamberetti 6%, senza cereali né coloranti, aromi o conservanti artificiali aggiunti. Proteine 12% e grassi 0,8% su umidità 85%: buon apporto proteico, ma essendo complementare va abbinato a crocchette o a un umido completo. Taurina non dichiarata: verificare in etichetta o integrare nella dieta."
+  },
+    "8005852114266": {
+    "name": "ADoC Naturally Premium Filetti di Tonnetto con Spigola",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 71,
+    "tipo": "complementare",
+    "kcal100g": 65,
+    "image": "images/8005852114266.jpg",
+    "suggerimenti": [
+      { "codice": "8005852169648", "nome": "ADoC Naturally Premium Filetti di Tonnetto con Gamberetti" },
+      { "codice": "8005852164131", "nome": "ADoC Day by Day Sterilized Paté con Manzo" }
+    ],
+    "ingredients": "Filetti di tonnetto 51%, spigola 4%, riso 1,5%. Senza coloranti, aromi o conservanti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "12%",
+      "Grassi": "1%",
+      "Fibra": "0.1%",
+      "Ceneri": "1.7%",
+      "Umidità": "84%"
+    },
+    "additivi": "Nessun additivo dichiarato. Senza coloranti, aromi o conservanti artificiali aggiunti.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Filetti di tonnetto 51% + spigola 4%, fonti specifiche", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonnetto, spigola e riso", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno dichiarato", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Alimento complementare: proteine 12% · grassi 1% · umidità 84% · taurina non dichiarata", "badge": "mid" }
+    ],
+    "verdict": "Buono come complemento. Alimento umido con filetti di tonnetto 51%, spigola 4% e riso 1,5%, senza coloranti, aromi o conservanti artificiali aggiunti. Proteine 12% e grassi 1% su umidità 84%: buon apporto proteico, ma essendo complementare va abbinato a crocchette o a un umido completo. Taurina non dichiarata: verificare in etichetta o integrare nella dieta."
+  },
+  "8005852141231": {
+    "name": "ADoC Naturally Premium Complete Adult Filetti di Pollo con Patate Dolci",
+    "brand": "ADoC",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 78,
+    "tipo": "completo",
+    "kcal100g": 65,
+    "image": "images/8005852141231.jpg",
+    "suggerimenti": [
+      { "codice": "8005852169648", "nome": "ADoC Naturally Premium Filetti di Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Pollo 48%, brodo di pollo 43%, patata dolce 4,1%, olio di semi di girasole raffinato 3%, amido di tapioca 1%, minerali 0,7%, estratto di mirtillo rosso 0,01%. Senza conservanti e coloranti artificiali aggiunti.",
+    "nutrition": {
+      "Proteine": "10%",
+      "Grassi": "2%",
+      "Fibra": "0.5%",
+      "Ceneri": "2%",
+      "Umidità": "85%",
+      "Omega 3": "0.01%",
+      "Omega 6": "1.5%",
+      "Taurina": "500 mg/kg"
+    },
+    "additivi": "Vitamina B1 60 mg/kg, Vitamina B2 4,8 mg/kg, Vitamina B5 6 mg/kg, Vitamina B3 30 mg/kg, Vitamina B6 2,4 mg/kg, Acido folico 1,2 mg/kg, Biotina 0,3 mg/kg, Vitamina B12 0,12 mg/kg, Cloruro di colina 493 mg/kg, Vitamina A 19.500 UI/kg, Vitamina D3 390 UI/kg, Vitamina E 30 mg/kg, Ferro 14,1 mg/kg, Rame 1,4 mg/kg, Zinco 22 mg/kg, Manganese 4,5 mg/kg, Iodio 0,9 mg/kg, Taurina 500 mg/kg.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 48% + brodo di pollo 43%, fonte animale specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo, brodo, patata dolce, olio e tapioca", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno; vitamine e minerali elencati per nome", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10% · Grassi 2% · Umidità 85% · Taurina 500 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti: pollo 48% e brodo di pollo 43%, patata dolce 4,1%, olio di semi di girasole 3%, tapioca 1%, minerali ed estratto di mirtillo rosso. Proteine 10% e grassi 2% su umidità 85%: sul secco proteine ~67% e grassi ~13%; taurina 500 mg/kg, adeguata sulla sostanza secca. Senza conservanti né coloranti artificiali aggiunti. Da verificare in etichetta il valore energetico esatto (qui stimato in 65 kcal/100g)."
   }
 }
