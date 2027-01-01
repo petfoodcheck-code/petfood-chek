@@ -3089,5 +3089,298 @@
       { "label": "Equilibrio nutrizionale", "value": "Proteine 10% · Grassi 2% · Umidità 85% · Taurina 500 mg/kg", "badge": "ok" }
     ],
     "verdict": "Buono. Alimento umido completo per gatti adulti: pollo 48% e brodo di pollo 43%, patata dolce 4,1%, olio di semi di girasole 3%, tapioca 1%, minerali ed estratto di mirtillo rosso. Proteine 10% e grassi 2% su umidità 85%: sul secco proteine ~67% e grassi ~13%; taurina 500 mg/kg, adeguata sulla sostanza secca. Senza conservanti né coloranti artificiali aggiunti. Da verificare in etichetta il valore energetico esatto (qui stimato in 65 kcal/100g)."
+  },
+  "5056273602118": {
+    "name": "Lily's Kitchen Adult Shredded Fillets Tonno e Salmone",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 76,
+    "tipo": "completo",
+    "kcal100g": 87,
+    "image": "images/5056273602118.jpg",
+    "suggerimenti": [
+      { "codice": "8005852169648", "nome": "ADoC Naturally Premium Filetti di Tonnetto con Gamberetti" },
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" }
+    ],
+    "ingredients": "Tonno 46%, salmone 4%, olio di girasole, brodo di pesce 2%, amido di tapioca disidratato, sostanze minerali, olio di tonno. Ingredienti naturali. Ricetta senza cereali (prodotta in stabilimento che lavora cereali: possibili tracce). Senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "15%",
+      "Grassi": "2.5%",
+      "Fibra": "0.1%",
+      "Ceneri": "2.5%",
+      "Umidità": "79%",
+      "Energia": "87 kcal/100g"
+    },
+    "additivi": "Vitamina A 29.737 UI/kg, Vitamina E 297 UI/kg, Ferro (chelato di ferro II di idrato di glicina) 32,5 mg/kg, Zinco (chelato di zinco di idrato di glicina) 30,5 mg/kg, Manganese (chelato di manganese di idrato di glicina) 3,2 mg/kg, Rame (chelato di rame II di idrato di glicina) 2,1 mg/kg, Iodio (ioduro di potassio) 0,9 mg/kg. Taurina non dichiarata.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Tonno 46% + salmone 4%, fonti specifiche senza farine di pesce", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per tonno, salmone e brodo; tapioca e minerali senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno; vitamine e minerali chelati; taurina non dichiarata", "badge": "mid" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 15% · Grassi 2,5% · Umidità 79% · taurina non quantificata", "badge": "mid" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti, adatto anche a sterilizzati: tonno 46% e salmone 4% come fonti specifiche, brodo di pesce, olio di girasole, tapioca, olio di tonno, senza cereali né zuccheri aggiunti e con minerali chelati. Proteine 15% e grassi 2,5% su umidità 79%: sul secco proteine ~71% e grassi ~12%. Punto critico: taurina non dichiarata, da verificare in etichetta o con il produttore; inoltre la linea non è monoproteica (tonno + salmone)."
+  },
+  "5060184243384": {
+    "name": "Lily's Kitchen Adult Pollo Fresco con Ortaggi ed Erbe",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 80,
+    "tipo": "completo",
+    "kcal100g": 392,
+    "image": "images/5060184243384.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012010", "nome": "Monge BWild Low Grain Gatto Adulto Acciughe" }
+    ],
+    "ingredients": "70% pollo: pollo fresco (65%), fegato di pollo (5%), patate (21%), uova, sughetto di pollo, semi di lino, cellulosa, minerali, prebiotici (fruttoligosaccaridi 0,7 g/kg), formaggio italiano, alghe marine, carote (0,02%), mirtilli rossi, mirtilli neri, prezzemolo (0,02%), semi di fieno greco. Ricetta senza cereali; prodotto in uno stabilimento che manipola cereali (possibili tracce).",
+    "nutrition": {
+      "Proteine": "27%",
+      "Grassi": "17%",
+      "Fibra": "3%",
+      "Ceneri": "7%",
+      "Omega 6": "2.9%",
+      "Omega 3": "0.7%",
+      "Calcio": "1%",
+      "Fosforo": "0.8%",
+      "Taurina": "900 mg/kg",
+      "Energia": "392 kcal/100g"
+    },
+    "additivi": "Vitamina A 16.000 UI/kg, Vitamina D3 1.200 UI/kg, Vitamina E 180 UI/kg, Taurina 900 mg/kg, L-carnitina 250 mg/kg, Zinco 100 mg/kg, Manganese 10 mg/kg, Rame 9 mg/kg, Selenio 0,2 mg/kg, Iodio 0,5 mg/kg. Vitamine e minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "70% pollo (65% fresco + 5% fegato), fonte specifica", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo, fegato, patate, carote e prezzemolo", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (vitamine e minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 27% · Grassi 17% · Omega 3 0,7% · Taurina 900 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Buono. Crocchette grain free per gatti adulti: 70% pollo (65% fresco + 5% fegato), patate 21%, uova, sughetto di pollo, semi di lino, prebiotici FOS, formaggio italiano, alghe e verdure. Proteine 27%, grassi 17%, omega-3 0,7%, calcio 1%, fosforo 0,8%, taurina 900 mg/kg (leggermente sotto la soglia consigliata di 1000 mg/kg). Senza cereali aggiunti, ma prodotto in stabilimento che lavora cereali. Buona qualità complessiva; da integrare o alternare con alimenti ricchi di taurina."
+  },
+  "5060184243360": {
+    "name": "Lily's Kitchen Adult Pesce Bianco di Stagione e Salmone",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "crocchette",
+    "score": 80,
+    "tipo": "completo",
+    "kcal100g": 377,
+    "image": "images/5060184243360.jpg",
+    "suggerimenti": [
+      { "codice": "8005852121066", "nome": "Schesir Animal Monoprotein Adult Pollo" },
+      { "codice": "8009470012010", "nome": "Monge BWild Low Grain Gatto Adulto Acciughe" }
+    ],
+    "ingredients": "70% pesce preparato al momento: pesce bianco di stagione (52,5%), salmone (17,5%), patate, proteina di patate, uova, sughetto di pollo, cellulosa, minerali, sughetto di pesce, semi di lino, prebiotici (fruttoligosaccaridi 0,7 g/kg), formaggio italiano, alghe marine, carote, mirtilli rossi (0,02%), mirtilli neri (0,02%), prezzemolo (0,02%), semi di fieno greco (0,01%). Ricetta senza cereali; prodotto in stabilimento che manipola cereali (possibili tracce).",
+    "nutrition": {
+      "Proteine": "27%",
+      "Grassi": "16%",
+      "Fibra": "2.5%",
+      "Ceneri": "7%",
+      "Omega 6": "3.2%",
+      "Omega 3": "2%",
+      "Calcio": "1.7%",
+      "Fosforo": "1.3%",
+      "Taurina": "900 mg/kg",
+      "Energia": "377 kcal/100g"
+    },
+    "additivi": "Vitamina A 16.000 UI/kg, Vitamina D3 1.200 UI/kg, Vitamina E 250 UI/kg, Taurina 900 mg/kg, L-carnitina 250 mg/kg, Zinco 100 mg/kg, Manganese 10 mg/kg, Rame 9 mg/kg, Selenio 0,2 mg/kg, Iodio 0,5 mg/kg. Vitamine e minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "70% pesce (pesce bianco 52,5% + salmone 17,5%), fonti specifiche senza farine di pesce", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pesce bianco, salmone, mirtilli, prezzemolo e fieno greco", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (vitamine e minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 27% · Grassi 16% · Omega 3 2% · Taurina 900 mg/kg", "badge": "mid" }
+    ],
+    "verdict": "Buono. Crocchette grain free per gatti adulti: 70% pesce preparato al momento (pesce bianco 52,5% + salmone 17,5%), patate e proteina di patate, uova, sughetto di pollo e di pesce, semi di lino, FOS, formaggio italiano, alghe e verdure. Proteine 27%, grassi 16%, omega-3 2%, calcio 1,7%, fosforo 1,3%; taurina 900 mg/kg, leggermente sotto la soglia consigliata di 1000 mg/kg. Senza cereali aggiunti, ma prodotto in stabilimento che lavora cereali. Buona qualità complessiva; da integrare o alternare con alimenti ricchi di taurina."
+  },
+  "5060184243339": {
+    "name": "Lily's Kitchen Paté di Pollo Senior (7+ anni)",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 76,
+    "tipo": "completo",
+    "kcal100g": 87,
+    "image": "images/5060184243339.jpg",
+    "suggerimenti": [
+      { "codice": "5060184243384", "nome": "Lily's Kitchen Adult Pollo Fresco con Ortaggi ed Erbe" },
+      { "codice": "5056273602118", "nome": "Lily's Kitchen Adult Shredded Fillets Tonno e Salmone" }
+    ],
+    "ingredients": "30% pollo, 22% maiale, 4% agnello, 4% trota, 4% carote, minerali, olio di salmone, alghe. Prodotto in uno stabilimento che manipola cereali (possibili tracce). Senza cereali aggiunti, senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "5.5%",
+      "Fibra": "0.3%",
+      "Ceneri": "2.2%",
+      "Umidità": "82%",
+      "Taurina": "805 mg/kg",
+      "Energia": "87 kcal/100g"
+    },
+    "additivi": "Taurina 805 mg/kg, Zinco (chelato di zinco di amminoacidi idrato) 15,2 mg/kg, Manganese (chelato di manganese di amminoacidi idrato) 3,2 mg/kg, Iodio (iodato di calcio anidro) 0,5 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 30% + maiale 22% + agnello 4% + trota 4%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni, pesce e carote; minerali e alghe senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 5,5% · Umidità 82% · Taurina 805 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti senior (da 7 anni): pollo 30%, maiale 22%, agnello 4%, trota 4%, carote 4%, olio di salmone e alghe. Proteine 9,5% e grassi 5,5% su umidità 82%: sul secco proteine ~53% e grassi ~31%, adatti alla fase senior; taurina 805 mg/kg (adeguata sulla sostanza secca, circa 4470 mg/kg). Senza cereali né zuccheri aggiunti, minerali in forma chelata. Miscela di più fonti proteiche: non monoproteico."
+  },
+  "5060184243285": {
+    "name": "Lily's Kitchen Paté di Agnello",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 76,
+    "tipo": "completo",
+    "kcal100g": 87,
+    "image": "images/5060184243285.jpg",
+    "suggerimenti": [
+      { "codice": "5060184243339", "nome": "Lily's Kitchen Paté di Pollo Senior (7+ anni)" },
+      { "codice": "5056273602118", "nome": "Lily's Kitchen Adult Shredded Fillets Tonno e Salmone" }
+    ],
+    "ingredients": "30% agnello, 20% pollo, 15% maiale, minerali, olio di salmone, alghe. Prodotto in uno stabilimento che manipola cereali (possibili tracce). Senza cereali aggiunti, senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "5.5%",
+      "Fibra": "0.3%",
+      "Ceneri": "2.2%",
+      "Umidità": "82%",
+      "Taurina": "805 mg/kg",
+      "Energia": "87 kcal/100g"
+    },
+    "additivi": "Taurina 805 mg/kg, Zinco (chelato di zinco di amminoacidi idrato) 15,2 mg/kg, Manganese (chelato di manganese di amminoacidi idrato) 3,2 mg/kg, Iodio (iodato di calcio anidro) 0,5 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Agnello 30% + pollo 20% + maiale 15%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni; minerali e alghe senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 5,5% · Umidità 82% · Taurina 805 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti (dai 4 mesi): agnello 30%, pollo 20%, maiale 15%, minerali, olio di salmone e alghe. Proteine 9,5% e grassi 5,5% su umidità 82%: sul secco proteine ~53% e grassi ~31%; taurina 805 mg/kg (adeguata sulla sostanza secca, circa 4470 mg/kg). Senza cereali né zuccheri aggiunti, minerali in forma chelata. Miscela di più fonti proteiche: non monoproteico."
+  },
+  "5060184243308": {
+    "name": "Lily's Kitchen Smooth Paté Salmone e Pollo con Gamberetti",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 77,
+    "tipo": "completo",
+    "kcal100g": 87,
+    "image": "images/5060184243308.jpg",
+    "suggerimenti": [
+      { "codice": "5060184243285", "nome": "Lily's Kitchen Paté di Agnello" },
+      { "codice": "5056273602118", "nome": "Lily's Kitchen Adult Shredded Fillets Tonno e Salmone" }
+    ],
+    "ingredients": "30% salmone, 15% pollo, 15% maiale, 5% gamberetti, minerali, olio di salmone, alghe. Prodotto in uno stabilimento che manipola cereali (possibili tracce). Senza cereali aggiunti, senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "5.5%",
+      "Fibra": "0.3%",
+      "Ceneri": "2.2%",
+      "Umidità": "82%",
+      "Taurina": "805 mg/kg",
+      "Energia": "87 kcal/100g"
+    },
+    "additivi": "Taurina 805 mg/kg, Zinco (chelato di zinco di amminoacidi idrato) 15,2 mg/kg, Manganese (chelato di manganese di amminoacidi idrato) 3,2 mg/kg, Iodio (iodato di calcio anidro) 0,5 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Salmone 30% + pollo 15% + maiale 15% + gamberetti 5%, fonti specifiche ma miste", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per salmone, pollo, maiale e gamberetti; minerali e alghe senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 5,5% · Umidità 82% · Taurina 805 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gatti adulti (dai 4 mesi): salmone 30%, pollo 15%, maiale 15% e gamberetti 5%, con minerali, olio di salmone e alghe. Proteine 9,5% e grassi 5,5% su umidità 82%: sul secco proteine ~53% e grassi ~31%; taurina 805 mg/kg (adeguata sulla sostanza secca, circa 4470 mg/kg). Senza cereali né zuccheri aggiunti, minerali in forma chelata. Miscela di più fonti proteiche: non monoproteico."
+  },
+  "5060184243322": {
+    "name": "Lily's Kitchen Paté di Pollo per Gattini (2-12 mesi)",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 78,
+    "tipo": "completo",
+    "kcal100g": 94,
+    "image": "images/5060184243322.jpg",
+    "suggerimenti": [
+      { "codice": "7613036693462", "nome": "Purina Pro Plan Baby Kitten Mousse Ricco in Pollo" },
+      { "codice": "8005852164124", "nome": "ADoC Day by Day Kitten Paté con Tacchino" }
+    ],
+    "ingredients": "Pollo 35%, maiale 30%, sostanze minerali, olio di salmone. Ricetta senza cereali; prodotto in uno stabilimento che utilizza cereali (possibili tracce). Senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "10%",
+      "Grassi": "6%",
+      "Fibra": "0.2%",
+      "Ceneri": "2%",
+      "Umidità": "81%",
+      "Taurina": "804 mg/kg",
+      "Energia": "94 kcal/100g"
+    },
+    "additivi": "Taurina 804 mg/kg, Zinco (chelato di zinco di amminoacidi idrato) 15,2 mg/kg, Manganese (chelato di manganese di amminoacidi idrato) 3,2 mg/kg, Iodio (iodato di calcio anidro) 0,5 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 35% + maiale 30%, fonti specifiche ma miste", "badge": "mid" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo e maiale; minerali e olio di salmone senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 10% · Grassi 6% · Umidità 81% · Taurina 804 mg/kg", "badge": "ok" }
+    ],
+    "verdict": "Buono. Alimento umido completo per gattini dai 2 ai 12 mesi: pollo 35%, maiale 30%, minerali e olio di salmone. Proteine 10% e grassi 6% su umidità 81%: sul secco proteine ~53% e grassi ~32%, adatti alla crescita; taurina 804 mg/kg (adeguata sulla sostanza secca, circa 4230 mg/kg). Senza cereali né zuccheri aggiunti, minerali in forma chelata. Miscela di più fonti proteiche: non monoproteico."
+  },
+  "5056273603078": {
+    "name": "Lily's Kitchen Gustosi Tagli di Pollo",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 68,
+    "tipo": "completo",
+    "kcal100g": 90,
+    "image": "images/5056273603078.jpg",
+    "suggerimenti": [
+      { "codice": "5060184243285", "nome": "Lily's Kitchen Paté di Agnello" },
+      { "codice": "5060184243339", "nome": "Lily's Kitchen Paté di Pollo Senior (7+ anni)" }
+    ],
+    "ingredients": "Pollo 40%, maiale 13%, minerali. Prodotto in uno stabilimento che manipola cereali (possibili tracce). Senza cereali aggiunti, senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "9.5%",
+      "Grassi": "5.5%",
+      "Fibra": "0.1%",
+      "Ceneri": "2%",
+      "Umidità": "82%",
+      "Taurina": "200 mg/kg",
+      "Energia": "90 kcal/100g"
+    },
+    "additivi": "Vitamina D3 90 UI/kg, Taurina 200 mg/kg, Manganese (chelato di manganese di idrato di glicina) 2,1 mg/kg, Zinco (chelato di zinco di idrato di glicina) 10 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Pollo 40% + maiale 13%, fonti specifiche ma miste", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per pollo e maiale; minerali senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9,5% · Grassi 5,5% · Umidità 82% · Taurina 200 mg/kg (bassa)", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti (dai 4 mesi): pollo 40% e maiale 13%, minerali. Proteine 9,5% e grassi 5,5% su umidità 82%: sul secco proteine ~53% e grassi ~31%; taurina 200 mg/kg, bassa (circa 1111 mg/kg sulla sostanza secca, sotto la soglia consigliata per un umido). Integrazione vitaminica limitata (solo vitamina D3). Senza cereali né zuccheri aggiunti. Da integrare o alternare con alimenti più ricchi di taurina."
+  },
+  "5056273603092": {
+    "name": "Lily's Kitchen Gustosi Tagli con Pesce dell'Oceano",
+    "brand": "Lily's Kitchen",
+    "animal": "gatto",
+    "categoria": "umido",
+    "score": 66,
+    "tipo": "completo",
+    "kcal100g": 82,
+    "image": "images/5056273603092.jpg",
+    "suggerimenti": [
+      { "codice": "5056273603078", "nome": "Lily's Kitchen Gustosi Tagli di Pollo" },
+      { "codice": "5060184243285", "nome": "Lily's Kitchen Paté di Agnello" }
+    ],
+    "ingredients": "Maiale 14%, pollo 13%, pesce bianco 11%, salmone 10%, gamberetti 5%, minerali. Prodotto in uno stabilimento che manipola cereali (possibili tracce). Senza cereali aggiunti, senza zuccheri aggiunti.",
+    "nutrition": {
+      "Proteine": "9%",
+      "Grassi": "4%",
+      "Fibra": "0.1%",
+      "Ceneri": "2%",
+      "Umidità": "82%",
+      "Taurina": "200 mg/kg",
+      "Energia": "82 kcal/100g"
+    },
+    "additivi": "Vitamina D3 90 UI/kg, Taurina 200 mg/kg, Manganese (chelato di manganese di idrato di glicina) 2,1 mg/kg, Zinco (chelato di zinco di idrato di glicina) 10 mg/kg. Minerali in forma chelata; nessun colorante o conservante artificiale aggiunto.",
+    "criteria": [
+      { "label": "Qualità proteine", "value": "Maiale 14% + pollo 13% + pesce bianco 11% + salmone 10% + gamberetti 5%, fonti specifiche ma miste", "badge": "ok" },
+      { "label": "Trasparenza ingredienti", "value": "Percentuali chiare per carni e pesci; minerali senza percentuale", "badge": "ok" },
+      { "label": "Additivi a rischio", "value": "Nessuno (minerali chelati elencati per nome)", "badge": "ok" },
+      { "label": "Equilibrio nutrizionale", "value": "Proteine 9% · Grassi 4% · Umidità 82% · Taurina 200 mg/kg (bassa)", "badge": "mid" }
+    ],
+    "verdict": "Nella media. Alimento umido completo per gatti adulti (dai 4 mesi): maiale 14%, pollo 13%, pesce bianco 11%, salmone 10% e gamberetti 5%, con minerali. Proteine 9% e grassi 4% su umidità 82%: sul secco proteine ~50% e grassi ~22%; taurina 200 mg/kg, bassa sul tal quale (circa 1111 mg/kg sulla sostanza secca, sotto la soglia consigliata per un umido). Integrazione vitaminica limitata (solo vitamina D3). Senza cereali né zuccheri aggiunti. Da integrare o alternare con alimenti più ricchi di taurina."
   }
 }
